@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarıyer STEM Academy | 10 Tema Fikri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Baloo+2:wght@700;800&family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=JetBrains+Mono:wght@500;700&family=Nunito:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --mavi:#1F4696; --yesil:#64A23C; --sari:#F4B63F; --krem:#F6F2EA; --koyu:#0F172A; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #ECEAE4; color: var(--koyu); padding: 48px 20px; }
+  .bas { max-width: 1200px; margin: 0 auto 40px; }
+  .bas h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.03em; }
+  .bas p { color: #5B6475; margin-top: 8px; }
+  .fikir { max-width: 1200px; margin: 0 auto 56px; }
+  .etiket { display: flex; gap: 14px; align-items: baseline; margin-bottom: 14px; flex-wrap: wrap; }
+  .etiket .no { font-weight: 800; font-size: 1.6rem; color: var(--mavi); }
+  .etiket h2 { font-size: 1.35rem; letter-spacing: -.02em; }
+  .etiket span { color: #5B6475; font-size: .95rem; }
+  .sahne { border-radius: 22px; overflow: hidden; min-height: 460px; position: relative; box-shadow: 0 20px 50px -24px rgba(0,0,0,.35); }
+  .not { margin-top: 12px; font-size: .95rem; color: #3b4252; }
+  .not b { color: var(--koyu); }
+  .ic { padding: 56px; position: relative; z-index: 1; max-width: 640px; }
+  .btn { display: inline-block; margin-top: 26px; padding: 14px 24px; font-weight: 800; text-decoration: none; }
+  @media (max-width: 700px) { .ic { padding: 32px 24px; } .sahne { min-height: 420px; } .gizle-m { display: none; } }
+
+  /* 1 Mühendis Defteri */
+  .t1 { background-color: #F7F5EF; background-image: linear-gradient(#DCE4F2 1px, transparent 1px), linear-gradient(90deg, #DCE4F2 1px, transparent 1px); background-size: 24px 24px; font-family: 'Space Grotesk'; color: var(--mavi); }
+  .t1 h3 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.02; letter-spacing: -.03em; }
+  .t1 .el { font-family: 'Caveat'; font-size: 1.7rem; color: var(--yesil); transform: rotate(-3deg); display: inline-block; }
+  .t1 p { color: #33415c; margin-top: 14px; font-size: 1.1rem; }
+  .t1 .btn { background: var(--mavi); color: #fff; border-radius: 6px; }
+  .t1 svg { position: absolute; right: 40px; top: 50%; transform: translateY(-50%); width: 420px; }
+
+  /* 2 Krem kolaj */
+  .t2 { background: var(--krem); font-family: 'Nunito'; }
+  .t2 .cerceve { position: absolute; inset: 18px; border: 4px solid var(--mavi); border-radius: 16px; }
+  .t2 .yk { display: inline-block; background: var(--yesil); color: #fff; font-family: 'Baloo 2'; font-weight: 800; font-size: 2rem; padding: 2px 16px; transform: rotate(-2deg); }
+  .t2 h3 { font-family: 'Baloo 2'; color: var(--mavi); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.02; margin-top: 10px; }
+  .t2 p { margin-top: 12px; font-size: 1.1rem; }
+  .t2 .btn { background: var(--mavi); color: #fff; border-radius: 999px; }
+  .t2 .polaroid { position: absolute; right: 70px; top: 70px; width: 260px; height: 300px; background: #fff; padding: 14px 14px 50px; transform: rotate(4deg); box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+  .t2 .polaroid div { width: 100%; height: 100%; background: repeating-linear-gradient(45deg, #EFEADF 0 12px, #E6E0D2 12px 24px); }
+  .t2 .polaroid::before { content: ""; position: absolute; top: -12px; left: 90px; width: 80px; height: 26px; background: rgba(244,182,63,.7); transform: rotate(-4deg); }
+  .t2 .polaroid i { position: absolute; bottom: 12px; left: 0; right: 0; text-align: center; font-family: 'Caveat'; font-size: 1.4rem; font-style: normal; }
+
+  /* 3 Neo-brutalist */
+  .t3 { background: var(--sari); font-family: 'Archivo Black'; }
+  .t3 h3 { font-size: clamp(2.4rem, 6vw, 4.6rem); line-height: .95; text-transform: uppercase; }
+  .t3 h3 span { background: var(--koyu); color: var(--sari); padding: 0 10px; }
+  .t3 p { font-family: 'Plus Jakarta Sans'; font-weight: 700; margin-top: 18px; font-size: 1.1rem; }
+  .t3 .btn { background: var(--yesil); color: #fff; border: 3px solid var(--koyu); box-shadow: 6px 6px 0 var(--koyu); font-family: 'Archivo Black'; }
+  .t3 .kutu { position: absolute; border: 3px solid var(--koyu); box-shadow: 8px 8px 0 var(--koyu); }
+  .t3 .k1 { right: 60px; top: 60px; width: 220px; height: 220px; background: var(--mavi); border-radius: 50%; }
+  .t3 .k2 { right: 220px; bottom: 50px; width: 180px; height: 120px; background: #fff; }
+  .t3 .k3 { right: 70px; bottom: 80px; width: 110px; height: 110px; background: var(--yesil); transform: rotate(12deg); }
+
+  /* 4 Minimal */
+  .t4 { background: #fff; text-align: center; display: grid; place-items: center; }
+  .t4 .ic { max-width: 900px; margin: 0 auto; }
+  .t4 small { color: var(--yesil); font-weight: 800; letter-spacing: .1em; }
+  .t4 h3 { font-size: clamp(2.6rem, 7vw, 5.6rem); line-height: 1; letter-spacing: -.05em; margin-top: 12px; }
+  .t4 h3 b { color: var(--mavi); }
+  .t4 p { color: #6b7280; font-size: 1.2rem; margin-top: 18px; }
+  .t4 .btn { background: var(--koyu); color: #fff; border-radius: 999px; }
+  .t4 .btn + .btn { background: transparent; color: var(--mavi); }
+
+  /* 5 Bento (mevcut) */
+  .t5 { background: #FBFAF7; display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; padding: 32px; }
+  .t5 .ic { padding: 24px; }
+  .t5 h3 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); letter-spacing: -.04em; line-height: 1.02; }
+  .t5 h3 em { font-style: normal; color: var(--mavi); }
+  .t5 p { color: #5B6475; margin-top: 14px; }
+  .t5 .btn { background: var(--mavi); color: #fff; border-radius: 999px; }
+  .t5 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .t5 .grid div { border-radius: 24px; padding: 20px; font-weight: 800; font-size: 1.3rem; display: flex; align-items: flex-end; color: #fff; letter-spacing: -.02em; }
+  @media (max-width: 700px) { .t5 { grid-template-columns: 1fr; } .t5 .grid { min-height: 260px; } }
+
+  /* 6 Devre kartı */
+  .t6 { background: #0B1F3A; color: #E6F0FF; font-family: 'Space Grotesk'; }
+  .t6 .kod { font-family: 'JetBrains Mono'; color: var(--yesil); font-size: .95rem; }
+  .t6 h3 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.02; letter-spacing: -.03em; margin-top: 10px; }
+  .t6 h3 span { color: var(--sari); }
+  .t6 p { color: #9FB1D1; margin-top: 14px; font-size: 1.1rem; }
+  .t6 .btn { background: var(--yesil); color: #0B1F3A; border-radius: 8px; font-family: 'JetBrains Mono'; }
+  .t6 svg { position: absolute; right: 0; top: 0; height: 100%; width: 55%; }
+
+  /* 7 Uzay keşif */
+  .t7 { background: radial-gradient(ellipse at 75% 30%, #2C5BC0 0%, #1F4696 25%, #0E1E45 70%); color: #fff; }
+  .t7::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(1.5px 1.5px at 20% 30%, #fff, transparent), radial-gradient(1px 1px at 60% 70%, #fff, transparent), radial-gradient(1.5px 1.5px at 80% 20%, #fff, transparent), radial-gradient(1px 1px at 40% 85%, #fff, transparent), radial-gradient(1px 1px at 90% 60%, #fff, transparent), radial-gradient(1.5px 1.5px at 10% 70%, #fff, transparent), radial-gradient(1px 1px at 50% 15%, #fff, transparent); }
+  .t7 h3 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.02; letter-spacing: -.03em; }
+  .t7 p { color: #C7D3EE; margin-top: 14px; font-size: 1.1rem; }
+  .t7 .btn { background: var(--sari); color: var(--koyu); border-radius: 999px; }
+  .t7 .gezegen { position: absolute; right: 90px; top: 80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #9BD36F, var(--yesil) 50%, #2F5E17); box-shadow: 0 0 80px rgba(100,162,60,.5); }
+  .t7 .halka { position: absolute; right: 30px; top: 180px; width: 380px; height: 70px; border: 4px solid var(--sari); border-radius: 50%; transform: rotate(-14deg); }
+  .t7 .ay { position: absolute; right: 380px; bottom: 60px; width: 60px; height: 60px; border-radius: 50%; background: #E9E4D8; }
+
+  /* 8 Seviye haritası */
+  .t8 { background: #EAF4E2; font-family: 'Baloo 2'; }
+  .t8 h3 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1; color: var(--mavi); }
+  .t8 p { font-family: 'Nunito'; font-weight: 700; margin-top: 12px; font-size: 1.1rem; color: #34513a; }
+  .t8 .btn { background: var(--mavi); color: #fff; border-radius: 16px; box-shadow: 0 6px 0 #15326E; font-family: 'Baloo 2'; font-size: 1.15rem; }
+  .t8 svg { position: absolute; right: 30px; top: 30px; width: 520px; height: 400px; }
+
+  /* 9 Clay / yumuşak 3D */
+  .t9 { background: linear-gradient(135deg, #E3ECFB, #F0F7EA); font-family: 'Nunito'; }
+  .t9 h3 { font-family: 'Baloo 2'; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1; color: #22356b; }
+  .t9 p { margin-top: 14px; font-size: 1.1rem; color: #4a5a7a; font-weight: 700; }
+  .t9 .btn { background: var(--mavi); color: #fff; border-radius: 22px; box-shadow: inset 0 -6px 0 rgba(0,0,0,.18), 0 14px 24px -10px rgba(31,70,150,.7); }
+  .t9 .s { position: absolute; border-radius: 40px; box-shadow: inset -12px -14px 24px rgba(0,0,0,.14), inset 12px 12px 22px rgba(255,255,255,.55), 0 24px 40px -18px rgba(0,0,0,.35); }
+  .t9 .s1 { right: 230px; top: 70px; width: 180px; height: 180px; background: #7FA8EA; border-radius: 50%; }
+  .t9 .s2 { right: 70px; top: 130px; width: 170px; height: 140px; background: #9CCB76; }
+  .t9 .s3 { right: 190px; bottom: 50px; width: 230px; height: 110px; background: #F6C867; border-radius: 60px; }
+
+  /* 10 Editoryal */
+  .t10 { background: #FAF8F3; display: grid; grid-template-columns: 1.2fr 1fr; }
+  .t10 .ic { padding: 56px; }
+  .t10 small { font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .78rem; border-bottom: 2px solid var(--koyu); padding-bottom: 6px; }
+  .t10 h3 { font-family: 'Fraunces'; font-weight: 800; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.02; letter-spacing: -.02em; margin-top: 22px; }
+  .t10 h3 i { color: var(--mavi); font-weight: 600; }
+  .t10 p { margin-top: 18px; font-size: 1.12rem; color: #3b4252; max-width: 42ch; }
+  .t10 .btn { color: var(--koyu); border-bottom: 2px solid var(--yesil); padding: 0 0 4px; }
+  .t10 .foto { background: repeating-linear-gradient(45deg, #E7E1D4 0 14px, #EFEADF 14px 28px); display: grid; place-items: center; color: #6b6458; font-weight: 700; position: relative; }
+  .t10 .foto span { position: absolute; left: -40px; bottom: 40px; background: var(--yesil); color: #fff; padding: 18px 22px; font-family: 'Fraunces'; font-size: 1.2rem; max-width: 220px; }
+  @media (max-width: 700px) { .t10 { grid-template-columns: 1fr; } .t10 .foto { min-height: 220px; } .t10 .foto span { left: 16px; } }
+</style>
+</head>
+<body>
+
+<div class="bas">
+  <h1>10 tema fikri</h1>
+  <p>Her biri ana sayfanın üst kısmı (hero). Hepsinde marka renkleri: mavi #1F4696, yeşil #64A23C, sarı #F4B63F, krem #F6F2EA.</p>
+</div>
+
+<!-- 1 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">01</span><h2>Mühendis Defteri</h2><span>kareli kâğıt · teknik çizim · el yazısı notlar</span></div>
+  <div class="sahne t1">
+    <div class="ic">
+      <span class="el">bugünkü proje →</span>
+      <h3>Hayal et. Çiz. Kodla. Çalıştır.</h3>
+      <p>Bir makine mühendisinin defterinden çocuklar için STEM, robotik ve kodlama.</p>
+      <a class="btn" href="#">Deneme dersi al</a>
+    </div>
+    <svg class="gizle-m" viewBox="0 0 420 320" fill="none" stroke="#1F4696" stroke-width="2.5">
+      <rect x="60" y="120" width="220" height="110" rx="14"/>
+      <circle cx="110" cy="250" r="30"/><circle cx="230" cy="250" r="30"/>
+      <circle cx="110" cy="250" r="8"/><circle cx="230" cy="250" r="8"/>
+      <rect x="150" y="70" width="70" height="50" rx="8"/>
+      <circle cx="172" cy="94" r="7" fill="#64A23C" stroke="none"/><circle cx="198" cy="94" r="7" fill="#64A23C" stroke="none"/>
+      <path d="M185 70 V40 M185 40 l-10 -10 M185 40 l10 -10"/>
+      <path d="M60 300 H280" stroke-dasharray="6 6"/><path d="M60 292 v16 M280 292 v16"/>
+      <text x="150" y="318" font-family="Caveat" font-size="22" fill="#1F4696" stroke="none">22 cm</text>
+      <path d="M300 160 C340 150 360 120 370 90" stroke="#64A23C"/>
+      <text x="300" y="80" font-family="Caveat" font-size="24" fill="#64A23C" stroke="none">sensör!</text>
+    </svg>
+  </div>
+  <p class="not"><b>Neden:</b> Senin makine mühendisliği geçmişini doğrudan markanın kimliği yapar. Hiçbir rakip sitede yok. <b>Kime uygun:</b> Güven arayan veli.</p>
+</section>
+
+<!-- 2 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">02</span><h2>Krem Kâğıt Kolaj</h2><span>Instagram şablonunun web hali</span></div>
+  <div class="sahne t2">
+    <div class="cerceve"></div>
+    <div class="ic">
+      <span class="yk">Üreten</span>
+      <h3>çocuklar için STEM ve kodlama</h3>
+      <p>4–12 yaş · Zekeriyaköy'de yüz yüze, Türkiye geneli online.</p>
+      <a class="btn" href="#">Ücretsiz deneme dersi</a>
+    </div>
+    <div class="polaroid gizle-m"><div></div><i>ilk robotumuz!</i></div>
+  </div>
+  <p class="not"><b>Neden:</b> Instagram'dan gelen veli aynı dünyaya girdiğini hisseder; marka bütünlüğü en yüksek seçenek. <b>Risk:</b> Diğerlerinden daha az "modern" durur.</p>
+</section>
+
+<!-- 3 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">03</span><h2>Neo-Brutalist Blok</h2><span>kalın çizgi · düz renk · cesur</span></div>
+  <div class="sahne t3">
+    <div class="ic">
+      <h3>Ekranı <span>tüketme,</span> üret!</h3>
+      <p>Robotik, kodlama ve STEM, 4–12 yaş.</p>
+      <a class="btn" href="#">DENEME DERSİ →</a>
+    </div>
+    <div class="kutu k1 gizle-m"></div><div class="kutu k2 gizle-m"></div><div class="kutu k3 gizle-m"></div>
+  </div>
+  <p class="not"><b>Neden:</b> Çok dikkat çekici ve genç; LEGO hissine en yakın olanı. <b>Risk:</b> Bazı velilere fazla "bağırgan" gelebilir.</p>
+</section>
+
+<!-- 4 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">04</span><h2>Ultra Minimal</h2><span>beyaz · dev tipografi · tek vurgu rengi</span></div>
+  <div class="sahne t4">
+    <div class="ic">
+      <small>4–12 YAŞ · STEM · ROBOTİK · KODLAMA</small>
+      <h3>Düşünmeyi <b>öğrenen</b> çocuklar.</h3>
+      <p>Az ama öz. Gerisini çocuğunuzun projeleri anlatsın.</p>
+      <a class="btn" href="#">Deneme dersi</a> <a class="btn" href="#">Programlar →</a>
+    </div>
+  </div>
+  <p class="not"><b>Neden:</b> Premium ve sakin; fotoğraflar iyi olursa çok şık durur. <b>Risk:</b> Kaliteli fotoğraf yoksa boş görünür.</p>
+</section>
+
+<!-- 5 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">05</span><h2>Bento Modern</h2><span>şu anki modern taslak</span></div>
+  <div class="sahne t5">
+    <div class="ic">
+      <h3>Ekranı tüketen değil, <em>üreten</em> çocuklar.</h3>
+      <p>Zekeriyaköy'de yüz yüze, Türkiye'nin her yerinden online.</p>
+      <a class="btn" href="#">Ücretsiz deneme dersi →</a>
+    </div>
+    <div class="grid">
+      <div style="background:var(--mavi)">Yaparak öğrenme</div>
+      <div style="background:var(--sari);color:#0E2350">Makine mühendisi</div>
+      <div style="background:var(--yesil)">Yüz yüze & online</div>
+      <div style="background:#fff;color:var(--mavi)">4 – 12</div>
+    </div>
+  </div>
+  <p class="not"><b>Neden:</b> Dengeli, güncel, her içeriğe uyar. <b>Risk:</b> Son 2 yılda çok yaygınlaştı, ayırt edicilik orta.</p>
+</section>
+
+<!-- 6 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">06</span><h2>Devre Kartı</h2><span>koyu lacivert · devre yolları · kod yazısı</span></div>
+  <div class="sahne t6">
+    <div class="ic">
+      <span class="kod">&gt; led.yak() ✓</span>
+      <h3>Çocuğunuzun ilk <span>devresi</span> burada yanar.</h3>
+      <p>Arduino, sensörler ve kodlama; 10–12 yaş için gerçek mühendislik.</p>
+      <a class="btn" href="#">deneme_dersi()</a>
+    </div>
+    <svg class="gizle-m" viewBox="0 0 500 460" fill="none" stroke-width="3" stroke-linecap="round">
+      <g stroke="#1F4696"><path d="M0 80 H180 V180 H320"/><path d="M0 260 H120 V340 H260 V240 H420"/><path d="M500 60 H380 V140"/><path d="M500 380 H340 V300"/><path d="M220 0 V100"/><path d="M240 460 V380"/></g>
+      <g stroke="#64A23C"><path d="M60 400 H200 V420"/><path d="M420 240 V180 H460"/></g>
+      <rect x="300" y="140" width="120" height="100" rx="8" fill="#13305A" stroke="#3E6BC4"/>
+      <g fill="#3E6BC4" stroke="none"><rect x="312" y="128" width="8" height="12"/><rect x="336" y="128" width="8" height="12"/><rect x="360" y="128" width="8" height="12"/><rect x="384" y="128" width="8" height="12"/><rect x="312" y="240" width="8" height="12"/><rect x="336" y="240" width="8" height="12"/><rect x="360" y="240" width="8" height="12"/><rect x="384" y="240" width="8" height="12"/></g>
+      <circle cx="180" cy="80" r="8" fill="#F4B63F" stroke="none"/><circle cx="180" cy="80" r="18" fill="#F4B63F" opacity=".25" stroke="none"/>
+      <circle cx="260" cy="340" r="7" fill="#64A23C" stroke="none"/><circle cx="380" cy="140" r="7" fill="#64A23C" stroke="none"/><circle cx="120" cy="260" r="7" fill="#F4B63F" stroke="none"/>
+    </svg>
+  </div>
+  <p class="not"><b>Neden:</b> Teknolojik ve "büyük çocuk" hissi; 10–12 yaş ve online Arduino için çok iyi. <b>Risk:</b> 4–6 yaş velisine soğuk gelebilir.</p>
+</section>
+
+<!-- 7 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">07</span><h2>Keşif / Uzay</h2><span>derin mavi · gezegenler · merak</span></div>
+  <div class="sahne t7">
+    <div class="ic">
+      <h3>Merakın sınırı yok. Biz de koymuyoruz.</h3>
+      <p>Bilim, robotik ve kodlamayla her hafta yeni bir keşif.</p>
+      <a class="btn" href="#">Keşfe başla →</a>
+    </div>
+    <div class="gezegen gizle-m"></div><div class="halka gizle-m"></div><div class="ay gizle-m"></div>
+  </div>
+  <p class="not"><b>Neden:</b> Çocukların gözünde en heyecanlısı; mavi markaya doğal uyar. <b>Risk:</b> Uzay teması içerikte sürdürülmezse sadece süs kalır.</p>
+</section>
+
+<!-- 8 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">08</span><h2>Seviye Haritası</h2><span>oyunlaştırılmış yol · yaş grupları = seviyeler</span></div>
+  <div class="sahne t8">
+    <div class="ic">
+      <h3>Çocuğunuz hangi seviyede?</h3>
+      <p>4 yaştan 12 yaşa, adım adım bir mühendislik yolculuğu.</p>
+      <a class="btn" href="#">Seviyeni bul ▶</a>
+    </div>
+    <svg class="gizle-m" viewBox="0 0 520 400" fill="none">
+      <path d="M40 360 C140 360 120 260 220 260 S320 160 380 150 S470 60 480 40" stroke="#64A23C" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 26"/>
+      <g font-family="Baloo 2" font-weight="800" text-anchor="middle">
+        <circle cx="60" cy="355" r="38" fill="#F4B63F" stroke="#0F172A" stroke-width="3"/><text x="60" y="352" font-size="20" fill="#0F172A">4–6</text><text x="60" y="372" font-size="12" fill="#0F172A">Keşif</text>
+        <circle cx="230" cy="258" r="42" fill="#64A23C" stroke="#0F172A" stroke-width="3"/><text x="230" y="256" font-size="22" fill="#fff">7–9</text><text x="230" y="276" font-size="12" fill="#fff">Yapım</text>
+        <circle cx="390" cy="148" r="46" fill="#1F4696" stroke="#0F172A" stroke-width="3"/><text x="390" y="146" font-size="22" fill="#fff">10–12</text><text x="390" y="166" font-size="12" fill="#fff">Mühendis</text>
+        <path d="M470 50 l12 -30 l12 30 l-12 -8z" fill="#F4B63F" stroke="#0F172A" stroke-width="3"/>
+      </g>
+    </svg>
+  </div>
+  <p class="not"><b>Neden:</b> Velinin "hangi program bana göre?" sorusunu görselle anında cevaplar; devamlılığı (bir sonraki seviye) satar. <b>Risk:</b> Seviyeler net tanımlı olmalı.</p>
+</section>
+
+<!-- 9 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">09</span><h2>Yumuşak 3D (Clay)</h2><span>pastel · şişkin şekiller · sıcak</span></div>
+  <div class="sahne t9">
+    <div class="ic">
+      <h3>Öğrenmek bu kadar eğlenceli olabilir.</h3>
+      <p>Küçük ellerle büyük projeler. 4–12 yaş STEM ve kodlama.</p>
+      <a class="btn" href="#">Deneme dersi</a>
+    </div>
+    <div class="s s1 gizle-m"></div><div class="s s2 gizle-m"></div><div class="s s3 gizle-m"></div>
+  </div>
+  <p class="not"><b>Neden:</b> En sıcak ve en "küçük çocuk dostu" görünüm; 4–9 yaş velisini yakalar. <b>Risk:</b> 10–12 yaş için fazla çocuksu kalabilir.</p>
+</section>
+
+<!-- 10 -->
+<section class="fikir">
+  <div class="etiket"><span class="no">10</span><h2>Editoryal Dergi</h2><span>serif başlık · büyük fotoğraf · hikâye</span></div>
+  <div class="sahne t10">
+    <div class="ic">
+      <small>Sarıyer STEM Academy</small>
+      <h3>Geleceğin mühendisleri <i>bugün</i> soru sormayı öğreniyor.</h3>
+      <p>Bir makine mühendisinin kurduğu, çocukların deneyerek düşünmeyi öğrendiği bir atölye.</p>
+      <a class="btn" href="#">Hikâyemizi okuyun →</a>
+    </div>
+    <div class="foto">[Büyük atölye fotoğrafı]<span>"Cevabı değil, soruyu öğretiyoruz."</span></div>
+  </div>
+  <p class="not"><b>Neden:</b> Ciddi, güven veren, premium; kurum iş birlikleri ve okullar için de iyi. <b>Risk:</b> Çocuklara hitap etmez, iyi fotoğraf ister.</p>
+</section>
+
+</body>
+</html>
