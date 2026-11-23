@@ -9,304 +9,294 @@
 <meta property="og:description" content="4–12 yaş için robotik, kodlama ve mühendislik dersleri.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"EducationalOrganization","name":"Sarıyer STEM Academy","url":"https://sariyerstemacademy.com","telephone":"+905421320904","email":"sariyerstemacademy@gmail.com","areaServed":["Sarıyer","İstanbul","Türkiye"],"description":"4–12 yaş çocuklar için proje tabanlı robotik, kodlama ve mühendislik eğitimi.","sameAs":["https://www.instagram.com/sariyerstemacademy/","https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/"]}
 </script>
 <style>
-/* VOICE: kendinden emin bir mühendislik akademisi — ama çocuklar için; kısa, net, veli diliyle
-   IDEA: Mechorix düzeni (dev başlık, köşeli etiket, dev rakamlar, sarı buton) bir çocuk atölyesine çevrildi
-   PICTURE: lacivert teknik çizim zemininde sarı robot kol, bir LEGO tuğlasını yerine koyuyor
-   COLOUR and TYPE: LEGO paleti — kırmızı ana renk, sarı üst bar ve vurgu, mavi/yeşil destek, siyah koyu bantlar; Archivo 800 başlık, Inter metin
-   LAYOUT: tam genişlik bantlar, en fazla 1240px içerik, 900px altında tek sütun */
-:root{color-scheme:light;--navy:#D01012;--navy2:#1B1B1B;--yellow:#FFCF00;--yellow2:#E0AE00;--orange:#006CB7;--sky:#006CB7;--red:#D01012;--bg:#FFFFFF;--soft:#F4F6FA;--ink:#0E1424;--muted:#5A6376;--line:#DCE1EA}
+/* VOICE: oyuncak mağazası kadar neşeli, okul kadar güvenilir; kısa veli dili
+   IDEA: LEGO sitesinin düzeni — ince duyuru şeridi, beyaz menü, yuvarlak köşeli büyük banner, "yaşa göre seç" renkli kutular, ürün kartı gibi program kartları, renkli tanıtım kutuları
+   PICTURE: mavi panelde sarı robot kol tuğlayı yerine koyuyor; her program kartında kendi çizimi
+   COLOUR and TYPE: beyaz zemin, siyah metin; sarı, mavi, yeşil, kırmızı düz renk alanları; Figtree 800 başlık
+   LAYOUT: en fazla 1240px, kartlar ızgarada, 900px altında tek sütun */
+:root{color-scheme:light;--ink:#1B1B1B;--muted:#5E5E5E;--line:#E3E3E3;--soft:#F5F5F5;--yellow:#FFCF00;--red:#D01012;--blue:#006CB7;--green:#00A850;--orange:#FF8A00;--r:10px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:Archivo,Inter,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;font:700 16px/1 Archivo,sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.btn-y{background:var(--yellow);color:var(--navy2)}.btn-y:hover{background:#FFDA33}
-.btn-o{border-color:rgba(255,255,255,.5);color:#fff}.btn-o:hover{border-color:#fff}
-.btn-n{background:var(--navy);color:#fff}
-.btn svg{width:16px;height:16px}
-/* köşeli etiket */
-.tag{display:inline-block;padding:9px 16px;font:500 15px/1 Inter,sans-serif;background:var(--soft);
- background-image:linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor);
- background-repeat:no-repeat;background-size:10px 1.5px,1.5px 10px,10px 1.5px,1.5px 10px,10px 1.5px,1.5px 10px,10px 1.5px,1.5px 10px;
- background-position:0 0,0 0,100% 0,100% 0,0 100%,0 100%,100% 100%,100% 100%;margin-bottom:28px}
-.tag.dark{background-color:rgba(255,255,255,.08);color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.sec{padding:clamp(40px,6vw,80px) 0}
+.sec h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:24px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:24px}
+.row h2{margin:0}
+.more{font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:6px;font:700 17px/1 Figtree,sans-serif;text-decoration:none;border:2px solid transparent;transition:background .15s,transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-k{background:var(--ink);color:#fff}.btn-k:hover{background:#000}
+.btn-w{background:#fff;color:var(--ink);border-color:var(--ink)}.btn-w:hover{background:var(--soft)}
+.btn-y{background:var(--yellow);color:var(--ink)}.btn-y:hover{background:#FFDA33}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 
-/* üst menü */
-header{position:sticky;top:0;z-index:20;background:var(--yellow);color:var(--navy2)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(5vw,16px);max-width:1340px;margin:0 auto}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 20px/1 Archivo,sans-serif;letter-spacing:-.02em}
-.logo b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--navy);border:3px solid #fff;box-shadow:0 0 0 2px var(--navy2);font-size:13px;color:var(--yellow)}
-.logo span small{display:block;font:600 11px/1.3 Inter,sans-serif;letter-spacing:.02em;color:var(--navy)}
-nav{display:flex;align-items:center;gap:30px}
-nav a{text-decoration:none;font:600 15px/1 Inter,sans-serif;opacity:.88}nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
-.menu{display:none;background:none;border:2px solid var(--navy2);color:var(--navy2);width:48px;height:48px;font:700 15px Inter;cursor:pointer}
+/* duyuru şeridi + menü */
+.promo{background:var(--yellow);text-align:center;font:600 15px/1.3 Figtree,system-ui,sans-serif;padding:10px 16px}
+.promo a{font-weight:800}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px/1.05 Figtree,system-ui,sans-serif}
+.logo b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#13254A;border:3px solid var(--orange);color:var(--yellow);font-size:13px}
+.logo small{display:block;font:700 11px/1.2 Figtree,system-ui,sans-serif;color:var(--muted);letter-spacing:.04em}
+nav{display:flex;gap:26px;flex:1}
+nav a{text-decoration:none;font-weight:700;font-size:16px;padding:24px 0;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--ink)}
+.bar .btn{min-height:44px;padding:0 18px;font-size:16px}
+.menu{display:none;margin-left:auto;padding:0 14px;height:46px;border:2px solid var(--ink);border-radius:6px;background:#fff;font:700 15px Figtree,system-ui,sans-serif;cursor:pointer}
 
-/* hero */
-.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding-bottom:0}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:44px 44px}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
-.hero h1{font-size:clamp(46px,7.4vw,104px);font-weight:900}
-.hero h1 em{font-style:normal;color:var(--yellow)}
-.hero p{font-size:clamp(17px,1.6vw,20px);max-width:34em;color:rgba(255,255,255,.9);margin:26px 0 34px}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.hero .copy{padding-bottom:clamp(56px,8vw,112px)}
-.art{position:relative;align-self:stretch;display:flex;align-items:flex-end}
-.art svg{width:100%;height:auto;display:block}
-.card{position:absolute;right:0;top:12%;width:min(270px,70%);background:#fff;color:var(--ink);padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
-.card strong{display:block;font:800 19px/1.15 Archivo,sans-serif;letter-spacing:-.02em;margin-bottom:6px}
-.card span{font-size:14px;color:var(--muted)}
+/* banner */
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);border-radius:var(--r);overflow:hidden;margin-top:24px;min-height:440px}
+.hero .txt{background:var(--yellow);padding:clamp(28px,4.5vw,64px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:900;letter-spacing:-.035em;line-height:1}
+.hero p{margin:0;font-size:clamp(17px,1.5vw,20px);max-width:30em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero .pic{background:var(--blue);position:relative;display:flex;align-items:flex-end;justify-content:center;padding:24px 24px 0;
+ background-image:radial-gradient(rgba(255,255,255,.14) 2px,transparent 2.5px);background-size:26px 26px}
+.hero .pic svg{width:100%;max-width:560px;height:auto;display:block}
+.badge{position:absolute;left:20px;top:20px;background:#fff;border-radius:999px;padding:8px 16px;font:700 14px Figtree,system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 .arm{transform-box:view-box;transform-origin:300px 395px;animation:sway 5s ease-in-out infinite alternate}
 @keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2deg)}}
-@media (prefers-reduced-motion:reduce){.arm{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media (prefers-reduced-motion:reduce){.arm{animation:none}html{scroll-behavior:auto}}
 
-/* hakkımızda + rakamlar */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
-.about h2{font-size:clamp(38px,5.4vw,72px)}
-.about .lead{font:600 clamp(20px,2vw,27px)/1.35 Archivo,sans-serif;letter-spacing:-.015em;margin:0 0 24px}
-.about p{color:var(--muted);margin:0 0 28px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--line)}
-.stat{padding:28px 24px 0 0}
-.stat .big{font-size:clamp(54px,7.5vw,112px);font-weight:900;letter-spacing:-.05em}
-.stat div:last-child{font:600 17px/1.3 Archivo,sans-serif;color:#8A93A5;margin-top:10px}
+/* yaşa göre seç */
+.ages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.age{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:190px;padding:22px 24px;border-radius:var(--r);background:var(--c);color:var(--t,#fff);text-decoration:none;overflow:hidden;transition:transform .15s}
+.age:hover{transform:translateY(-3px)}
+.age strong{font:900 clamp(64px,7vw,96px)/.9 Figtree,system-ui,sans-serif;letter-spacing:-.05em}
+.age span{font:700 18px/1.3 Figtree,system-ui,sans-serif;position:relative}
+.age i{position:absolute;right:-18px;bottom:-18px;width:120px;height:80px;border-radius:10px;background:rgba(255,255,255,.18)}
+.age i::before,.age i::after{content:"";position:absolute;top:-16px;width:26px;height:16px;border-radius:5px 5px 0 0;background:inherit}
+.age i::before{left:18px}.age i::after{left:58px}
 
-/* programlar */
-.soft{background:var(--soft)}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px}
-.head h2{font-size:clamp(36px,4.6vw,60px);max-width:13em}
-.head p{max-width:28em;color:var(--muted);margin:0}
+/* program kartları */
 .progs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.prog{background:#fff;padding:30px 28px;display:flex;flex-direction:column;gap:14px;border-top:6px solid var(--c)}
-.prog .age{font:900 clamp(44px,4.4vw,60px)/1 Archivo,sans-serif;letter-spacing:-.04em;color:var(--navy)}
-.prog .age small{font-size:.38em;letter-spacing:0;color:var(--muted);margin-left:6px}
-.prog h3{font-size:24px}
+.prog{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;background:#fff;scroll-margin-top:100px}
+.prog .img{background:var(--c);aspect-ratio:16/10;display:grid;place-items:center;position:relative}
+.prog .img svg{width:62%;height:auto}
+.prog .img em{position:absolute;left:14px;top:14px;font:800 14px Figtree,system-ui,sans-serif;font-style:normal;background:#fff;border-radius:999px;padding:5px 12px}
+.prog .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.prog h3{font-size:22px}
 .prog p{margin:0;color:var(--muted)}
-.gain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:700 14px Inter}
-.gain i{font-style:normal;background:var(--soft);padding:6px 12px;border-radius:99px;font-weight:600}
-.tools{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.gain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:700}
+.gain i{font-style:normal;font-weight:600;background:var(--soft);border-radius:999px;padding:5px 11px}
+.tools{font-size:14px;color:var(--muted);margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
 
-/* ders modelleri */
-.dark{background:var(--navy2);color:#fff}
-.dark .head p{color:#C8C8C8}
-.models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.18)}
-.model{padding:30px 26px 6px 0}
-.model h3{font-size:24px;margin-bottom:10px}
-.model p{margin:0;color:#C8C8C8;font-size:16px}
-.model svg{width:44px;height:44px;margin-bottom:22px}
-.refs{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.refs span{padding:12px 18px;border:1px solid var(--line);background:#fff;font:700 16px/1.2 Archivo,sans-serif}
+/* tanıtım kutuları */
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tile{border-radius:var(--r);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px;min-height:250px;background:var(--c);color:var(--t,#fff);position:relative;overflow:hidden}
+.tile h3{font-size:clamp(24px,2.4vw,32px);max-width:12em}
+.tile p{margin:0;max-width:26em;opacity:.95}
+.tile .btn{margin-top:auto;align-self:flex-start}
+.tile svg{position:absolute;right:18px;bottom:18px;width:84px;height:84px;opacity:.9}
+
+/* neden biz */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;background:var(--soft);border-radius:var(--r);padding:clamp(24px,3vw,36px)}
+.why div{display:flex;gap:14px;align-items:flex-start}
+.why svg{flex:none;width:40px;height:40px}
+.why b{display:block;font-size:18px;margin-bottom:2px}
+.why span{color:var(--muted);font-size:15px}
+.refs{display:flex;flex-wrap:wrap;gap:10px}
+.refs span{padding:12px 18px;border:1px solid var(--line);border-radius:999px;font-weight:700}
 
 /* sss */
-.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px)}
-.faq h2{font-size:clamp(36px,4.6vw,60px)}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px)}
 details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font:700 20px/1.3 Archivo,sans-serif;letter-spacing:-.01em}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:700 19px/1.3 Figtree,system-ui,sans-serif}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:28px;line-height:.9;color:var(--red)}
-details[open] summary::after{content:"–"}
-details p{margin:0 0 22px;color:var(--muted);max-width:40em}
+summary::after{content:"";flex:none;width:12px;height:12px;margin-top:5px;border-right:3px solid;border-bottom:3px solid;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:10px}
+details p{margin:0 0 20px;color:var(--muted);max-width:40em}
 
-/* son çağrı */
-.final{background:var(--yellow);color:var(--navy2)}
-.final .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:32px}
-.final h2{font-size:clamp(36px,5vw,68px);max-width:12em}
-.final .contact{font:600 16px/1.7 Inter;margin-top:16px}
-footer{background:var(--navy2);color:#C8C8C8;padding:40px max(5vw,16px);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-footer a{color:#fff;text-decoration:none;margin-right:20px}footer a:hover{text-decoration:underline}
-.top{position:fixed;right:22px;bottom:22px;width:56px;height:56px;border-radius:50%;border:0;background:var(--yellow);color:var(--navy2);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
+/* iletişim + alt bilgi */
+.final{background:var(--red);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,52px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.final h2{margin:0 0 10px;font-size:clamp(28px,3.6vw,46px);max-width:14em}
+.final .contact{font-weight:600}
+footer{background:var(--ink);color:#CFCFCF;margin-top:clamp(40px,6vw,80px);padding:48px 0 28px;font-size:15px}
+.cols{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
+footer h4{color:#fff;margin:0 0 12px;font-size:16px}
+footer a{display:block;color:#CFCFCF;text-decoration:none;padding:4px 0}footer a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid #3A3A3A;margin-top:32px;padding-top:20px;font-size:14px}
+.top{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;border:0;background:var(--yellow);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
 .top.on{opacity:1;pointer-events:auto}.top svg{width:20px;height:20px}
 
-@media(max-width:1000px){.models{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){
- nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--yellow);flex-direction:column;align-items:flex-start;gap:0;padding:8px max(5vw,16px) 22px}
- nav.open{display:flex}nav a{padding:14px 0;font-size:17px}nav .btn{margin-top:10px}
- .menu{display:block}
- .hero .wrap,.about,.faq{grid-template-columns:minmax(0,1fr)}
- .hero .copy{padding-bottom:0}.art{margin-top:8px}
- .progs{grid-template-columns:minmax(0,1fr)}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;padding:6px max(4vw,16px) 18px;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}nav a{padding:14px 0;border:0}
+ .menu{display:block}.bar>.btn{display:none}
+ .hero,.faq{grid-template-columns:minmax(0,1fr)}
+ .progs,.tiles,.why{grid-template-columns:minmax(0,1fr)}
+ .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:560px){.models,.stats{grid-template-columns:minmax(0,1fr)}.card{position:static;width:auto;margin:0 0 -1px}.art{flex-direction:column;align-items:stretch}.cta .btn{width:100%;justify-content:center}}
+@media(max-width:600px){.ages{grid-template-columns:minmax(0,1fr)}.age{min-height:116px;flex-direction:row;align-items:center;gap:18px}.age strong{font-size:64px}.age span{flex:1}.hero .cta .btn{flex:1 1 100%}}
 </style>
 </head>
 <body>
 
+<div class="promo">Online derslerle Türkiye'nin her yerinden katılın · <a class="wa" href="#">WhatsApp'tan bilgi alın →</a></div>
+
 <header>
- <div class="bar">
+ <div class="wrap bar">
   <a class="logo" href="#"><b>SSA</b><span>Sarıyer<small>STEM ACADEMY</small></span></a>
   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
   <nav id="nav">
+   <a href="#yas">Yaşa göre</a>
    <a href="#programlar">Programlar</a>
    <a href="#dersler">Ders modelleri</a>
-   <a href="#hakkimizda">Hakkımızda</a>
    <a href="#sss">SSS</a>
-   <a class="btn btn-n wa" href="#">WhatsApp'tan yaz <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
   </nav>
+  <a class="btn btn-k wa" href="#">WhatsApp'tan yaz</a>
  </div>
 </header>
 
-<section class="band hero">
- <div class="wrap">
-  <div class="copy">
-   <span class="tag dark">4–12 yaş · robotik, kodlama, mühendislik</span>
-   <h1>Ekrana bakmasın, <em>üretsin.</em></h1>
-   <p>Çocuğunuz robotunu kendisi kurar, kodlar ve çalıştırır. Sarıyer ve İstanbul'da yüz yüze, Türkiye'nin her yerinden online dersler.</p>
+<main class="wrap">
+ <section class="hero">
+  <div class="txt">
+   <h1>Ekrana bakmasın, üretsin.</h1>
+   <p>4–12 yaş çocuklar için robotik, kodlama ve mühendislik dersleri. Çocuğunuz robotunu kendisi kurar, kodlar ve çalıştırır.</p>
    <div class="cta">
-    <a class="btn btn-y wa" href="#">WhatsApp'tan bilgi al <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
-    <a class="btn btn-o" href="#programlar">Programları gör</a>
+    <a class="btn btn-k wa" href="#">WhatsApp'tan bilgi al</a>
+    <a class="btn btn-w" href="#programlar">Programları gör</a>
    </div>
   </div>
-  <div class="art">
-   <div class="card"><strong>Dersleri bir makine mühendisi tasarlar.</strong><span>Ceren Koçyiğit · Kurucu ve eğitmen</span></div>
+  <div class="pic">
+   <span class="badge">Dersleri bir makine mühendisi tasarlar</span>
    <svg viewBox="20 230 400 262" role="img" aria-label="Sarı bir robot kol, renkli bir yapı tuğlasını diğer tuğlanın üstüne yerleştiriyor">
-    <ellipse cx="270" cy="484" rx="250" ry="12" fill="#000" opacity=".25"/>
+    <rect x="20" y="478" width="400" height="20" fill="#00579A"/>
     <rect x="50" y="446" width="72" height="34" rx="4" fill="#00A850"/>
     <g fill="#00A850"><rect x="58" y="439" width="14" height="8" rx="2"/><rect x="80" y="439" width="14" height="8" rx="2"/><rect x="102" y="439" width="14" height="8" rx="2"/></g>
     <rect x="60" y="410" width="52" height="34" rx="4" fill="#FFFFFF"/>
     <g fill="#FFFFFF"><rect x="66" y="403" width="12" height="8" rx="2"/><rect x="86" y="403" width="12" height="8" rx="2"/></g>
-    <rect x="128" y="446" width="68" height="34" rx="4" fill="#1B1B1B"/>
-    <g fill="#1B1B1B"><rect x="136" y="439" width="12" height="8" rx="2"/><rect x="156" y="439" width="12" height="8" rx="2"/><rect x="176" y="439" width="12" height="8" rx="2"/></g>
-    <rect x="128" y="474" width="68" height="6" fill="#000"/>
-    <rect x="232" y="436" width="136" height="44" rx="10" fill="#111111"/>
-    <rect x="232" y="436" width="136" height="8" rx="4" fill="#3A3A3A"/>
-    <rect x="262" y="400" width="76" height="40" rx="8" fill="#2B2B2B"/>
+    <rect x="128" y="446" width="68" height="34" rx="4" fill="#D01012"/>
+    <g fill="#D01012"><rect x="136" y="439" width="12" height="8" rx="2"/><rect x="156" y="439" width="12" height="8" rx="2"/><rect x="176" y="439" width="12" height="8" rx="2"/></g>
+    <rect x="128" y="474" width="68" height="6" fill="#A00C0E"/>
+    <rect x="232" y="436" width="136" height="44" rx="10" fill="#1B1B1B"/>
+    <rect x="232" y="436" width="136" height="8" rx="4" fill="#444"/>
+    <rect x="262" y="400" width="76" height="40" rx="8" fill="#2E2E2E"/>
     <g class="arm">
      <line x1="304" y1="399" x2="166" y2="283" stroke="#E0AE00" stroke-width="52" stroke-linecap="round"/>
      <line x1="300" y1="395" x2="162" y2="279" stroke="#FFCF00" stroke-width="46" stroke-linecap="round"/>
-     <line x1="290" y1="380" x2="168" y2="277" stroke="#FFE680" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+     <line x1="290" y1="380" x2="168" y2="277" stroke="#FFE680" stroke-width="7" stroke-linecap="round"/>
      <line x1="165" y1="282" x2="165" y2="384" stroke="#E0AE00" stroke-width="38" stroke-linecap="round"/>
      <line x1="162" y1="279" x2="162" y2="381" stroke="#FFCF00" stroke-width="34" stroke-linecap="round"/>
-     <line x1="153" y1="290" x2="153" y2="372" stroke="#FFE680" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+     <line x1="153" y1="290" x2="153" y2="372" stroke="#FFE680" stroke-width="5" stroke-linecap="round"/>
      <circle cx="162" cy="279" r="30" fill="#FFCF00" stroke="#E0AE00" stroke-width="6"/>
      <circle cx="162" cy="279" r="13" fill="#1B1B1B"/><circle cx="162" cy="279" r="5" fill="#FFCF00"/>
      <rect x="142" y="378" width="40" height="18" rx="4" fill="#1B1B1B"/>
-     <rect x="136" y="392" width="9" height="40" rx="3" fill="#111111"/>
-     <rect x="179" y="392" width="9" height="40" rx="3" fill="#111111"/>
-     <rect x="145" y="402" width="34" height="30" rx="4" fill="#006CB7"/>
-     <rect x="145" y="426" width="34" height="6" fill="#004F87"/>
+     <rect x="136" y="392" width="9" height="40" rx="3" fill="#111"/>
+     <rect x="179" y="392" width="9" height="40" rx="3" fill="#111"/>
+     <rect x="145" y="402" width="34" height="30" rx="4" fill="#FF8A00"/>
+     <rect x="145" y="426" width="34" height="6" fill="#D46F00"/>
     </g>
     <circle cx="300" cy="395" r="36" fill="#FFCF00" stroke="#E0AE00" stroke-width="6"/>
     <circle cx="300" cy="395" r="16" fill="#1B1B1B"/><circle cx="300" cy="395" r="6" fill="#FFCF00"/>
-    <path d="M172 438v-4M162 440l-4-3M182 440l4-3" stroke="#FFCF00" stroke-width="3" stroke-linecap="round"/>
    </svg>
   </div>
- </div>
-</section>
+ </section>
 
-<section class="band" id="hakkimizda">
- <div class="wrap">
-  <div class="about">
-   <div>
-    <span class="tag">Hakkımızda</span>
-    <h2>Mühendis gözüyle, çocuk diliyle.</h2>
-   </div>
-   <div>
-    <p class="lead">Sarıyer STEM Academy, 4–12 yaş çocuklara robotik, kodlama ve mühendislik düşüncesini proje yaparak öğretir.</p>
-    <p>Derslerimizi bir makine mühendisi tasarlar ve yürütür. Çocuklar dener, yanılır, düzeltir; sonunda kendi yaptıkları çalışan bir projeyle dersten çıkar. Ezber yok, oyun ve deney var.</p>
-    <a class="btn btn-n wa" href="#">Çocuğum için bilgi al</a>
-   </div>
-  </div>
-  <div class="stats">
-   <div class="stat"><div class="big">4–12</div><div>yaş aralığı</div></div>
-   <div class="stat"><div class="big">5</div><div>anlaşmalı anaokulu, Sarıyer</div></div>
-   <div class="stat"><div class="big">3</div><div>yaşa özel program</div></div>
-   <div class="stat"><div class="big">1:1</div><div>birebir ders seçeneği</div></div>
-  </div>
- </div>
-</section>
+ <section class="sec" id="yas">
+  <h2>Yaşa göre seç</h2>
+  <div class="ages" id="ages"></div>
+ </section>
 
-<section class="band soft" id="programlar">
- <div class="wrap">
-  <div class="head">
-   <div><span class="tag" style="background-color:#fff">Programlar</span><h2>Çocuğunuzun yaşına göre program</h2></div>
-   <p>Teknolojiyi değil, çocuğunuzun ne kazanacağını konuşuyoruz. Her yaş grubunda ders sonunda elle tutulur bir proje var.</p>
-  </div>
+ <section id="programlar">
+  <div class="row"><h2 style="font-size:clamp(28px,3.4vw,42px)">Programlar</h2><a class="more wa" href="#">Hangisi uygun, birlikte seçelim →</a></div>
   <div class="progs" id="progs"></div>
- </div>
-</section>
+ </section>
 
-<section class="band dark" id="dersler">
- <div class="wrap">
-  <div class="head">
-   <div><span class="tag dark">Ders modelleri</span><h2>Size uyan şekilde</h2></div>
-   <p>Paket ve fiyat bilgisini çocuğunuzun yaşına ve hedefine göre WhatsApp'tan paylaşıyoruz.</p>
+ <section class="sec" id="dersler">
+  <h2>Size uyan ders modeli</h2>
+  <div class="tiles" id="tiles"></div>
+ </section>
+
+ <section>
+  <div class="why">
+   <div><svg viewBox="0 0 40 40" fill="none" stroke="#006CB7" stroke-width="2.6" stroke-linejoin="round"><circle cx="20" cy="20" r="7"/><path d="M20 5v5M20 30v5M5 20h5M30 20h5M9 9l3.5 3.5M27.5 27.5 31 31M9 31l3.5-3.5M27.5 12.5 31 9"/></svg><p style="margin:0"><b>Mühendis eğitmen</b><span>Dersleri bir makine mühendisi tasarlar ve yürütür.</span></p></div>
+   <div><svg viewBox="0 0 40 40" fill="none" stroke="#00A850" stroke-width="2.6" stroke-linejoin="round"><rect x="6" y="16" width="28" height="16" rx="3"/><path d="M11 16v-4h6v4M23 16v-4h6v4"/></svg><p style="margin:0"><b>Proje ile öğrenme</b><span>Her derste kendi yaptığı, çalışan bir proje.</span></p></div>
+   <div><svg viewBox="0 0 40 40" fill="none" stroke="#D01012" stroke-width="2.6" stroke-linejoin="round"><path d="M20 35s11-10 11-19a11 11 0 0 0-22 0c0 9 11 19 11 19z"/><circle cx="20" cy="16" r="4"/></svg><p style="margin:0"><b>Sarıyer'de ve online</b><span>Evinizde, anlaşmalı mekânlarda ya da Zoom'da.</span></p></div>
   </div>
-  <div class="models" id="models"></div>
- </div>
-</section>
+ </section>
 
-<section class="band">
- <div class="wrap">
-  <span class="tag">Referanslar</span>
-  <h2 style="font-size:clamp(32px,4vw,52px)">Birlikte çalıştığımız anaokulları</h2>
+ <section class="sec">
+  <h2>Birlikte çalıştığımız anaokulları</h2>
   <div class="refs" id="refs"></div>
- </div>
-</section>
+ </section>
 
-<section class="band soft" id="sss">
- <div class="wrap faq">
-  <div><span class="tag" style="background-color:#fff">SSS</span><h2>Velilerin en çok sorduğu sorular</h2></div>
+ <section class="faq" id="sss">
+  <h2 style="font-size:clamp(28px,3.4vw,42px)">Sık sorulan sorular</h2>
   <div id="faq"></div>
- </div>
-</section>
+ </section>
 
-<section class="band final">
- <div class="wrap">
-  <div>
-   <h2>Çocuğunuz için doğru programı birlikte seçelim.</h2>
-   <div class="contact">Telefon / WhatsApp: +90 542 132 09 04<br>E-posta: sariyerstemacademy@gmail.com</div>
+ <section class="sec">
+  <div class="final">
+   <div>
+    <h2>Çocuğunuz için doğru programı birlikte seçelim.</h2>
+    <div class="contact">Telefon / WhatsApp: +90 542 132 09 04 · sariyerstemacademy@gmail.com</div>
+   </div>
+   <a class="btn btn-y wa" href="#">WhatsApp'tan yaz</a>
   </div>
-  <a class="btn btn-n wa" href="#">WhatsApp'tan yaz <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
- </div>
-</section>
+ </section>
+</main>
 
 <footer>
  <div class="wrap">
-  <div>© <span id="yil">2026</span> Sarıyer STEM Academy · Sarıyer, İstanbul</div>
-  <div>
-   <a href="https://www.instagram.com/sariyerstemacademy/">Instagram</a>
-   <a href="https://www.facebook.com/share/19pdQq8f33/">Facebook</a>
-   <a href="https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/">LinkedIn</a>
+  <div class="cols">
+   <div><a class="logo" href="#" style="color:#fff"><b>SSA</b><span>Sarıyer<small style="color:#9A9A9A">STEM ACADEMY</small></span></a><p style="margin:14px 0 0;max-width:22em">4–12 yaş için proje tabanlı robotik, kodlama ve mühendislik eğitimi.</p></div>
+   <div><h4>Programlar</h4><a href="#p-4">4–6 yaş</a><a href="#p-6">6–8 yaş</a><a href="#p-8">8–12 yaş</a></div>
+   <div><h4>Dersler</h4><a href="#dersler">Online birebir</a><a href="#dersler">Yüz yüze birebir</a><a href="#dersler">Okullar için</a></div>
+   <div><h4>Bizi takip edin</h4><a href="https://www.instagram.com/sariyerstemacademy/">Instagram</a><a href="https://www.facebook.com/share/19pdQq8f33/">Facebook</a><a href="https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/">LinkedIn</a></div>
   </div>
+  <div class="copy">© <span id="yil">2026</span> Sarıyer STEM Academy · Sarıyer, İstanbul</div>
  </div>
 </footer>
 
-<button class="top" id="top" aria-label="Sayfanın başına dön"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10 16V4M4 10l6-6 6 6"/></svg></button>
+<button class="top" id="top" aria-label="Sayfanın başına dön"><svg viewBox="0 0 20 20" fill="none" stroke="#1B1B1B" stroke-width="2.4"><path d="M10 16V4M4 10l6-6 6 6"/></svg></button>
 
 <script>
 {
  const WA='https://wa.me/905421320904?text='+encodeURIComponent('Merhaba, çocuğum için ders hakkında bilgi almak istiyorum.');
  document.querySelectorAll('.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
 
- const progs=[
-  {age:'4–6',c:'#FFCF00',t:'Oyunla ilk algoritma',d:'Bee-Bot ile yön ve sıralama, hikâyeli görevler, kâğıt devreler. Okuma yazma gerekmez.',g:['Sıralama','Problem çözme','Dikkat'],tools:'Bee-Bot, ScratchJr, kâğıt devre'},
-  {age:'6–8',c:'#006CB7',t:'Kendi robotunu kur, kodla',d:'LEGO SPIKE Essential ile model kurar, blok kodla hareket ettirir, test edip geliştirir.',g:['Tasarım','Temel kodlama','Takım çalışması'],tools:'LEGO SPIKE Essential, Scratch'},
-  {age:'8–12',c:'#00A850',t:'Gerçek elektronik projeler',d:'Arduino ve sensörlerle mesafe alarmı gibi çalışan projeler yapar; kodunu kendi yazar.',g:['Elektronik','Mantıksal düşünme','Hata ayıklama'],tools:'Arduino, Makey Makey, mBlock, Scratch'}
+ const ages=[
+  {n:'4+',l:'4–6 yaş · Oyunla ilk algoritma',c:'#FFCF00',t:'#1B1B1B',id:'p-4'},
+  {n:'6+',l:'6–8 yaş · Robotunu kur, kodla',c:'#006CB7',id:'p-6'},
+  {n:'8+',l:'8–12 yaş · Elektronik projeler',c:'#00A850',id:'p-8'}
  ];
- document.getElementById('progs').innerHTML=progs.map(p=>`<article class="prog" style="--c:${p.c}"><div class="age">${p.age}<small>yaş</small></div><h3>${p.t}</h3><p>${p.d}</p><div class="gain">Kazandığı: ${p.g.map(x=>`<i>${x}</i>`).join('')}</div><div class="tools">${p.tools}</div></article>`).join('');
+ document.getElementById('ages').innerHTML=ages.map(a=>`<a class="age" href="#${a.id}" style="--c:${a.c};${a.t?'--t:'+a.t:''}"><strong>${a.n}</strong><span>${a.l} →</span><i></i></a>`).join('');
+
+ const art={
+  robot:'<rect x="30" y="50" width="140" height="90" rx="40" fill="#fff"/><rect x="30" y="118" width="140" height="22" rx="11" fill="#1B1B1B"/><circle cx="75" cy="88" r="12" fill="#1B1B1B"/><circle cx="125" cy="88" r="12" fill="#1B1B1B"/><circle cx="79" cy="84" r="4" fill="#fff"/><circle cx="129" cy="84" r="4" fill="#fff"/><path d="M100 30v20" stroke="#1B1B1B" stroke-width="6" stroke-linecap="round"/><circle cx="100" cy="26" r="8" fill="#D01012"/><path d="M88 108q12 8 24 0" stroke="#1B1B1B" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="55" cy="146" r="10" fill="#1B1B1B"/><circle cx="145" cy="146" r="10" fill="#1B1B1B"/>',
+  bricks:'<rect x="30" y="100" width="100" height="44" rx="5" fill="#FFCF00"/><g fill="#FFCF00"><rect x="40" y="90" width="18" height="12" rx="3"/><rect x="71" y="90" width="18" height="12" rx="3"/><rect x="102" y="90" width="18" height="12" rx="3"/></g><rect x="70" y="56" width="100" height="44" rx="5" fill="#D01012"/><g fill="#D01012"><rect x="80" y="46" width="18" height="12" rx="3"/><rect x="111" y="46" width="18" height="12" rx="3"/><rect x="142" y="46" width="18" height="12" rx="3"/></g><rect x="134" y="100" width="44" height="44" rx="5" fill="#fff"/><circle cx="156" cy="122" r="12" fill="#1B1B1B"/><circle cx="156" cy="122" r="4" fill="#fff"/>',
+  board:'<rect x="24" y="40" width="152" height="104" rx="8" fill="#0B6B3A"/><rect x="24" y="40" width="152" height="104" rx="8" fill="none" stroke="#fff" stroke-width="4"/><rect x="70" y="74" width="56" height="34" rx="3" fill="#1B1B1B"/><g fill="#C8C8C8"><rect x="36" y="52" width="10" height="10"/><rect x="50" y="52" width="10" height="10"/><rect x="64" y="52" width="10" height="10"/><rect x="78" y="52" width="10" height="10"/><rect x="92" y="52" width="10" height="10"/><rect x="106" y="52" width="10" height="10"/></g><path d="M150 118v-30h20" stroke="#FFCF00" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="150" cy="122" r="9" fill="#D01012"/><circle cx="150" cy="122" r="16" fill="#D01012" opacity=".25"/><path d="M40 128h40" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'
+ };
+ const progs=[
+  {id:'p-4',age:'4–6 yaş',c:'#FFCF00',a:'robot',t:'Oyunla ilk algoritma',d:'Yerde ilerleyen robotlarla yön ve sıralama, hikâyeli görevler, kâğıt devreler. Okuma yazma gerekmez.',g:['Sıralama','Problem çözme','Dikkat'],tools:'Bee-Bot, ScratchJr, kâğıt devre'},
+  {id:'p-6',age:'6–8 yaş',c:'#006CB7',a:'bricks',t:'Kendi robotunu kur, kodla',d:'Model kurar, blok kodla hareket ettirir, test edip geliştirir.',g:['Tasarım','Temel kodlama','Takım çalışması'],tools:'LEGO® SPIKE™ Essential, Scratch'},
+  {id:'p-8',age:'8–12 yaş',c:'#00A850',a:'board',t:'Gerçek elektronik projeler',d:'Sensörlerle mesafe alarmı gibi çalışan projeler yapar; kodunu kendisi yazar.',g:['Elektronik','Mantıksal düşünme','Hata ayıklama'],tools:'Arduino, Makey Makey, mBlock, Scratch'}
+ ];
+ document.getElementById('progs').innerHTML=progs.map(p=>`<article class="prog" id="${p.id}"><div class="img" style="--c:${p.c}"><em>${p.age}</em><svg viewBox="0 0 200 170" aria-hidden="true">${art[p.a]}</svg></div><div class="body"><h3>${p.t}</h3><p>${p.d}</p><div class="gain">Kazandığı: ${p.g.map(x=>`<i>${x}</i>`).join('')}</div><div class="tools">${p.tools}</div></div></article>`).join('');
 
  const ic={
-  home:'<path d="M6 22 24 8l18 14v18H6z"/><path d="M19 40V28h10v12"/>',
-  screen:'<rect x="5" y="9" width="38" height="24" rx="2"/><path d="M17 40h14M24 33v7"/>',
-  group:'<circle cx="16" cy="17" r="6"/><circle cx="32" cy="17" r="6"/><path d="M5 38c1-7 6-10 11-10s10 3 11 10M21 38c1-7 6-10 11-10s10 3 11 10"/>',
-  school:'<path d="M4 18 24 8l20 10-20 10z"/><path d="M12 22v10c4 4 20 4 24 0V22"/>'
+  screen:'<rect x="10" y="16" width="64" height="42" rx="4"/><path d="M30 70h24M42 58v12"/>',
+  home:'<path d="M12 40 42 14l30 26v32H12z"/><path d="M34 72V52h16v20"/>',
+  group:'<circle cx="28" cy="30" r="10"/><circle cx="56" cy="30" r="10"/><path d="M8 70c2-12 10-18 20-18s18 6 20 18M36 70c2-12 10-18 20-18s18 6 20 18"/>',
+  school:'<path d="M6 32 42 14l36 18-36 18z"/><path d="M20 40v16c8 8 36 8 44 0V40"/>'
  };
- const models=[
-  {i:'home',t:'Birebir yüz yüze',d:'Evinizde, çocuğunuzun hızına ve ilgisine göre.'},
-  {i:'screen',t:'Online birebir',d:"Zoom'da canlı ders, Türkiye'nin her yerinden."},
-  {i:'group',t:'Küçük grup',d:'Robotik kodlama ve Arduino grupları, ayda 4 ders.'},
-  {i:'school',t:'Okul ve anaokulları',d:'Sınıf içi STEM dersleri, atölyeler ve tanıtım dersleri.'}
+ const tiles=[
+  {c:'#006CB7',i:'screen',t:'Online birebir dersler',d:"Zoom'da canlı ders. Türkiye'nin her yerinden, çocuğunuzun hızında.",b:'Bilgi al'},
+  {c:'#FFCF00',tc:'#1B1B1B',i:'home',t:'Yüz yüze birebir',d:'Sarıyer ve İstanbul\'da, evinizde. Setleri eğitmen getirir.',b:'Bilgi al'},
+  {c:'#D01012',i:'group',t:'Küçük grup dersleri',d:'Robotik kodlama ve Arduino grupları, ayda 4 ders.',b:'Grupları sor'},
+  {c:'#1B1B1B',i:'school',t:'Okul ve anaokulları için',d:'Sınıf içi STEM dersleri, atölyeler ve tanıtım dersleri.',b:'Teklif iste'}
  ];
- document.getElementById('models').innerHTML=models.map(m=>`<div class="model"><svg viewBox="0 0 48 48" fill="none" stroke="#FFCF00" stroke-width="2.6" stroke-linejoin="round">${ic[m.i]}</svg><h3>${m.t}</h3><p>${m.d}</p></div>`).join('');
+ document.getElementById('tiles').innerHTML=tiles.map(x=>`<div class="tile" style="--c:${x.c};${x.tc?'--t:'+x.tc:''}"><h3>${x.t}</h3><p>${x.d}</p><a class="btn ${x.tc?'btn-k':'btn-w'} wa" href="${WA}" target="_blank" rel="noopener">${x.b}</a><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">${ic[x.i]}</svg></div>`).join('');
 
  const refs=['Çiçekli Bahçe Anaokulu','Sarıyer Mini Mini Anaokulu','Çilek Anaokulu Zekeriyaköy','Çilek Anaokulu Tarabya','Özel Mini Koza Anaokulu'];
  document.getElementById('refs').innerHTML=refs.map(r=>`<span>${r}</span>`).join('');
@@ -316,14 +306,13 @@ footer a{color:#fff;text-decoration:none;margin-right:20px}footer a:hover{text-d
   ['Robot ve setleri biz mi almalıyız?','Hayır. Yüz yüze derslerde setleri eğitmen getirir. Online derslerde gereken bir malzeme varsa ders öncesinde bildirilir.'],
   ['Dersler nerede yapılıyor?','Birebir dersler evinizde ya da online. Grup dersleri ve atölyeler Sarıyer ve İstanbul\'daki anlaşmalı mekânlarda.'],
   ['Online ders için ne gerekli?','Bilgisayar ve internet bağlantısı yeterli. Dersler Zoom üzerinden canlı yapılır.'],
-  ['Çocuğum için hangi program uygun?','WhatsApp\'tan çocuğunuzun yaşını ve ilgi alanını yazın; uygun programı ve paketi birlikte belirleyelim.']
+  ['Fiyatlar ne kadar?','Paket ve fiyat bilgisini çocuğunuzun yaşına ve hedefine göre WhatsApp\'tan paylaşıyoruz.']
  ];
  document.getElementById('faq').innerHTML=faq.map(([q,a],n)=>`<details${n?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
 
  const menu=document.getElementById('menu'),nav=document.getElementById('nav');
  menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
  nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
-
  const top=document.getElementById('top');
  addEventListener('scroll',()=>top.classList.toggle('on',scrollY>600),{passive:true});
  top.addEventListener('click',()=>scrollTo({top:0}));
