@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çocuklar için Arduino Dersi (8–12 yaş) | Sarıyer STEM Academy</title>
+<link rel="canonical" href="https://www.sariyerstemacademy.com/arduino-dersi/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="8–12 yaş için Arduino dersi: sensör, LED ve buzzer ile gerçek devreler. Sarıyer'de evde birebir ya da Türkiye geneli online. Makine mühendisi eğitmenle, proje proje.">
+<meta property="og:title" content="Çocuklar için Arduino Dersi (8–12 yaş) | Sarıyer STEM Academy">
+<meta property="og:description" content="8–12 yaş için Arduino dersi: sensör, LED ve buzzer ile gerçek devreler. Sarıyer'de evde birebir ya da Türkiye geneli online. Makine mühendisi eğitmenle, proje proje.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sariyerstemacademy.com/arduino-dersi/">
+<meta property="og:image" content="https://www.sariyerstemacademy.com/og.jpg">
+<meta property="og:site_name" content="Sarıyer STEM Academy">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#FFFCF7">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://www.sariyerstemacademy.com/"},{"@type":"ListItem","position":2,"name":"Çocuklar için Arduino dersi","item":"https://www.sariyerstemacademy.com/arduino-dersi/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Çocuklar için Arduino dersi","serviceType":"Robotik kodlama ve STEM eğitimi","description":"8–12 yaş için Arduino dersi: sensör, LED ve buzzer ile gerçek devreler. Sarıyer'de evde birebir ya da Türkiye geneli online. Makine mühendisi eğitmenle, proje proje.","url":"https://www.sariyerstemacademy.com/arduino-dersi/","provider":{"@id":"https://www.sariyerstemacademy.com/#org"},"areaServed":[{"@type":"AdministrativeArea","name":"Sarıyer, İstanbul"},{"@type":"Country","name":"Türkiye"}],"audience":{"@type":"PeopleAudience","suggestedMinAge":4,"suggestedMaxAge":12},"image":"https://www.sariyerstemacademy.com/img/prog812.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Daha önce hiç kodlama yapmamış çocuk Arduino'ya başlayabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. İlk dersler en temelden başlar ve her ders çocuğun kendi seviyesinden devam eder."}},{"@type":"Question","name":"Arduino dersi online olur mu?","acceptedAnswer":{"@type":"Answer","text":"Olur. Ekipmanı adresinize ulaştırıyoruz; çocuğunuz Zoom'da canlı derste devresini kendi masasında kurar."}},{"@type":"Question","name":"Evde lehim ya da tehlikeli bir işlem var mı?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Projeler lehimsiz, tak-çıkar kablolar ve düşük voltajla çalışan parçalarla yapılır."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Düzen: önce telefon. Sıcak beyaz zemin, yumuşak renkli bloklar, büyük yuvarlak köşeli gerçek fotoğraflar, altta uygulama gibi sekme çubuğu. */
+  --bg:#FFFCF7; --ink:#14224A; --navy:#1B3478; --muted:#56628A;
+  --sky:#E6F2FF; --butter:#FFF0BF; --peach:#FFE5D4;
+  --orange:#F58A1F; --yellow:#FFC933; --wa:#0F8544; --line:#ECE5D8; --card:#FFFFFF;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:24px; --r-sm:14px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;padding-bottom:86px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.65rem,6vw,2.5rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+section{scroll-margin-top:76px}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.sec{padding:56px 0}
+.lead{color:var(--muted);font-size:1.05rem;max-width:58ch;margin-top:10px}
+.tint-sky{background:var(--sky)}.tint-butter{background:var(--butter)}.tint-peach{background:var(--peach)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:2px solid transparent;font:700 1rem/1 var(--font);text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:var(--card);color:var(--navy);border-color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem;color:var(--navy)}
+
+/* ÜST ÇUBUK */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1rem;line-height:1.1;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:50%}
+.top nav{display:none;gap:20px;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--ink)}
+.top nav a:hover{color:var(--orange)}
+.top .call{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sky);color:var(--navy)}
+.top .call svg{width:22px;height:22px}
+.top .btn{display:none;min-height:44px;padding:0 18px;font-size:.95rem}
+
+/* KARŞILAMA */
+.hero{padding:28px 0 44px}
+.hero-grid{display:grid;gap:28px}
+.hello{display:inline-flex;align-items:center;gap:10px;background:var(--butter);border-radius:999px;padding:6px 16px 6px 6px;font-weight:700;font-size:.95rem}
+.hello img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--peach)}
+.hero h1{font-size:clamp(2.1rem,9.2vw,3.9rem);font-weight:800;margin-top:16px}
+.hero .lead{font-size:1.1rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.cta-row .btn{flex:1 1 200px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:36px 36px 36px 120px}
+.sticker{position:absolute;left:-6px;bottom:22px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:1.05rem;padding:12px 18px;border-radius:18px;transform:rotate(-4deg);box-shadow:0 8px 20px rgba(20,34,74,.18)}
+.sticker small{display:block;font-weight:600;font-size:.8rem}
+
+/* PROGRAMLAR */
+.grid3{display:grid;gap:18px;margin-top:28px}
+.prog{background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.prog img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.prog .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.age{align-self:flex-start;background:var(--navy);color:#fff;font-weight:700;font-size:.85rem;padding:4px 12px;border-radius:999px}
+.prog p{color:var(--muted)}
+.gains{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:2px 0 6px}
+.gains li{background:var(--sky);color:var(--navy);font-weight:600;font-size:.85rem;padding:5px 11px;border-radius:999px}
+.prog .btn{margin-top:auto;min-height:46px}
+
+/* INSTAGRAM */
+.rail-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.rail-btns{display:flex;gap:8px}
+.rail-btns button{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:var(--card);color:var(--navy);cursor:pointer;display:grid;place-items:center}
+.rail-btns svg{width:20px;height:20px}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -20px 0;padding:4px 20px 14px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.reel{flex:0 0 min(52vw,210px);min-width:0;scroll-snap-align:start;text-decoration:none}
+.reel .ph{position:relative;border-radius:20px;overflow:hidden;background:var(--card)}
+.reel img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.reel .play{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(20,34,74,.78);display:grid;place-items:center}
+.reel .play svg{width:14px;height:14px}
+.reel b{display:block;margin-top:10px;font-size:.95rem;line-height:1.3}
+.reel span{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+.guides{display:grid;gap:18px;margin-top:34px}
+.guide{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;text-decoration:none}
+.guide img{width:112px;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.guide p{color:var(--muted);font-size:.92rem;margin-top:6px}
+.more{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* GALERİ */
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin-top:28px}
+.gallery figure{margin:0;min-width:0}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.gallery b{display:block;margin-top:9px;font-size:.95rem;line-height:1.25}
+.gallery span{display:block;color:var(--muted);font-size:.84rem;line-height:1.35;margin-top:2px}
+.show-all{margin-top:20px;width:100%}
+@media (max-width:639px){.gallery:not(.open) figure:nth-child(n+9){display:none}}
+@media (min-width:640px){.show-all{display:none}}
+.gallery.open + .show-all{display:none}
+h3.sub{font-size:1.4rem;font-weight:800}
+.clip{flex:0 0 min(52vw,210px);min-width:0;margin:0;scroll-snap-align:start}
+.clip video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:20px;display:block;background:var(--sky)}
+.clip b{display:block;margin-top:10px;font-size:.95rem;line-height:1.3}
+.clip span{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+
+/* YAKLAŞIM + HİKÂYELER */
+.steps{display:grid;gap:14px;margin-top:28px}
+.step{background:var(--card);border-radius:var(--r);padding:22px}
+.step .ico{width:46px;height:46px;border-radius:14px;background:var(--yellow);display:grid;place-items:center;margin-bottom:14px}
+.step .ico svg{width:24px;height:24px}
+.step p{color:var(--muted);margin-top:8px}
+.stories{display:grid;gap:18px;margin-top:28px}
+.story{background:var(--card);border-radius:var(--r);padding:26px 24px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.story blockquote{margin:0;font-size:1.25rem;font-weight:700;line-height:1.35;letter-spacing:-.01em}
+.story p{color:var(--muted)}
+.story a{font-weight:700;color:var(--navy)}
+
+/* DERS BİÇİMLERİ */
+.modes{display:grid;gap:12px;margin-top:28px}
+.mode{display:grid;grid-template-columns:52px 1fr;gap:16px;background:var(--card);border-radius:var(--r);padding:20px;border:1px solid var(--line)}
+.mode .ico{width:52px;height:52px;border-radius:16px;background:var(--sky);display:grid;place-items:center;color:var(--navy)}
+.mode .ico svg{width:26px;height:26px}
+.mode p{color:var(--muted);margin-top:4px}
+.mode small{display:block;margin-top:8px;font-weight:700;color:var(--navy);font-size:.88rem}
+.online{display:grid;gap:24px;margin-top:34px;align-items:center}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.duo img,.duo video{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block;background:var(--sky)}
+.duo figure{margin:0}
+.duo figcaption{font-size:.84rem;color:var(--muted);margin-top:8px;line-height:1.35}
+.ticks{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.ticks li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-weight:600}
+.ticks li::before{content:"";width:26px;height:26px;border-radius:50%;background:var(--wa) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/16px no-repeat}
+
+/* EĞİTMEN */
+.me{display:grid;gap:26px;align-items:center}
+.me-photo{background:var(--peach);border-radius:36px 120px 36px 36px;overflow:hidden;max-width:380px}
+.me-photo img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 0}
+.me-pics{position:relative;max-width:380px;padding-bottom:36px}
+.me-inset{position:absolute;right:-4px;bottom:0;width:40%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:5px solid var(--bg);transform:rotate(4deg);box-shadow:0 10px 24px rgba(20,34,74,.18)}
+.cred{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center;background:var(--card);border-radius:20px;padding:10px;margin-top:20px;max-width:52ch}
+.cred img{width:92px;aspect-ratio:1;object-fit:cover;object-position:60% 30%;border-radius:14px}
+.cred b{display:block;line-height:1.25}
+.cred span{display:block;color:var(--muted);font-size:.9rem;line-height:1.4;margin-top:3px}
+.me .role{font-weight:700;color:var(--orange);margin-top:6px}
+.me p.bio{margin-top:14px;font-size:1.05rem;max-width:58ch}
+.me .ticks{max-width:52ch}
+
+/* OKULLAR */
+.schools{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.schools li{background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.school-grid{display:grid;gap:22px}
+.school-photo{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 46%;border-radius:var(--r);margin-bottom:14px}
+.note{background:var(--card);border-radius:var(--r);padding:22px}
+.note p{color:var(--muted);margin-top:8px}
+.note + .note{margin-top:14px}
+
+/* SSS */
+.faq{display:grid;gap:10px;margin-top:26px;max-width:800px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0 20px}
+summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);transform:rotate(45deg);margin-top:-6px;transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+details p{padding:0 0 18px;color:var(--muted);max-width:64ch}
+
+/* İLETİŞİM */
+.contact{background:var(--navy);color:#fff;border-radius:32px;padding:30px 22px;display:grid;gap:28px}
+.contact h2{color:#fff}
+.contact .lead{color:#D5DEF7}
+fieldset{border:0;padding:0;margin:18px 0 0;min-width:0}
+legend{font-weight:700;padding:0;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid rgba(255,255,255,.45);font-weight:600;cursor:pointer}
+.opts input:checked + label{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.opts input:focus-visible + label{outline:3px solid var(--orange);outline-offset:3px}
+.preview{margin-top:18px;background:rgba(255,255,255,.1);border-radius:18px 18px 18px 4px;padding:14px 16px;font-size:.98rem}
+.contact .btn-wa{width:100%;margin-top:14px;background:#19A85A;min-height:56px;font-size:1.05rem}
+.direct{display:grid;gap:10px}
+.direct a{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:rgba(255,255,255,.08);border-radius:18px;padding:12px 14px;text-decoration:none}
+.direct .ico{width:44px;height:44px;border-radius:14px;background:#fff;color:var(--navy);display:grid;place-items:center}
+.direct svg{width:22px;height:22px}
+.direct b{display:block;line-height:1.2}
+.direct span{font-size:.9rem;color:#D5DEF7;overflow-wrap:anywhere}
+
+footer{padding:34px 0 20px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+/* ALT SEKME ÇUBUĞU (telefon) */
+.tabbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:8px 6px;box-shadow:0 10px 30px rgba(20,34,74,.18)}
+.tabbar a{display:grid;justify-items:center;gap:3px;text-decoration:none;font-size:.68rem;font-weight:700;color:var(--muted);padding:4px 0}
+.tabbar svg{width:23px;height:23px}
+.tabbar a.on{color:var(--navy)}
+.tabbar .tab-wa{color:var(--wa)}
+.tabbar .tab-wa i{width:54px;height:54px;margin-top:-30px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;border:4px solid var(--bg);box-shadow:0 6px 14px rgba(15,133,68,.35)}
+.tabbar .tab-wa svg{width:26px;height:26px}
+
+@media (min-width:640px){
+  .grid3,.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stories,.modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guides,.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gallery{gap:22px 18px}
+  .guide{grid-template-columns:1fr;align-items:start}
+  .guide img{width:100%}
+  .reel,.clip{flex-basis:210px}
+  .contact{padding:44px}
+}
+@media (min-width:900px){
+  body{padding-bottom:0;font-size:17px}
+  .sec{padding:84px 0}
+  .tabbar,.top .call{display:none}
+  .gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .top nav{display:flex}
+  .top .btn{display:inline-flex}
+  .hero{padding:56px 0 72px}
+  .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+  .cta-row .btn{flex:0 0 auto}
+  .online{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+  .me{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px}
+  .school-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
+  .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
+  .rail{margin-inline:0;padding-inline:0}
+}
+.greviews{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.gr-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.gr-score{margin:0;font-size:1.05rem}
+.gr-score b{font-weight:800}
+.gr-score span{color:var(--muted)}
+.gr-score .gr-stars{color:var(--orange);letter-spacing:2px}
+.gr-head a{font-weight:700;color:var(--navy)}
+.gr-list{display:grid;gap:14px;margin-top:16px}
+.gr{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px}
+.gr blockquote{margin:0;line-height:1.55}
+.gr figcaption{font-weight:700;margin-top:auto}
+.gr figcaption span{font-weight:500;color:var(--muted);margin-left:6px}
+@media (min-width:760px){.gr-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* MENÜ + SAYFALAR */
+.js .view[hidden]{display:none}
+.top nav a.on{color:var(--orange)}
+.top-actions{display:flex;align-items:center;gap:8px}
+.burger{width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer}
+.burger svg{width:22px;height:22px}
+.drawer{position:fixed;inset:0;z-index:50;background:var(--bg);padding:10px 20px 24px;display:flex;flex-direction:column;overflow-y:auto}
+.drawer[hidden]{display:none}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;height:54px;font-weight:800;font-size:1.1rem}
+.drawer nav{display:grid;margin-top:8px}
+.drawer nav a{display:flex;align-items:center;justify-content:space-between;min-height:58px;font-weight:700;font-size:1.25rem;letter-spacing:-.01em;text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer nav a::after{content:"";width:9px;height:9px;border-right:2.5px solid var(--muted);border-top:2.5px solid var(--muted);transform:rotate(45deg)}
+.drawer nav a.on{color:var(--orange)}
+.drawer-cta{display:grid;gap:10px;margin-top:auto;padding-top:24px}
+.menu-open body{overflow:hidden}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:22px 0 0}
+.trust li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 12px 11px}
+.trust b{display:block;font-size:1.05rem;letter-spacing:-.01em;line-height:1.2}
+.trust span{display:block;font-size:.78rem;color:var(--muted);line-height:1.3;margin-top:3px}
+.minis{display:grid;gap:12px;margin-top:24px}
+.mini{display:grid;grid-template-columns:118px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mini-img{position:relative;min-height:168px}
+.mini-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mini-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.mini-body p{color:var(--muted);font-size:.95rem;line-height:1.45}
+.mini-body .btn{min-height:42px;padding:0 16px;font-size:.92rem;margin-top:6px}
+.me-mini-wrap{max-width:760px}
+.me-mini{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center}
+.me-mini img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:50% 8%;background:var(--bg)}
+.me-mini h2{font-size:clamp(1.4rem,5.4vw,2.1rem)}
+.me-mini .role{font-weight:700;color:#B4570A;margin-top:4px}
+.me-mini-wrap .bio{margin-top:18px;font-size:1.05rem;max-width:58ch}
+.view > .sec:first-child,.view > .hero{scroll-margin-top:0}
+.cred .cred-ico{width:92px;height:92px;border-radius:14px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;margin-top:0}
+.cred .cred-ico svg{width:44px;height:44px}
+.cred + .cred{margin-top:10px}
+.hero-sub{font-size:clamp(1.15rem,4.6vw,1.45rem);font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--navy);margin-top:12px;max-width:26ch}
+.kicker{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:.82rem;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.slide{flex:0 0 min(72vw,300px);min-width:0;margin:0;scroll-snap-align:start}
+.slide img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid var(--line)}
+.fine{font-size:.85rem;color:var(--muted);margin-top:4px}
+.news{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border-radius:var(--r);padding:12px;margin-top:22px;text-decoration:none;max-width:640px}
+.news img{width:104px;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.news b{display:block;font-size:1.08rem;line-height:1.25;letter-spacing:-.01em}
+.news .kicker{margin-bottom:8px}
+.news .go{display:block;margin-top:8px;font-weight:700;font-size:.9rem;color:var(--navy);text-decoration:underline}
+h3.sub2{margin-top:28px;font-size:1.05rem}
+.band{background:var(--navy);color:#fff;padding:44px 0}
+.band h2{color:#fff;font-size:clamp(1.4rem,5.4vw,2.1rem);max-width:24ch}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:22px 0 0}
+.nums li{background:rgba(255,255,255,.09);border-radius:18px;padding:16px}
+.nums b{display:block;font-size:2rem;line-height:1;letter-spacing:-.03em;color:var(--yellow);font-variant-numeric:tabular-nums}
+.nums span{display:block;font-size:.88rem;line-height:1.35;color:#DCE4FA;margin-top:8px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+.badges li{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.86rem}
+.ways{display:grid;gap:14px;margin-top:24px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.way img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.way-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;flex:1}
+.way .ticks{margin:6px 0 10px;font-size:.96rem}
+.way .btn{margin-top:auto;min-height:48px;width:100%}
+@media (min-width:640px){.nums{grid-template-columns:repeat(4,minmax(0,1fr))}.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.minis{grid-template-columns:repeat(3,minmax(0,1fr))}.mini{grid-template-columns:1fr}.mini-img{min-height:0;aspect-ratio:4/3.6}.gallery.teaser{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px){.burger{display:none}.top nav.mainnav{display:flex}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.pt{font-size:clamp(1.65rem,6vw,2.5rem);font-weight:800}
+.lp-hero{display:grid;gap:26px;align-items:center}
+.lp-hero img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;display:block}
+.lp-hero .cta-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
+.crumbs{font-size:.88rem;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--navy);font-weight:600}
+.prose{max-width:68ch}
+.prose h2{font-size:clamp(1.35rem,4.6vw,1.8rem);margin-top:40px}
+.prose h2:first-child{margin-top:0}
+.prose p{margin-top:14px;line-height:1.65}
+.byline{margin-top:14px;font-size:.92rem;color:var(--muted)}
+.byline a{color:var(--navy);font-weight:700}
+.linklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.linklist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;font-weight:700;color:var(--navy);text-decoration:none}
+.linklist a span{display:block;font-weight:500;color:var(--muted);font-size:.92rem;margin-top:3px}
+.foot-links{display:grid;gap:18px;width:100%;padding-bottom:18px;margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,.18)}
+.foot-links b{display:block;margin-bottom:6px}
+.foot-links a{display:block;padding:4px 0;color:inherit}
+@media (min-width:760px){.lp-hero{grid-template-columns:1.15fr .85fr;gap:48px}.linklist{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/logo.webp" alt="Sarıyer STEM Academy logosu" width="44" height="44"><span>Sarıyer<br>STEM Academy</span></a>
+    <nav class="mainnav" aria-label="Ana menü">
+      <a href="/">Ana sayfa</a>
+      <a href="/dersler/">Dersler</a>
+      <a href="/projeler/">Projeler</a>
+      <a href="/veliler/">Veliler için</a>
+      <a href="/egitmen/">Eğitmen</a>
+      <a href="/okullar/">Okullar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="top-actions">
+      <a class="call" href="tel:+905421320904" aria-label="Ara: 0542 132 09 04"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg></a>
+      <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum.">WhatsApp'tan yaz</a>
+      <button type="button" class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-top">
+    <span>Menü</span>
+    <button type="button" class="burger" id="drawer-close" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <nav aria-label="Mobil menü">
+      <a href="/">Ana sayfa</a>
+      <a href="/dersler/">Dersler</a>
+      <a href="/projeler/">Projeler</a>
+      <a href="/veliler/">Veliler için</a>
+      <a href="/egitmen/">Eğitmen</a>
+      <a href="/okullar/">Okullar</a>
+      <a href="#iletisim">İletişim</a>
+  </nav>
+  <div class="drawer-cta">
+    <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg>WhatsApp'tan yaz</a>
+    <a class="btn btn-line" href="tel:+905421320904"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg>0542 132 09 04</a>
+  </div>
+</div>
+
+<main>
+<section class="sec tint-sky">
+  <div class="wrap lp-hero">
+    <div>
+      <nav class="crumbs" aria-label="Sayfa yolu"><a href="/">Ana sayfa</a> / Çocuklar için Arduino dersi</nav>
+      <h1 class="pt">Çocuklar için Arduino dersi: gerçek devreler, çalışan projeler</h1>
+      <p class="lead">8–12 yaş arası çocuklar sensör, LED ve buzzer ile gerçek dünyada çalışan sistemler kurar. Devreyi kendi bağlar, kodu kendi yazar, çalışmadığında nedenini kendi bulur.</p>
+      <ul class="ticks"><li>8–12 yaş için</li><li>Sarıyer'de evde birebir ya da online</li><li>Elektronik, kod yazma, kendi başına üretme</li><li>Makine mühendisi eğitmenle</li></ul>
+      <div class="cta-row"><a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, 8–12 yaş Arduino dersleri hakkında bilgi almak istiyorum.">Arduino dersi için yaz</a><a class="btn btn-line" href="/dersler/">Tüm dersler</a></div>
+    </div>
+    <img src="/img/prog812.webp" alt="Arduino ile kurulmuş trafik ışığı ve mesafe sensörü, yanında oyuncak arabalar" width="675" height="900">
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Arduino dersinde çocuk ne yapar?</h2>
+      <p>Arduino, üzerine sensör ve ışık bağlanabilen küçük bir elektronik karttır. Çocuk önce devreyi kurar: LED'i, direnci, kabloyu doğru yere takar. Sonra karta ne yapacağını söyleyen kodu yazar. Işık yanınca yaptığı şeyin gerçekten çalıştığını görür.</p>
+      <p>İlk projeler basittir: yanıp sönen bir LED, sırayla yanan bir trafik ışığı. Sonra sensörler gelir: yaklaşınca öten mesafe alarmı, suyu algılayan sensör, yaklaşınca tepki veren akıllı kutu.</p>
+      <h2>Neden 8 yaş ve sonrası?</h2>
+      <p>Arduino'da küçük parçalarla çalışılır ve kod yazıyla yazılır. Okuma yazması oturmuş, ince motor becerisi gelişmiş çocuklar bu yaşta keyif alarak ilerler. Daha küçük çocuklar için LEGO SPIKE ve Scratch daha doğru bir başlangıçtır.</p>
+      <h2>Mühendis eğitmenle fark ne?</h2>
+      <p>Ben makine mühendisiyim. Derste yalnızca "şunu şuraya tak" demem; akımın neden o yöne gittiğini, sensörün neyi ölçtüğünü çocuğun anlayacağı dille anlatırım. Amaç hazır projeyi kopyalamak değil, çocuğun bir sonraki projeyi kendi başına düşünebilmesi.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint-peach">
+  <div class="wrap">
+    <h2>Öğrencilerimizin elinden</h2>
+    <div class="gallery teaser">
+      <figure><img src="/img/g06.webp" alt="Güneş panelli ev" width="800" height="800" loading="lazy"><figcaption><b>Güneş panelli ev</b><span>Arduino su sensörü suyu algılıyor</span></figcaption></figure>
+      <figure><img src="/img/g07.webp" alt="Mesafe sensörlü akıllı kutu" width="800" height="800" loading="lazy"><figcaption><b>Mesafe sensörlü akıllı kutu</b><span>Arduino ile yaklaşınca tepki veriyor</span></figcaption></figure>
+      <figure><img src="/img/g12.webp" alt="Parça parça kurulum" width="800" height="800" loading="lazy"><figcaption><b>Parça parça kurulum</b><span>Motor, kablo, bağlantı</span></figcaption></figure>
+      <figure><img src="/img/g14.webp" alt="Römorklu araç" width="800" height="800" loading="lazy"><figcaption><b>Römorklu araç</b><span>Kendi kodladığı araç yolcularını taşıyor</span></figcaption></figure>
+    </div>
+    <div class="more"><a class="btn btn-navy" href="/projeler/">Tüm projeler ve videolar</a></div>
+  </div>
+</section>
+
+<section class="sec tint-butter">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <div class="faq">
+      <details open><summary>Daha önce hiç kodlama yapmamış çocuk Arduino'ya başlayabilir mi?</summary><p>Evet. İlk dersler en temelden başlar ve her ders çocuğun kendi seviyesinden devam eder.</p></details>
+      <details><summary>Arduino dersi online olur mu?</summary><p>Olur. Ekipmanı adresinize ulaştırıyoruz; çocuğunuz Zoom'da canlı derste devresini kendi masasında kurar.</p></details>
+      <details><summary>Evde lehim ya da tehlikeli bir işlem var mı?</summary><p>Hayır. Projeler lehimsiz, tak-çıkar kablolar ve düşük voltajla çalışan parçalarla yapılır.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Bunlar da ilginizi çekebilir</h2>
+    <div class="more"><a class="btn btn-line" href="/online-robotik-kodlama-dersi/">Online birebir ders</a><a class="btn btn-line" href="/rehber/scratch-mi-arduino-mu/">Scratch mi, Arduino mu?</a><a class="btn btn-line" href="/projeler/">Öğrenci projeleri</a></div>
+  </div>
+</section>
+
+<section class="sec" id="iletisim">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>İki dokunuşla yazın</h2>
+        <p class="lead">Seçin, mesajınız hazır olsun. Yazmanıza gerek kalmaz.</p>
+        <form id="quick" onsubmit="return false">
+          <fieldset>
+            <legend>Çocuğunuz kaç yaşında?</legend>
+            <div class="opts">
+              <input type="radio" name="age" id="age-1" value="4–6" checked><label for="age-1">4–6</label>
+              <input type="radio" name="age" id="age-2" value="6–8"><label for="age-2">6–8</label>
+              <input type="radio" name="age" id="age-3" value="8–12"><label for="age-3">8–12</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Hangi ders?</legend>
+            <div class="opts">
+              <input type="radio" name="mode" id="mode-1" value="evde birebir dersler" checked><label for="mode-1">Evde birebir</label>
+              <input type="radio" name="mode" id="mode-2" value="online birebir dersler"><label for="mode-2">Online</label>
+              <input type="radio" name="mode" id="mode-3" value="grup atölyeleri"><label for="mode-3">Grup atölyesi</label>
+              <input type="radio" name="mode" id="mode-4" value="okul programı"><label for="mode-4">Okul programı</label>
+            </div>
+          </fieldset>
+          <p class="preview" id="preview" aria-live="polite">Merhaba, çocuğum 4–6 yaş grubunda. Evde birebir dersler hakkında bilgi almak istiyorum.</p>
+          <a class="btn btn-wa" id="send" href="https://wa.me/905421320904"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg>WhatsApp'ta gönder</a>
+        </form>
+      </div>
+      <div class="direct">
+        <a href="tel:+905421320904"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg></span><div><b>Telefon</b><span>0542 132 09 04</span></div></a>
+        <a href="mailto:sariyerstemacademy@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 7l8.500 6 8.500-6"/></svg></span><div><b>E-posta</b><span>sariyerstemacademy@gmail.com</span></div></a>
+        <a href="https://www.instagram.com/sariyerstemacademy/"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.600"/><circle cx="16.800" cy="7.200" r=".9" fill="currentColor"/></svg></span><div><b>Instagram</b><span>@sariyerstemacademy</span></div></a>
+        <a href="https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg></span><div><b>LinkedIn</b><span>Sarıyer STEM Academy</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <div><b>Dersler</b><a href="/okul-oncesi-kodlama/">4–6 yaş ekransız kodlama</a><a href="/lego-spike-dersi/">LEGO SPIKE dersi</a><a href="/scratch-dersi/">Scratch dersi</a><a href="/arduino-dersi/">Arduino dersi</a></div>
+      <div><b>Nerede?</b><a href="/sariyer-robotik-kodlama/">Sarıyer'de evde birebir</a><a href="/zekeriyakoy-robotik-kodlama/">Zekeriyaköy</a><a href="/online-robotik-kodlama-dersi/">Türkiye geneli online</a><a href="/okullar/">Okullar ve anaokulları</a></div>
+      <div><b>Rehber</b><a href="/rehber/cocuklar-kac-yasinda-kodlamaya-baslamali/">Kaç yaşında kodlamaya başlanır?</a><a href="/rehber/scratch-mi-arduino-mu/">Scratch mi, Arduino mu?</a><a href="/rehber/robotik-kodlama-nedir/">Robotik kodlama nedir?</a></div>
+    </div>
+    <span>© 2026 Sarıyer STEM Academy, Sarıyer / İstanbul</span>
+    <span>Merak et, keşfet, kodla, üret.</span>
+  </div>
+</footer>
+
+<nav class="tabbar" aria-label="Hızlı erişim">
+  <a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Ana sayfa</a>
+  <a href="/dersler/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Dersler</a>
+  <a class="tab-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum."><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg></i>WhatsApp</a>
+  <a href="/projeler/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.500" cy="10" r="1.500"/><path d="M4 17l5-4 3 2.500 3.500-3.500L20 16"/></svg>Projeler</a>
+  <a href="#iletisim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg>İletişim</a>
+</nav>
+
+<script>
+(function(){
+  var BASE='https://wa.me/905421320904';
+  function wa(t){return BASE+'?text='+encodeURIComponent(t)}
+  document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
+
+  /* Hazır mesaj */
+  var form=document.getElementById('quick'),prev=document.getElementById('preview'),send=document.getElementById('send');
+  function build(){
+    var age=form.querySelector('input[name=age]:checked').value,mode=form.querySelector('input[name=mode]:checked').value;
+    var m=mode.charAt(0).toLocaleUpperCase('tr')+mode.slice(1);
+    var t='Merhaba, çocuğum '+age+' yaş grubunda. '+m+' hakkında bilgi almak istiyorum.';
+    prev.textContent=t;send.href=wa(t);
+  }
+  form.addEventListener('change',build);build();
+
+  /* Kaydırmalı şeritler */
+  function bindRail(id){
+    var rail=document.getElementById(id);if(!rail)return;
+    function move(d){rail.scrollBy({left:d*Math.max(220,rail.clientWidth*.7),behavior:'smooth'})}
+    document.getElementById(id+'-prev').onclick=function(){move(-1)};
+    document.getElementById(id+'-next').onclick=function(){move(1)};
+    rail.addEventListener('keydown',function(e){if(e.target!==rail)return;if(e.key==='ArrowRight'){move(1);e.preventDefault()}if(e.key==='ArrowLeft'){move(-1);e.preventDefault()}});
+  }
+  bindRail('rail');bindRail('clips');bindRail('event');
+
+  /* Aynı anda tek video oynasın */
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v)o.pause()})})});
+
+  /* Telefonda galerinin tamamını aç */
+  var all=document.getElementById('show-all');
+  if(all)all.onclick=function(){document.getElementById('gal').classList.add('open')};
+
+  /* Menü çekmecesi */
+  var drawer=document.getElementById('drawer'),burger=document.getElementById('burger');
+  function setDrawer(open){drawer.hidden=!open;burger.setAttribute('aria-expanded',open);document.documentElement.classList.toggle('menu-open',open)}
+  burger.onclick=function(){setDrawer(true)};
+  document.getElementById('drawer-close').onclick=function(){setDrawer(false)};
+  drawer.addEventListener('click',function(e){if(e.target.closest('a'))setDrawer(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+
+  /* Bulunulan sayfayı menüde işaretle */
+  var here=location.pathname.replace(/index\.html$/,'');
+  [].slice.call(document.querySelectorAll('.mainnav a,.drawer nav a,.tabbar a')).forEach(function(l){
+    var h=l.getAttribute('href');if(h&&h.charAt(0)==='/'&&h.indexOf('#')<0)l.classList.toggle('on',h===here);
+  });
+})();
+</script>
+</body>
+</html>

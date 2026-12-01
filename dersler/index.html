@@ -326,6 +326,24 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
 @media (min-width:900px){.burger{display:none}.top nav.mainnav{display:flex}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .pt{font-size:clamp(1.65rem,6vw,2.5rem);font-weight:800}
+.lp-hero{display:grid;gap:26px;align-items:center}
+.lp-hero img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;display:block}
+.lp-hero .cta-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
+.crumbs{font-size:.88rem;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--navy);font-weight:600}
+.prose{max-width:68ch}
+.prose h2{font-size:clamp(1.35rem,4.6vw,1.8rem);margin-top:40px}
+.prose h2:first-child{margin-top:0}
+.prose p{margin-top:14px;line-height:1.65}
+.byline{margin-top:14px;font-size:.92rem;color:var(--muted)}
+.byline a{color:var(--navy);font-weight:700}
+.linklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.linklist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;font-weight:700;color:var(--navy);text-decoration:none}
+.linklist a span{display:block;font-weight:500;color:var(--muted);font-size:.92rem;margin-top:3px}
+.foot-links{display:grid;gap:18px;width:100%;padding-bottom:18px;margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,.18)}
+.foot-links b{display:block;margin-bottom:6px}
+.foot-links a{display:block;padding:4px 0;color:inherit}
+@media (min-width:760px){.lp-hero{grid-template-columns:1.15fr .85fr;gap:48px}.linklist{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -439,6 +457,22 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
   </div>
 </section>
 
+<section class="sec">
+  <div class="wrap">
+    <h2>Programları yakından tanıyın</h2>
+    <p class="lead">Her programın ayrıntısı, örnek projeleri ve sık sorulan soruları kendi sayfasında.</p>
+    <ul class="linklist">
+      <li><a href="/online-robotik-kodlama-dersi/">Online robotik kodlama dersi<span>Türkiye'nin neresinde olursanız olun, çocuğunuz kendi masasında gerçek bir proje kurar.</span></a></li>
+      <li><a href="/arduino-dersi/">Çocuklar için Arduino dersi<span>8–12 yaş arası çocuklar sensör, LED ve buzzer ile gerçek dünyada çalışan sistemler kurar.</span></a></li>
+      <li><a href="/scratch-dersi/">Çocuklar için Scratch dersi<span>Scratch, renkli blokları alt alta dizerek kod yazmayı öğreten bir araçtır.</span></a></li>
+      <li><a href="/lego-spike-dersi/">LEGO SPIKE robotik dersi<span>6–8 yaş arası çocuklar LEGO Education SPIKE setiyle kendi robotunu kurar ve blok kodlarla hareket ettirir.</span></a></li>
+      <li><a href="/okul-oncesi-kodlama/">Okul öncesi kodlama (4–6 yaş)<span>Bu yaşta kodlama tablet demek değil.</span></a></li>
+      <li><a href="/sariyer-robotik-kodlama/">Sarıyer'de robotik kodlama<span>Sarıyer'de evde birebir, 60 dakika</span></a></li>
+      <li><a href="/zekeriyakoy-robotik-kodlama/">Zekeriyaköy'de robotik kodlama<span>Evde birebir, 60 dakika</span></a></li>
+    </ul>
+  </div>
+</section>
+
 <section class="sec" id="iletisim">
   <div class="wrap">
     <div class="contact">
@@ -480,6 +514,11 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
 
 <footer>
   <div class="wrap">
+    <div class="foot-links">
+      <div><b>Dersler</b><a href="/okul-oncesi-kodlama/">4–6 yaş ekransız kodlama</a><a href="/lego-spike-dersi/">LEGO SPIKE dersi</a><a href="/scratch-dersi/">Scratch dersi</a><a href="/arduino-dersi/">Arduino dersi</a></div>
+      <div><b>Nerede?</b><a href="/sariyer-robotik-kodlama/">Sarıyer'de evde birebir</a><a href="/zekeriyakoy-robotik-kodlama/">Zekeriyaköy</a><a href="/online-robotik-kodlama-dersi/">Türkiye geneli online</a><a href="/okullar/">Okullar ve anaokulları</a></div>
+      <div><b>Rehber</b><a href="/rehber/cocuklar-kac-yasinda-kodlamaya-baslamali/">Kaç yaşında kodlamaya başlanır?</a><a href="/rehber/scratch-mi-arduino-mu/">Scratch mi, Arduino mu?</a><a href="/rehber/robotik-kodlama-nedir/">Robotik kodlama nedir?</a></div>
+    </div>
     <span>© 2026 Sarıyer STEM Academy, Sarıyer / İstanbul</span>
     <span>Merak et, keşfet, kodla, üret.</span>
   </div>
