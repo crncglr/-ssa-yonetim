@@ -250,6 +250,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
   .rail{margin-inline:0;padding-inline:0}
 }
+.greviews{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.gr-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.gr-score{margin:0;font-size:1.05rem}
+.gr-score b{font-weight:800}
+.gr-score span{color:var(--muted)}
+.gr-score .gr-stars{color:var(--orange);letter-spacing:2px}
+.gr-head a{font-weight:700;color:var(--navy)}
+.gr-list{display:grid;gap:14px;margin-top:16px}
+.gr{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px}
+.gr blockquote{margin:0;line-height:1.55}
+.gr figcaption{font-weight:700;margin-top:auto}
+.gr figcaption span{font-weight:500;color:var(--muted);margin-left:6px}
+@media (min-width:760px){.gr-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* MENÜ + SAYFALAR */
 .js .view[hidden]{display:none}
 .top nav a.on{color:var(--orange)}
@@ -482,6 +495,17 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
         <p>Online Arduino dersinden bir öğrencimiz. Gerçek öğrenme, çocuk kendi başına üretmeye başlayınca anlam kazanıyor.</p>
         <a href="https://www.instagram.com/reel/DfsMFhzBkpI/">Videoyu Instagram'da izle</a>
       </article>
+    </div>
+    <div class="greviews">
+      <div class="gr-head">
+        <p class="gr-score"><span class="gr-stars" aria-hidden="true">★★★★★</span> <b>Google'da 5,0</b> <span>13 veli yorumu</span></p>
+        <a href="https://g.page/r/CQga6Pf85TzlEBM" rel="noopener">Tüm yorumları Google'da oku</a>
+      </div>
+      <div class="gr-list">
+        <figure class="gr"><blockquote>Ceren Hanım'ın hem eğlenceli hem de öğretici ders anlatımıyla oğlum dersleri sabırsızlıkla bekliyor. Her hafta yeni bir aktivite ile oğlumun dikkatini ve ilgisini çekmeyi başarabilen üretken bir öğretmen.</blockquote><figcaption>Sibel E. <span>Google yorumu</span></figcaption></figure>
+        <figure class="gr"><blockquote>Yalnızca robotik alanında bilgi kazandırmakla kalmayıp sabırlı olmayı, denemekten vazgeçmemeyi ve kendi çözümlerini üretmeyi de öğretmesi bizim için son derece kıymetli.</blockquote><figcaption>Gülcan B. <span>Google yorumu</span></figcaption></figure>
+        <figure class="gr"><blockquote>İyi ki Ceren hanımla tanıştık. Oğlumun hobileri eğitime dönüşüyor. Çok keyifli geçiyor dersi.</blockquote><figcaption>Zeliha Ç. <span>Google yorumu</span></figcaption></figure>
+      </div>
     </div>
   </div>
 </section>

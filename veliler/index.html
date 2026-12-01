@@ -249,6 +249,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
   .rail{margin-inline:0;padding-inline:0}
 }
+.greviews{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.gr-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.gr-score{margin:0;font-size:1.05rem}
+.gr-score b{font-weight:800}
+.gr-score span{color:var(--muted)}
+.gr-score .gr-stars{color:var(--orange);letter-spacing:2px}
+.gr-head a{font-weight:700;color:var(--navy)}
+.gr-list{display:grid;gap:14px;margin-top:16px}
+.gr{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px}
+.gr blockquote{margin:0;line-height:1.55}
+.gr figcaption{font-weight:700;margin-top:auto}
+.gr figcaption span{font-weight:500;color:var(--muted);margin-left:6px}
+@media (min-width:760px){.gr-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* MENÜ + SAYFALAR */
 .js .view[hidden]{display:none}
 .top nav a.on{color:var(--orange)}
