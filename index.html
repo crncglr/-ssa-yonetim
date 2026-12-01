@@ -3,357 +3,932 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sarıyer STEM Academy</title>
-<meta name="description" content="4–12 yaş çocuklar için robotik, kodlama ve mühendislik dersleri. Sarıyer ve İstanbul'da yüz yüze, Türkiye'nin her yerinden online.">
-<meta property="og:title" content="Sarıyer STEM Academy — Ekrana bakmasın, üretsin">
-<meta property="og:description" content="4–12 yaş için robotik, kodlama ve mühendislik dersleri.">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<meta property="og:image" content="https://sariyerstemacademy.com/img/logo-512.png">
+<title>Sarıyer Robotik Kodlama ve STEM Dersleri (4–12 yaş) | Sarıyer STEM Academy</title>
+<link rel="canonical" href="https://www.sariyerstemacademy.com/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Sarıyer'de ve online, 4–12 yaş için robotik, kodlama ve STEM dersleri. Makine mühendisi eğitmen Ceren Koçyiğit ile çocuğunuz kendi projesini kurar, kodlar, çalıştırır.">
+<meta property="og:title" content="Sarıyer STEM Academy | 4–12 yaş robotik, kodlama ve STEM">
+<meta property="og:description" content="Sarıyer'de yüz yüze, Türkiye genelinde online. Bee-Bot, LEGO SPIKE, Scratch ve Arduino ile üreterek öğrenme.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sariyerstemacademy.com/">
+<meta property="og:image" content="https://www.sariyerstemacademy.com/og.jpg">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFCF7">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Sarıyer STEM Academy","url":"https://www.sariyerstemacademy.com","telephone":"+905421320904","email":"sariyerstemacademy@gmail.com","areaServed":["Sarıyer","İstanbul","Türkiye"],"address":{"@type":"PostalAddress","addressLocality":"Sarıyer","addressRegion":"İstanbul","addressCountry":"TR"},"sameAs":["https://www.instagram.com/sariyerstemacademy/","https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/"],"founder":{"@type":"Person","name":"Ceren Koçyiğit","jobTitle":"Makine Mühendisi, STEM ve Robotik Kodlama Eğitmeni"}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Sarıyer STEM Academy","url":"https://sariyerstemacademy.com","telephone":"+905421320904","email":"sariyerstemacademy@gmail.com","areaServed":["Sarıyer","İstanbul","Türkiye"],"description":"4–12 yaş çocuklar için proje tabanlı robotik, kodlama ve mühendislik eğitimi.","sameAs":["https://www.instagram.com/sariyerstemacademy/","https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/"]}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: oyuncak mağazası kadar neşeli, okul kadar güvenilir; kısa veli dili
-   IDEA: LEGO sitesinin düzeni — ince duyuru şeridi, beyaz menü, yuvarlak köşeli büyük banner, "yaşa göre seç" renkli kutular, ürün kartı gibi program kartları, renkli tanıtım kutuları
-   PICTURE: mavi panelde sarı robot kol tuğlayı yerine koyuyor; her program kartında kendi çizimi
-   COLOUR and TYPE: beyaz zemin, siyah metin; sarı, mavi, yeşil, kırmızı düz renk alanları; Figtree 800 başlık
-   LAYOUT: en fazla 1240px, kartlar ızgarada, 900px altında tek sütun */
-:root{color-scheme:light;--ink:#1B1B1B;--muted:#5E5E5E;--line:#E3E3E3;--soft:#F5F5F5;--yellow:#FFCF00;--red:#D01012;--blue:#006CB7;--green:#00A850;--orange:#FF8A00;--r:10px}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
-.sec{padding:clamp(40px,6vw,80px) 0}
-.sec h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:24px}
-.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:24px}
-.row h2{margin:0}
-.more{font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.more:hover{text-decoration:underline;text-underline-offset:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:6px;font:700 17px/1 Figtree,sans-serif;text-decoration:none;border:2px solid transparent;transition:background .15s,transform .15s}
-.btn:active{transform:scale(.98)}
-.btn-k{background:var(--ink);color:#fff}.btn-k:hover{background:#000}
-.btn-w{background:#fff;color:var(--ink);border-color:var(--ink)}.btn-w:hover{background:var(--soft)}
-.btn-y{background:var(--yellow);color:var(--ink)}.btn-y:hover{background:#FFDA33}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-
-/* duyuru şeridi + menü */
-.promo{background:var(--yellow);text-align:center;font:600 15px/1.3 Figtree,system-ui,sans-serif;padding:10px 16px}
-.promo a{font-weight:800}
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:28px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px/1.05 Figtree,system-ui,sans-serif}
-.logo img{width:54px;height:54px;flex:none}
-.logo small{display:block;font:700 11px/1.2 Figtree,system-ui,sans-serif;color:var(--muted);letter-spacing:.04em}
-nav{display:flex;gap:26px;flex:1}
-nav a{text-decoration:none;font-weight:700;font-size:16px;padding:24px 0;border-bottom:3px solid transparent}
-nav a:hover{border-color:var(--ink)}
-.bar .btn{min-height:44px;padding:0 18px;font-size:16px}
-.menu{display:none;margin-left:auto;padding:0 14px;height:46px;border:2px solid var(--ink);border-radius:6px;background:#fff;font:700 15px Figtree,system-ui,sans-serif;cursor:pointer}
-
-/* banner */
-.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);border-radius:var(--r);overflow:hidden;margin-top:24px;min-height:440px}
-.hero .txt{background:var(--yellow);padding:clamp(28px,4.5vw,64px);display:flex;flex-direction:column;justify-content:center;gap:20px}
-.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:900;letter-spacing:-.035em;line-height:1}
-.hero p{margin:0;font-size:clamp(17px,1.5vw,20px);max-width:30em}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
-.hero .pic{background:var(--blue);position:relative;min-height:320px}
-.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.badge{position:absolute;z-index:1;left:20px;top:20px;background:#fff;border-radius:999px;padding:8px 16px;font:700 14px Figtree,system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.15)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gal{scroll-behavior:auto}}
-
-/* yaşa göre seç */
-.ages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.age{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:190px;padding:22px 24px;border-radius:var(--r);background:var(--c);color:var(--t,#fff);text-decoration:none;overflow:hidden;transition:transform .15s}
-.age:hover{transform:translateY(-3px)}
-.age strong{font:900 clamp(64px,7vw,96px)/.9 Figtree,system-ui,sans-serif;letter-spacing:-.05em}
-.age span{font:700 18px/1.3 Figtree,system-ui,sans-serif;position:relative}
-.age i{position:absolute;right:-18px;bottom:-18px;width:120px;height:80px;border-radius:10px;background:rgba(255,255,255,.18)}
-.age i::before,.age i::after{content:"";position:absolute;top:-16px;width:26px;height:16px;border-radius:5px 5px 0 0;background:inherit}
-.age i::before{left:18px}.age i::after{left:58px}
-
-/* program kartları */
-.progs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.prog{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;background:#fff;scroll-margin-top:100px}
-.prog .img{background:var(--c);aspect-ratio:16/10;display:grid;place-items:center;position:relative}
-.prog .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.prog .img em{position:absolute;z-index:1;left:14px;top:14px;font:800 14px Figtree,system-ui,sans-serif;font-style:normal;background:#fff;border-radius:999px;padding:5px 12px}
-.prog .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.prog h3{font-size:22px}
-.prog p{margin:0;color:var(--muted)}
-.gain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;font-weight:700}
-.gain i{font-style:normal;font-weight:600;background:var(--soft);border-radius:999px;padding:5px 11px}
-.tools{font-size:14px;color:var(--muted);margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
-
-/* galeri */
-.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:thin}
-.gal figure{flex:0 0 clamp(220px,26vw,290px);scroll-snap-align:start;margin:0}
-.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);display:block;background:var(--soft)}
-.gal figcaption{font-weight:700;font-size:15px;line-height:1.35;margin-top:10px}
-.gal figcaption span{display:block;font-weight:500;color:var(--muted);font-size:14px}
-.arrows{display:flex;gap:8px}
-.arrows button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer;display:grid;place-items:center}
-.arrows button:hover{background:var(--soft)}.arrows svg{width:18px;height:18px}
-/* kurucu */
-.founder{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);border-radius:var(--r);overflow:hidden;background:var(--soft)}
-.founder img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
-.founder .t{padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:14px}
-.founder h2{font-size:clamp(28px,3.2vw,40px)}
-.founder p{margin:0;max-width:34em}
-.founder .sig{font-weight:800}.founder .sig span{display:block;font-weight:500;color:var(--muted)}
-.kinder{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:clamp(20px,4vw,48px);align-items:center}
-.kinder img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 60%;border-radius:var(--r);display:block}
-/* tanıtım kutuları */
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.tile{border-radius:var(--r);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:12px;min-height:250px;background:var(--c);color:var(--t,#fff);position:relative;overflow:hidden}
-.tile h3{font-size:clamp(24px,2.4vw,32px);max-width:12em}
-.tile p{margin:0;max-width:26em;opacity:.95}
-.tile .btn{margin-top:auto;align-self:flex-start}
-.tile svg{position:absolute;right:18px;bottom:18px;width:84px;height:84px;opacity:.9}
-
-/* neden biz */
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;background:var(--soft);border-radius:var(--r);padding:clamp(24px,3vw,36px)}
-.why div{display:flex;gap:14px;align-items:flex-start}
-.why svg{flex:none;width:40px;height:40px}
-.why b{display:block;font-size:18px;margin-bottom:2px}
-.why span{color:var(--muted);font-size:15px}
-.refs{display:flex;flex-wrap:wrap;gap:10px}
-.refs span{padding:12px 18px;border:1px solid var(--line);border-radius:999px;font-weight:700}
-
-/* sss */
-.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px)}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:700 19px/1.3 Figtree,system-ui,sans-serif}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:12px;height:12px;margin-top:5px;border-right:3px solid;border-bottom:3px solid;transform:rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:rotate(-135deg);margin-top:10px}
-details p{margin:0 0 20px;color:var(--muted);max-width:40em}
-
-/* iletişim + alt bilgi */
-.final{background:var(--red);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,52px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
-.final h2{margin:0 0 10px;font-size:clamp(28px,3.6vw,46px);max-width:14em}
-.final .contact{font-weight:600}
-footer{background:var(--ink);color:#CFCFCF;margin-top:clamp(40px,6vw,80px);padding:48px 0 28px;font-size:15px}
-.cols{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
-footer h4{color:#fff;margin:0 0 12px;font-size:16px}
-footer a{display:block;color:#CFCFCF;text-decoration:none;padding:4px 0}footer a:hover{color:#fff;text-decoration:underline}
-.copy{border-top:1px solid #3A3A3A;margin-top:32px;padding-top:20px;font-size:14px}
-.top{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;border:0;background:var(--yellow);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
-.top.on{opacity:1;pointer-events:auto}.top svg{width:20px;height:20px}
-
-@media(max-width:900px){
- nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;padding:6px max(4vw,16px) 18px;border-bottom:1px solid var(--line)}
- nav.open{display:flex}nav a{padding:14px 0;border:0}
- .menu{display:block}.bar>.btn{display:none}
- .hero,.faq,.founder{grid-template-columns:minmax(0,1fr)}
- .founder img{max-height:420px;object-position:50% 20%}
- .progs,.tiles,.why{grid-template-columns:minmax(0,1fr)}
- .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+:root{
+  /* Düzen: önce telefon. Sıcak beyaz zemin, yumuşak renkli bloklar, büyük yuvarlak köşeli gerçek fotoğraflar, altta uygulama gibi sekme çubuğu. */
+  --bg:#FFFCF7; --ink:#14224A; --navy:#1B3478; --muted:#56628A;
+  --sky:#E6F2FF; --butter:#FFF0BF; --peach:#FFE5D4;
+  --orange:#F58A1F; --yellow:#FFC933; --wa:#0F8544; --line:#ECE5D8; --card:#FFFFFF;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:24px; --r-sm:14px;
+  color-scheme:light;
 }
-@media(max-width:600px){.kinder{grid-template-columns:minmax(0,1fr)}.kinder img{aspect-ratio:4/3}.ages{grid-template-columns:minmax(0,1fr)}.age{min-height:116px;flex-direction:row;align-items:center;gap:18px}.age strong{font-size:64px}.age span{flex:1}.hero .cta .btn{flex:1 1 100%}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;padding-bottom:86px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.65rem,6vw,2.5rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+section{scroll-margin-top:76px}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.sec{padding:56px 0}
+.lead{color:var(--muted);font-size:1.05rem;max-width:58ch;margin-top:10px}
+.tint-sky{background:var(--sky)}.tint-butter{background:var(--butter)}.tint-peach{background:var(--peach)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:2px solid transparent;font:700 1rem/1 var(--font);text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:var(--card);color:var(--navy);border-color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem;color:var(--navy)}
+
+/* ÜST ÇUBUK */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1rem;line-height:1.1;letter-spacing:-.01em}
+.brand img{width:44px;height:44px;border-radius:50%}
+.top nav{display:none;gap:20px;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--ink)}
+.top nav a:hover{color:var(--orange)}
+.top .call{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sky);color:var(--navy)}
+.top .call svg{width:22px;height:22px}
+.top .btn{display:none;min-height:44px;padding:0 18px;font-size:.95rem}
+
+/* KARŞILAMA */
+.hero{padding:28px 0 44px}
+.hero-grid{display:grid;gap:28px}
+.hello{display:inline-flex;align-items:center;gap:10px;background:var(--butter);border-radius:999px;padding:6px 16px 6px 6px;font-weight:700;font-size:.95rem}
+.hello img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:var(--peach)}
+.hero h1{font-size:clamp(2.1rem,9.2vw,3.9rem);font-weight:800;margin-top:16px}
+.hero .lead{font-size:1.1rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.cta-row .btn{flex:1 1 200px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:36px 36px 36px 120px}
+.sticker{position:absolute;left:-6px;bottom:22px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:1.05rem;padding:12px 18px;border-radius:18px;transform:rotate(-4deg);box-shadow:0 8px 20px rgba(20,34,74,.18)}
+.sticker small{display:block;font-weight:600;font-size:.8rem}
+
+/* PROGRAMLAR */
+.grid3{display:grid;gap:18px;margin-top:28px}
+.prog{background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.prog img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.prog .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.age{align-self:flex-start;background:var(--navy);color:#fff;font-weight:700;font-size:.85rem;padding:4px 12px;border-radius:999px}
+.prog p{color:var(--muted)}
+.gains{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:2px 0 6px}
+.gains li{background:var(--sky);color:var(--navy);font-weight:600;font-size:.85rem;padding:5px 11px;border-radius:999px}
+.prog .btn{margin-top:auto;min-height:46px}
+
+/* INSTAGRAM */
+.rail-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.rail-btns{display:flex;gap:8px}
+.rail-btns button{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:var(--card);color:var(--navy);cursor:pointer;display:grid;place-items:center}
+.rail-btns svg{width:20px;height:20px}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -20px 0;padding:4px 20px 14px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.reel{flex:0 0 min(52vw,210px);min-width:0;scroll-snap-align:start;text-decoration:none}
+.reel .ph{position:relative;border-radius:20px;overflow:hidden;background:var(--card)}
+.reel img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.reel .play{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(20,34,74,.78);display:grid;place-items:center}
+.reel .play svg{width:14px;height:14px}
+.reel b{display:block;margin-top:10px;font-size:.95rem;line-height:1.3}
+.reel span{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+.guides{display:grid;gap:18px;margin-top:34px}
+.guide{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;text-decoration:none}
+.guide img{width:112px;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.guide p{color:var(--muted);font-size:.92rem;margin-top:6px}
+.more{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* GALERİ */
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin-top:28px}
+.gallery figure{margin:0;min-width:0}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.gallery b{display:block;margin-top:9px;font-size:.95rem;line-height:1.25}
+.gallery span{display:block;color:var(--muted);font-size:.84rem;line-height:1.35;margin-top:2px}
+.show-all{margin-top:20px;width:100%}
+@media (max-width:639px){.gallery:not(.open) figure:nth-child(n+9){display:none}}
+@media (min-width:640px){.show-all{display:none}}
+.gallery.open + .show-all{display:none}
+h3.sub{font-size:1.4rem;font-weight:800}
+.clip{flex:0 0 min(52vw,210px);min-width:0;margin:0;scroll-snap-align:start}
+.clip video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:20px;display:block;background:var(--sky)}
+.clip b{display:block;margin-top:10px;font-size:.95rem;line-height:1.3}
+.clip span{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+
+/* YAKLAŞIM + HİKÂYELER */
+.steps{display:grid;gap:14px;margin-top:28px}
+.step{background:var(--card);border-radius:var(--r);padding:22px}
+.step .ico{width:46px;height:46px;border-radius:14px;background:var(--yellow);display:grid;place-items:center;margin-bottom:14px}
+.step .ico svg{width:24px;height:24px}
+.step p{color:var(--muted);margin-top:8px}
+.stories{display:grid;gap:18px;margin-top:28px}
+.story{background:var(--card);border-radius:var(--r);padding:26px 24px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.story blockquote{margin:0;font-size:1.25rem;font-weight:700;line-height:1.35;letter-spacing:-.01em}
+.story p{color:var(--muted)}
+.story a{font-weight:700;color:var(--navy)}
+
+/* DERS BİÇİMLERİ */
+.modes{display:grid;gap:12px;margin-top:28px}
+.mode{display:grid;grid-template-columns:52px 1fr;gap:16px;background:var(--card);border-radius:var(--r);padding:20px;border:1px solid var(--line)}
+.mode .ico{width:52px;height:52px;border-radius:16px;background:var(--sky);display:grid;place-items:center;color:var(--navy)}
+.mode .ico svg{width:26px;height:26px}
+.mode p{color:var(--muted);margin-top:4px}
+.mode small{display:block;margin-top:8px;font-weight:700;color:var(--navy);font-size:.88rem}
+.online{display:grid;gap:24px;margin-top:34px;align-items:center}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.duo img,.duo video{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block;background:var(--sky)}
+.duo figure{margin:0}
+.duo figcaption{font-size:.84rem;color:var(--muted);margin-top:8px;line-height:1.35}
+.ticks{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.ticks li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-weight:600}
+.ticks li::before{content:"";width:26px;height:26px;border-radius:50%;background:var(--wa) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/16px no-repeat}
+
+/* EĞİTMEN */
+.me{display:grid;gap:26px;align-items:center}
+.me-photo{background:var(--peach);border-radius:36px 120px 36px 36px;overflow:hidden;max-width:380px}
+.me-photo img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 0}
+.me-pics{position:relative;max-width:380px;padding-bottom:36px}
+.me-inset{position:absolute;right:-4px;bottom:0;width:40%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:5px solid var(--bg);transform:rotate(4deg);box-shadow:0 10px 24px rgba(20,34,74,.18)}
+.cred{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center;background:var(--card);border-radius:20px;padding:10px;margin-top:20px;max-width:52ch}
+.cred img{width:92px;aspect-ratio:1;object-fit:cover;object-position:60% 30%;border-radius:14px}
+.cred b{display:block;line-height:1.25}
+.cred span{display:block;color:var(--muted);font-size:.9rem;line-height:1.4;margin-top:3px}
+.me .role{font-weight:700;color:var(--orange);margin-top:6px}
+.me p.bio{margin-top:14px;font-size:1.05rem;max-width:58ch}
+.me .ticks{max-width:52ch}
+
+/* OKULLAR */
+.schools{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.schools li{background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.school-grid{display:grid;gap:22px}
+.school-photo{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 46%;border-radius:var(--r);margin-bottom:14px}
+.note{background:var(--card);border-radius:var(--r);padding:22px}
+.note p{color:var(--muted);margin-top:8px}
+.note + .note{margin-top:14px}
+
+/* SSS */
+.faq{display:grid;gap:10px;margin-top:26px;max-width:800px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0 20px}
+summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);transform:rotate(45deg);margin-top:-6px;transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+details p{padding:0 0 18px;color:var(--muted);max-width:64ch}
+
+/* İLETİŞİM */
+.contact{background:var(--navy);color:#fff;border-radius:32px;padding:30px 22px;display:grid;gap:28px}
+.contact h2{color:#fff}
+.contact .lead{color:#D5DEF7}
+fieldset{border:0;padding:0;margin:18px 0 0;min-width:0}
+legend{font-weight:700;padding:0;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid rgba(255,255,255,.45);font-weight:600;cursor:pointer}
+.opts input:checked + label{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.opts input:focus-visible + label{outline:3px solid var(--orange);outline-offset:3px}
+.preview{margin-top:18px;background:rgba(255,255,255,.1);border-radius:18px 18px 18px 4px;padding:14px 16px;font-size:.98rem}
+.contact .btn-wa{width:100%;margin-top:14px;background:#19A85A;min-height:56px;font-size:1.05rem}
+.direct{display:grid;gap:10px}
+.direct a{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:rgba(255,255,255,.08);border-radius:18px;padding:12px 14px;text-decoration:none}
+.direct .ico{width:44px;height:44px;border-radius:14px;background:#fff;color:var(--navy);display:grid;place-items:center}
+.direct svg{width:22px;height:22px}
+.direct b{display:block;line-height:1.2}
+.direct span{font-size:.9rem;color:#D5DEF7;overflow-wrap:anywhere}
+
+footer{padding:34px 0 20px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+/* ALT SEKME ÇUBUĞU (telefon) */
+.tabbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:8px 6px;box-shadow:0 10px 30px rgba(20,34,74,.18)}
+.tabbar a{display:grid;justify-items:center;gap:3px;text-decoration:none;font-size:.68rem;font-weight:700;color:var(--muted);padding:4px 0}
+.tabbar svg{width:23px;height:23px}
+.tabbar a.on{color:var(--navy)}
+.tabbar .tab-wa{color:var(--wa)}
+.tabbar .tab-wa i{width:54px;height:54px;margin-top:-30px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;border:4px solid var(--bg);box-shadow:0 6px 14px rgba(15,133,68,.35)}
+.tabbar .tab-wa svg{width:26px;height:26px}
+
+@media (min-width:640px){
+  .grid3,.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stories,.modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guides,.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gallery{gap:22px 18px}
+  .guide{grid-template-columns:1fr;align-items:start}
+  .guide img{width:100%}
+  .reel,.clip{flex-basis:210px}
+  .contact{padding:44px}
+}
+@media (min-width:900px){
+  body{padding-bottom:0;font-size:17px}
+  .sec{padding:84px 0}
+  .tabbar,.top .call{display:none}
+  .gallery{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .top nav{display:flex}
+  .top .btn{display:inline-flex}
+  .hero{padding:56px 0 72px}
+  .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+  .cta-row .btn{flex:0 0 auto}
+  .online{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+  .me{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px}
+  .school-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
+  .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
+  .rail{margin-inline:0;padding-inline:0}
+}
+/* MENÜ + SAYFALAR */
+.js .view[hidden]{display:none}
+.top nav a.on{color:var(--orange)}
+.top-actions{display:flex;align-items:center;gap:8px}
+.burger{width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);color:#fff;display:grid;place-items:center;cursor:pointer}
+.burger svg{width:22px;height:22px}
+.drawer{position:fixed;inset:0;z-index:50;background:var(--bg);padding:10px 20px 24px;display:flex;flex-direction:column;overflow-y:auto}
+.drawer[hidden]{display:none}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;height:54px;font-weight:800;font-size:1.1rem}
+.drawer nav{display:grid;margin-top:8px}
+.drawer nav a{display:flex;align-items:center;justify-content:space-between;min-height:58px;font-weight:700;font-size:1.25rem;letter-spacing:-.01em;text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer nav a::after{content:"";width:9px;height:9px;border-right:2.5px solid var(--muted);border-top:2.5px solid var(--muted);transform:rotate(45deg)}
+.drawer nav a.on{color:var(--orange)}
+.drawer-cta{display:grid;gap:10px;margin-top:auto;padding-top:24px}
+.menu-open body{overflow:hidden}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:22px 0 0}
+.trust li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 12px 11px}
+.trust b{display:block;font-size:1.05rem;letter-spacing:-.01em;line-height:1.2}
+.trust span{display:block;font-size:.78rem;color:var(--muted);line-height:1.3;margin-top:3px}
+.minis{display:grid;gap:12px;margin-top:24px}
+.mini{display:grid;grid-template-columns:118px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.mini-img{position:relative;min-height:168px}
+.mini-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mini-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.mini-body p{color:var(--muted);font-size:.95rem;line-height:1.45}
+.mini-body .btn{min-height:42px;padding:0 16px;font-size:.92rem;margin-top:6px}
+.me-mini-wrap{max-width:760px}
+.me-mini{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center}
+.me-mini img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:50% 8%;background:var(--bg)}
+.me-mini h2{font-size:clamp(1.4rem,5.4vw,2.1rem)}
+.me-mini .role{font-weight:700;color:#B4570A;margin-top:4px}
+.me-mini-wrap .bio{margin-top:18px;font-size:1.05rem;max-width:58ch}
+.view > .sec:first-child,.view > .hero{scroll-margin-top:0}
+.cred .cred-ico{width:92px;height:92px;border-radius:14px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;margin-top:0}
+.cred .cred-ico svg{width:44px;height:44px}
+.cred + .cred{margin-top:10px}
+.hero-sub{font-size:clamp(1.15rem,4.6vw,1.45rem);font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--navy);margin-top:12px;max-width:26ch}
+.kicker{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:700;font-size:.82rem;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.slide{flex:0 0 min(72vw,300px);min-width:0;margin:0;scroll-snap-align:start}
+.slide img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:1px solid var(--line)}
+.fine{font-size:.85rem;color:var(--muted);margin-top:4px}
+.news{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border-radius:var(--r);padding:12px;margin-top:22px;text-decoration:none;max-width:640px}
+.news img{width:104px;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.news b{display:block;font-size:1.08rem;line-height:1.25;letter-spacing:-.01em}
+.news .kicker{margin-bottom:8px}
+.news .go{display:block;margin-top:8px;font-weight:700;font-size:.9rem;color:var(--navy);text-decoration:underline}
+h3.sub2{margin-top:28px;font-size:1.05rem}
+.band{background:var(--navy);color:#fff;padding:44px 0}
+.band h2{color:#fff;font-size:clamp(1.4rem,5.4vw,2.1rem);max-width:24ch}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:22px 0 0}
+.nums li{background:rgba(255,255,255,.09);border-radius:18px;padding:16px}
+.nums b{display:block;font-size:2rem;line-height:1;letter-spacing:-.03em;color:var(--yellow);font-variant-numeric:tabular-nums}
+.nums span{display:block;font-size:.88rem;line-height:1.35;color:#DCE4FA;margin-top:8px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+.badges li{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 14px;font-weight:600;font-size:.86rem}
+.ways{display:grid;gap:14px;margin-top:24px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.way img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.way-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;flex:1}
+.way .ticks{margin:6px 0 10px;font-size:.96rem}
+.way .btn{margin-top:auto;min-height:48px;width:100%}
+@media (min-width:640px){.nums{grid-template-columns:repeat(4,minmax(0,1fr))}.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.minis{grid-template-columns:repeat(3,minmax(0,1fr))}.mini{grid-template-columns:1fr}.mini-img{min-height:0;aspect-ratio:4/3.6}.gallery.teaser{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px){.burger{display:none}.top nav.mainnav{display:flex}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="promo">Online derslerle Türkiye'nin her yerinden katılın · <a class="wa" href="#">WhatsApp'tan bilgi alın →</a></div>
-
-<header>
- <div class="wrap bar">
-  <a class="logo" href="#"><img src="img/logo.png" width="54" height="54" alt=""><span>Sarıyer<small>STEM ACADEMY</small></span></a>
-  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
-  <nav id="nav">
-   <a href="#yas">Yaşa göre</a>
-   <a href="#programlar">Programlar</a>
-   <a href="#dersler">Ders modelleri</a>
-   <a href="#galeri">Galeri</a>
-   <a href="#sss">SSS</a>
-  </nav>
-  <a class="btn btn-k wa" href="#">WhatsApp'tan yaz</a>
- </div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#ana"><img src="img/logo.webp" alt="Sarıyer STEM Academy logosu" width="44" height="44"><span>Sarıyer<br>STEM Academy</span></a>
+    <nav class="mainnav" aria-label="Ana menü">
+      <a href="#ana">Ana sayfa</a>
+      <a href="#dersler">Dersler</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#veliler">Veliler için</a>
+      <a href="#egitmen">Eğitmen</a>
+      <a href="#okullar">Okullar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="top-actions">
+      <a class="call" href="tel:+905421320904" aria-label="Ara: 0542 132 09 04"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg></a>
+      <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum.">WhatsApp'tan yaz</a>
+      <button type="button" class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
 </header>
 
-<main class="wrap">
- <section class="hero">
-  <div class="txt">
-   <h1>Ekrana bakmasın, üretsin.</h1>
-   <p>4–12 yaş çocuklar için robotik, kodlama ve mühendislik dersleri. Çocuğunuz robotunu kendisi kurar, kodlar ve çalıştırır.</p>
-   <div class="cta">
-    <a class="btn btn-k wa" href="#">WhatsApp'tan bilgi al</a>
-    <a class="btn btn-w" href="#programlar">Programları gör</a>
-   </div>
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-top">
+    <span>Menü</span>
+    <button type="button" class="burger" id="drawer-close" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
-  <div class="pic">
-   <span class="badge">Dersleri bir makine mühendisi tasarlar</span>
-   <img src="img/hero-lego-yaratik.jpg" width="1400" height="1194" alt="Bir öğrencinin LEGO ile tasarladığı renkli model, yanında mini figür ve tuğlalar" fetchpriority="high">
+  <nav aria-label="Mobil menü">
+      <a href="#ana">Ana sayfa</a>
+      <a href="#dersler">Dersler</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#veliler">Veliler için</a>
+      <a href="#egitmen">Eğitmen</a>
+      <a href="#okullar">Okullar</a>
+      <a href="#iletisim">İletişim</a>
+  </nav>
+  <div class="drawer-cta">
+    <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg>WhatsApp'tan yaz</a>
+    <a class="btn btn-line" href="tel:+905421320904"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg>0542 132 09 04</a>
   </div>
- </section>
+</div>
 
- <section class="sec" id="yas">
-  <h2>Yaşa göre seç</h2>
-  <div class="ages" id="ages"></div>
- </section>
-
- <section id="programlar">
-  <div class="row"><h2 style="font-size:clamp(28px,3.4vw,42px)">Programlar</h2><a class="more wa" href="#">Hangisi uygun, birlikte seçelim →</a></div>
-  <div class="progs" id="progs"></div>
- </section>
-
- <section class="sec" id="galeri">
-  <div class="row"><h2 style="font-size:clamp(28px,3.4vw,42px)">Derslerimizden</h2>
-   <div class="arrows"><button id="prev" aria-label="Önceki fotoğraflar"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M13 4 7 10l6 6"/></svg></button><button id="next" aria-label="Sonraki fotoğraflar"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m7 4 6 6-6 6"/></svg></button></div></div>
-  <div class="gal" id="gal" tabindex="0" aria-label="Ders fotoğrafları"></div>
- </section>
-
- <section class="sec" id="dersler">
-  <h2>Size uyan ders modeli</h2>
-  <div class="tiles" id="tiles"></div>
- </section>
-
- <section>
-  <div class="founder">
-   <img src="img/ceren.jpg" width="900" height="1008" alt="Kurucu ve eğitmen Ceren Koçyiğit" loading="lazy">
-   <div class="t">
-    <h2>Merhaba, ben Ceren.</h2>
-    <p>Makine mühendisiyim. Mühendislikte her gün yaptığımız şeyi, yani tasarlamayı, denemeyi, hatayı bulup düzeltmeyi çocuklara oyunla öğretiyorum.</p>
-    <p>Sarıyer STEM Academy'yi, çocuklar teknolojiyi sadece tüketmesin, onunla bir şeyler üretsin diye kurdum. Her derste çocuğunuzun kendi elleriyle yaptığı, çalışan bir proje var.</p>
-    <div class="sig">Ceren Koçyiğit<span>Kurucu ve eğitmen · Makine Mühendisi</span></div>
-    <a class="btn btn-k wa" href="#" style="align-self:flex-start">Benimle iletişime geçin</a>
-   </div>
+<main>
+<div class="view" id="ana">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hello"><img src="img/ceren.webp" alt="" width="36" height="36">Merhaba, ben Ceren</span>
+      <h1>Mühendis gözüyle, çocuk elleriyle.</h1>
+      <p class="hero-sub">Çocuğunuz kendi elleriyle yeni bir dünya kuruyor: robotlar, devreler, oyunlar.</p>
+      <p class="lead">Sarıyer'de evinizde birebir, Türkiye'nin her yerine online. Anaokulu sınıflarından birebir derslere, 4–12 yaş arası birçok çocukla robotik, kodlama ve STEM projeleri üretiyoruz.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg>WhatsApp'tan yaz</a>
+        <a class="btn btn-line" href="#programlar">Programlara bak</a>
+      </div>
+      <ul class="trust">
+        <li><b>10 yıl</b><span>makine mühendisliği deneyimi</span></li>
+        <li><b>6 anaokulu</b><span>bizimle çalışıyor</span></li>
+        <li><b>4–12 yaş</b><span>yaşa özel program</span></li>
+      </ul>
+    </div>
+    <div class="hero-photo">
+      <img src="img/hero2.webp" alt="İki çocuk, LEGO SPIKE ile kurdukları renkli modeli birlikte tutuyor" width="919" height="1100">
+      <div class="sticker">"Ben yaptım!"<small>her dersin hedefi</small></div>
+    </div>
   </div>
- </section>
+</section>
 
- <section class="sec" style="padding-bottom:0">
-  <div class="why">
-   <div><svg viewBox="0 0 40 40" fill="none" stroke="#006CB7" stroke-width="2.6" stroke-linejoin="round"><circle cx="20" cy="20" r="7"/><path d="M20 5v5M20 30v5M5 20h5M30 20h5M9 9l3.5 3.5M27.5 27.5 31 31M9 31l3.5-3.5M27.5 12.5 31 9"/></svg><p style="margin:0"><b>Mühendis eğitmen</b><span>Dersleri bir makine mühendisi tasarlar ve yürütür.</span></p></div>
-   <div><svg viewBox="0 0 40 40" fill="none" stroke="#00A850" stroke-width="2.6" stroke-linejoin="round"><rect x="6" y="16" width="28" height="16" rx="3"/><path d="M11 16v-4h6v4M23 16v-4h6v4"/></svg><p style="margin:0"><b>Proje ile öğrenme</b><span>Her derste kendi yaptığı, çalışan bir proje.</span></p></div>
-   <div><svg viewBox="0 0 40 40" fill="none" stroke="#D01012" stroke-width="2.6" stroke-linejoin="round"><path d="M20 35s11-10 11-19a11 11 0 0 0-22 0c0 9 11 19 11 19z"/><circle cx="20" cy="16" r="4"/></svg><p style="margin:0"><b>Sarıyer'de ve online</b><span>Evinizde, anlaşmalı mekânlarda ya da Zoom'da.</span></p></div>
+<section class="sec band">
+  <div class="wrap">
+    <h2>Sınıfta, evde, online. Birçok çocuk, tek hedef: "Ben yaptım!"</h2>
+    <ul class="nums">
+      <li><b>6</b><span>anaokulunda sınıf programı</span></li>
+      <li><b>1:1</b><span>birebir ders, evde ve online</span></li>
+      <li><b>16+</b><span>farklı STEM projesi, hepsi çocukların elinden</span></li>
+      <li><b>8</b><span>araç: Bee-Bot'tan LEGO SPIKE'a, Scratch'ten Arduino'ya</span></li>
+    </ul>
+    <ul class="badges">
+      <li>Türkiye geneli online ders</li>
+      <li>TMMOB MMO 10. Onur Yılı belgesi</li>
+      <li>2027 FIRST LEGO League hakemi</li>
+      <li>MEB okul sitesinde haber</li>
+      <li>Bett UK 2027, Londra</li>
+      <li>Instagram'da 1.500+ takipçi</li>
+    </ul>
   </div>
- </section>
+</section>
 
- <section class="sec">
-  <div class="kinder">
-   <img src="img/ceren-anaokulu.jpg" width="1000" height="1333" alt="Anaokulunda robotik dersi hazırlığı" loading="lazy">
-   <div>
-    <h2>Birlikte çalıştığımız anaokulları</h2>
-    <p style="color:var(--muted);margin:-8px 0 20px;max-width:34em">Sarıyer'deki anaokullarında sınıf içi robotik ve kodlama dersleri veriyoruz. Okulunuz için tanıtım dersi planlayabiliriz.</p>
-    <div class="refs" id="refs"></div>
-    <a class="btn btn-k wa" href="#" style="margin-top:22px">Okulum için teklif iste</a>
-   </div>
+<section class="sec tint-sky" id="programlar">
+  <div class="wrap">
+    <h2>Çocuğunuz kaç yaşında?</h2>
+    <p class="lead">Araç yaşa göre değişir, hedef aynı: kendi projesini yapan çocuk.</p>
+    <div class="minis">
+      <article class="mini">
+        <div class="mini-img"><img src="img/prog46.webp" alt="Küçük bir çocuk arı robotun tuşuna basıyor" width="675" height="900" loading="lazy"></div>
+        <div class="mini-body">
+          <span class="age">4–6 yaş</span>
+          <h3>İlk kodlama, ekransız</h3>
+          <p>Yerde robotla yön ve sıralama oyunları. Tablet yok.</p>
+          <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 4–6 yaş programı hakkında bilgi almak istiyorum.">4–6 yaş için bilgi al</a>
+        </div>
+      </article>
+      <article class="mini">
+        <div class="mini-img"><img src="img/prog68.webp" alt="Bir çocuğun elleri LEGO SPIKE parçalarını birleştiriyor" width="675" height="900" loading="lazy"></div>
+        <div class="mini-body">
+          <span class="age">6–8 yaş</span>
+          <h3>Kendi robotunu tasarlar</h3>
+          <p>Kurar, bloklarla kodlar, çalıştırır.</p>
+          <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 6–8 yaş programı hakkında bilgi almak istiyorum.">6–8 yaş için bilgi al</a>
+        </div>
+      </article>
+      <article class="mini">
+        <div class="mini-img"><img src="img/prog812.webp" alt="Arduino ile kurulmuş trafik ışığı devresi" width="675" height="900" loading="lazy"></div>
+        <div class="mini-body">
+          <span class="age">8–12 yaş</span>
+          <h3>Gerçek devreler kurar</h3>
+          <p>Arduino ile sensörlü, ışıklı, çalışan projeler.</p>
+          <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 8–12 yaş programı hakkında bilgi almak istiyorum.">8–12 yaş için bilgi al</a>
+        </div>
+      </article>
+    </div>
+    <div class="more"><a class="btn btn-navy" href="#dersler">Dersler nasıl işliyor?</a></div>
   </div>
- </section>
+</section>
 
- <section class="faq" id="sss">
-  <h2 style="font-size:clamp(28px,3.4vw,42px)">Sık sorulan sorular</h2>
-  <div id="faq"></div>
- </section>
-
- <section class="sec">
-  <div class="final">
-   <div>
-    <h2>Çocuğunuz için doğru programı birlikte seçelim.</h2>
-    <div class="contact">Telefon / WhatsApp: +90 542 132 09 04 · sariyerstemacademy@gmail.com</div>
-   </div>
-   <a class="btn btn-y wa" href="#">WhatsApp'tan yaz</a>
+<section class="sec">
+  <div class="wrap">
+    <h2>Birebir ders, iki yolla</h2>
+    <p class="lead">Kalabalık sınıf yok. Bütün ders, bütün ilgi tek çocuğa.</p>
+    <div class="ways">
+      <article class="way">
+        <img src="img/g11.webp" alt="Evde, yerdeki matın üzerinde arı robotla ders" width="800" height="800" loading="lazy" style="object-position:50% 40%">
+        <div class="way-body">
+          <span class="age">Sarıyer</span>
+          <h3>Evde birebir</h3>
+          <ul class="ticks"><li>Evinize geliyorum, yol derdi yok</li><li>Ders çocuğunuzun hızında ilerler</li><li>60 dakika, tek çocuğa tam ilgi</li></ul>
+          <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, evde birebir dersler hakkında bilgi almak istiyorum.">Evde ders için yaz</a>
+        </div>
+      </article>
+      <article class="way">
+        <img src="img/online-pc.webp" alt="Dizüstü bilgisayarda Arduino kodu, önünde mesafe sensörlü devre" width="800" height="800" loading="lazy" style="object-position:50% 45%">
+        <div class="way-body">
+          <span class="age">Türkiye geneli</span>
+          <h3>Online birebir</h3>
+          <ul class="ticks"><li>Zoom'da canlı, eğitmenle göz göze</li><li>Proje ekipmanları adresinize gelir</li><li>Scratch ve Arduino ile gerçek projeler</li></ul>
+          <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, online birebir dersler hakkında bilgi almak istiyorum.">Online ders için yaz</a>
+        </div>
+      </article>
+    </div>
   </div>
- </section>
+</section>
+
+<section class="sec tint-butter">
+  <div class="wrap">
+    <h2>Velilerin gördüğü değişim</h2>
+    <div class="stories" style="margin-top:24px">
+      <article class="story">
+        <blockquote>Eskiden "Bir video daha!" diyordu. Şimdi Scratch ile kendi çizgi filmini kodluyor.</blockquote>
+        <p>Bir öğrencimizin annesinin gözünden, tabletle kurulan ilişkinin nasıl değiştiği.</p>
+        <a href="https://www.instagram.com/p/DfU_4vhjJrZ/">Hikâyenin tamamı Instagram'da</a>
+      </article>
+      <article class="story">
+        <blockquote>Dersten sonra çakar ışık projesini kendi başına tamamladı ve videosunu bize gönderdi.</blockquote>
+        <p>Online Arduino dersinden bir öğrencimiz. Gerçek öğrenme, çocuk kendi başına üretmeye başlayınca anlam kazanıyor.</p>
+        <a href="https://www.instagram.com/reel/DfsMFhzBkpI/">Videoyu Instagram'da izle</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Çocukların kendi elleriyle yaptıkları</h2>
+    <p class="lead">Hazır kit montajı değil; fikir, deneme ve bolca "bir daha yapalım".</p>
+    <div class="gallery teaser">
+      <figure><img src="img/g01.webp" alt="Su bardaklarından piyano" width="800" height="800" loading="lazy"><figcaption><b>Su bardaklarından piyano</b><span>Her bardak bir nota</span></figcaption></figure>
+      <figure><img src="img/g03.webp" alt="Folyodan direksiyon" width="800" height="800" loading="lazy"><figcaption><b>Folyodan direksiyon</b><span>Scratch'te kendi araba oyunu</span></figcaption></figure>
+      <figure><img src="img/g14.webp" alt="Römorklu araç" width="800" height="800" loading="lazy"><figcaption><b>Römorklu araç</b><span>Kendi kodladığı araç</span></figcaption></figure>
+      <figure><img src="img/g06.webp" alt="Güneş panelli ev" width="800" height="800" loading="lazy"><figcaption><b>Güneş panelli ev</b><span>Arduino su sensörü suyu algılıyor</span></figcaption></figure>
+    </div>
+    <div class="more"><a class="btn btn-navy" href="#projeler">Tüm projeler ve videolar</a></div>
+  </div>
+</section>
+
+<section class="sec tint-peach">
+  <div class="wrap me-mini-wrap">
+    <div class="me-mini">
+      <img src="img/ceren.webp" alt="Ceren Koçyiğit" width="720" height="900" loading="lazy">
+      <div>
+        <h2>Eğitmeniniz Ceren Koçyiğit</h2>
+        <p class="role">Makine mühendisi, kurucu eğitmen</p>
+      </div>
+    </div>
+    <p class="bio">Mühendislik bilgimi, çocukların anlayabileceği ve kendi elleriyle yapabileceği projelere dönüştürüyorum. Derste ben anlatmam, çocuğunuz yapar.</p>
+    <div class="cred">
+      <img src="img/onur.webp" alt="Ceren Koçyiğit, Meslekte Onur Yılı töreninde belgesiyle" width="596" height="700" loading="lazy">
+      <div><b>Makine mühendisliğinde 10. yıl</b><span>TMMOB Makina Mühendisleri Odası İstanbul Şubesi'nden 10. Onur Yılı belgesi</span></div>
+    </div>
+    <div class="cred">
+      <span class="cred-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0ZM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.500 20h7M10 17h4"/></svg></span>
+      <div><b>2027 FIRST LEGO League hakemi</b><span>Challenge (Founders Edition) ve yeni Future Edition turnuvalarında hakemlik</span></div>
+    </div>
+    <div class="more"><a class="btn btn-navy" href="#egitmen">Eğitmeni ve yaklaşımı tanıyın</a></div>
+  </div>
+</section>
+
+<section class="sec tint-sky">
+  <div class="wrap">
+    <h2>Okullar bize güveniyor</h2>
+    <a class="news" href="#haber">
+      <img src="img/e1.webp" alt="Atatürk İlkokulunda Robotik Kodlama Yolculuğu" width="900" height="1125" loading="lazy">
+      <div><span class="kicker">Okul sitesinde haber oldu</span><b>Sarıyer Atatürk İlkokulu'nda robotik kodlama yolculuğu</b><span class="go">Fotoğraflar ve haber</span></div>
+    </a>
+    <h3 class="sub2">Birlikte çalıştığımız altı anaokulu</h3>
+      <ul class="schools" aria-label="Birlikte çalıştığımız anaokulları">
+        <li>Çiçekli Bahçe Anaokulu, Maden</li>
+        <li>Sarıyer Mini Mini Anaokulu</li>
+        <li>Çilek Anaokulu, Zekeriyaköy</li>
+        <li>Çilek Anaokulu, Tarabya</li>
+        <li>Özel Mini Koza Anaokulu, Zekeriyaköy</li>
+        <li>Mutlu Ağaç Anaokulu, Zekeriyaköy</li>
+      </ul>
+    <div class="more"><a class="btn btn-navy" href="#okullar">Okulunuz için program</a></div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="dersler">
+<section class="sec tint-sky">
+  <div class="wrap">
+    <h2>Yaşa göre programlar</h2>
+    <p class="lead">Araçlar yaşa göre değişir, amaç aynı kalır: merak eden, deneyen, hata yapmaktan korkmayan çocuklar.</p>
+    <div class="grid3">
+      <article class="prog">
+        <img src="img/prog46.webp" alt="Küçük bir çocuk masadaki hayvanlı matın üzerinde arı robotun tuşuna basıyor" width="675" height="900" loading="lazy">
+        <div class="body">
+          <span class="age">4–6 yaş</span>
+          <h3>İlk kodlama, ekransız</h3>
+          <p>Bee-Bot ve DOC robotla yön, sıralama ve "önce şu, sonra bu" mantığı. Tablet yok, yerde oyun var.</p>
+          <ul class="gains"><li>Sıralama</li><li>Yön bulma</li><li>Deneyip düzeltme</li></ul>
+          <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 4–6 yaş programı hakkında bilgi almak istiyorum.">4–6 yaş için bilgi al</a>
+        </div>
+      </article>
+      <article class="prog">
+        <img src="img/prog68.webp" alt="Bir çocuğun elleri LEGO SPIKE motorunu ve parçalarını birleştiriyor" width="720" height="900" loading="lazy">
+        <div class="body">
+          <span class="age">6–8 yaş</span>
+          <h3>Kendi robotunu tasarlar</h3>
+          <p>LEGO Education SPIKE ile kurar, Scratch bloklarıyla kodlar ve çalıştırır. Çalışmazsa nedenini kendi bulur.</p>
+          <ul class="gains"><li>Tasarlama</li><li>Blok kodlama</li><li>Problem çözme</li></ul>
+          <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 6–8 yaş programı hakkında bilgi almak istiyorum.">6–8 yaş için bilgi al</a>
+        </div>
+      </article>
+      <article class="prog">
+        <img src="img/prog812.webp" alt="Arduino ile kurulmuş trafik ışığı ve mesafe sensörü, yanında oyuncak arabalar" width="675" height="900" loading="lazy">
+        <div class="body">
+          <span class="age">8–12 yaş</span>
+          <h3>Gerçek devreler, çalışan projeler</h3>
+          <p>Arduino ile sensör, LED ve buzzer kullanır. Trafik ışığı, mesafe alarmı gibi gerçek dünyada çalışan sistemler yapar.</p>
+          <ul class="gains"><li>Elektronik</li><li>Kod yazma</li><li>Kendi başına üretme</li></ul>
+          <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 8–12 yaş programı hakkında bilgi almak istiyorum.">8–12 yaş için bilgi al</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Ders, çocuğunuzun olduğu yere gelir</h2>
+    <p class="lead">Stüdyoya gidip gelme yok. Size en uygun biçimi seçin.</p>
+    <div class="modes">
+      <div class="mode"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></div><div><h3>Evde birebir</h3><p>Evinize geliyorum. Ders çocuğunuzun hızına ve ilgisine göre ilerliyor.</p><small>Sarıyer, 60 dakika</small></div></div>
+      <div class="mode"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div><h3>Online birebir</h3><p>Zoom'da canlı ders. Scratch ve Arduino projelerini adım adım birlikte kuruyoruz.</p><small>Türkiye geneli, 60 dakika</small></div></div>
+      <div class="mode"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.500" cy="9" r="2.500"/><path d="M2.500 19c0-3.500 2.500-5.500 5.500-5.500s5.500 2 5.500 5.500M15 13.600c3 0 6 1.400 6 5.400"/></svg></div><div><h3>Küçük grup atölyesi</h3><p>Robotik Kodlama ve Arduino &amp; Elektronik grupları. Ayda dört buluşma.</p><small>İstanbul, 75–90 dakika</small></div></div>
+      <div class="mode"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V10l9-5 9 5v10M3 20h18M10 20v-5h4v5M12 5V2h4"/></svg></div><div><h3>Anaokulu ve okul programı</h3><p>Sınıf üç gruba ayrılır, her grup robotla 20 dakika çalışır. Her çocuk dokunur.</p><small>Okulunuzda, 60 dakika</small></div></div>
+    </div>
+
+    <div class="online">
+      <div class="duo">
+        <img src="img/online2.webp" alt="Bir çocuk ekrandaki adımları izleyerek önündeki LEGO modelini kuruyor" width="675" height="900" loading="lazy">
+        <figure><video src="img/arduino-led.mp4" poster="img/arduino-led.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="Arduino ile kurulmuş LED devresinin kısa videosu"></video><figcaption>Arduino dersinden: LED devresi çalışıyor</figcaption></figure>
+      </div>
+      <div>
+        <h2>Online derste de eller çalışır</h2>
+        <p class="lead">Çocuğunuz ekranı izlemez. Önündeki malzemeyle kurar, kodlar, dener.</p>
+        <ul class="ticks">
+          <li>Canlı ve birebir, eğitmenle göz göze</li>
+          <li>Proje ekipmanlarını adresinize ulaştırıyoruz</li>
+          <li>Her ders, çocuğun kendi seviyesinden devam eder</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="projeler">
+<section class="sec">
+  <div class="wrap">
+    <h2>Çocukların kendi elleriyle yaptıkları</h2>
+    <p class="lead">Hepsi derslerimizden. Hazır kit montajı değil; fikir, deneme ve bolca "bir daha yapalım".</p>
+    <div class="gallery" id="gal">
+      <figure><img src="img/g01.webp" alt="Su bardaklarından piyano" width="800" height="800" loading="lazy"><figcaption><b>Su bardaklarından piyano</b><span>Makey Makey ile, her bardak bir nota</span></figcaption></figure>
+      <figure><img src="img/g02.webp" alt="Oyun hamurundan kumanda" width="800" height="800" loading="lazy"><figcaption><b>Oyun hamurundan kumanda</b><span>Hamura dokun, oyunu yönet</span></figcaption></figure>
+      <figure><img src="img/g03.webp" alt="Folyodan direksiyon" width="800" height="800" loading="lazy"><figcaption><b>Folyodan direksiyon</b><span>Scratch'te kendi araba oyunu</span></figcaption></figure>
+      <figure><img src="img/g04.webp" alt="Hamurla futbol maçı" width="800" height="800" loading="lazy"><figcaption><b>Hamurla futbol maçı</b><span>Oyunu da kumandayı da kendisi yaptı</span></figcaption></figure>
+      <figure><img src="img/g05.webp" alt="Yapraklardan piyano" width="800" height="800" loading="lazy"><figcaption><b>Yapraklardan piyano</b><span>Bahçeden toplanan yapraklar tuş oldu</span></figcaption></figure>
+      <figure><img src="img/g06.webp" alt="Güneş panelli ev" width="800" height="800" loading="lazy"><figcaption><b>Güneş panelli ev</b><span>Arduino su sensörü suyu algılıyor</span></figcaption></figure>
+      <figure><img src="img/g07.webp" alt="Mesafe sensörlü akıllı kutu" width="800" height="800" loading="lazy"><figcaption><b>Mesafe sensörlü akıllı kutu</b><span>Arduino ile yaklaşınca tepki veriyor</span></figcaption></figure>
+      <figure><img src="img/g08.webp" alt="Motorlu yapı" width="800" height="800" loading="lazy"><figcaption><b>Motorlu yapı</b><span>LEGO SPIKE ile tasarla, kodla, çalıştır</span></figcaption></figure>
+      <figure><img src="img/g09.webp" alt="Fincan" width="800" height="800" loading="lazy"><figcaption><b>Fincan</b><span>LEGO SPIKE ile motorlu model</span></figcaption></figure>
+      <figure><img src="img/g10.webp" alt="Bahçede atölye" width="800" height="800" loading="lazy"><figcaption><b>Bahçede atölye</b><span>Parçaları seç, planını yap</span></figcaption></figure>
+      <figure><img src="img/g11.webp" alt="Evde ilk kodlama" width="800" height="800" loading="lazy"><figcaption><b>Evde ilk kodlama</b><span>Arı robot hayvanlara doğru yola çıkıyor</span></figcaption></figure>
+      <figure><img src="img/g12.webp" alt="Parça parça kurulum" width="800" height="800" loading="lazy"><figcaption><b>Parça parça kurulum</b><span>Motor, kablo, bağlantı</span></figcaption></figure>
+      <figure><img src="img/g13.webp" alt="3D kalemle çizim" width="800" height="800" loading="lazy"><figcaption><b>3D kalemle çizim</b><span>Sevdiği karakter elle tutulur hale geliyor</span></figcaption></figure>
+      <figure><img src="img/g14.webp" alt="Römorklu araç" width="800" height="800" loading="lazy"><figcaption><b>Römorklu araç</b><span>Kendi kodladığı araç yolcularını taşıyor</span></figcaption></figure>
+      <figure><img src="img/g15.webp" alt="Folyo toplarla robot oyunu" width="800" height="800" loading="lazy"><figcaption><b>Folyo toplarla robot oyunu</b><span>Makey Makey ile robotu lavlardan geçir</span></figcaption></figure>
+      <figure><img src="img/g16.webp" alt="Motorlu kule" width="800" height="800" loading="lazy"><figcaption><b>Motorlu kule</b><span>LEGO SPIKE ile kuruldu, kodla dönüyor</span></figcaption></figure>
+    </div>
+    <button type="button" class="btn btn-line show-all" id="show-all">Tüm projeleri göster</button>
+
+    <div class="rail-head" style="margin-top:44px">
+      <div>
+        <h3 class="sub">Derslerden kısa videolar</h3>
+        <p class="lead">Sessiz, 15 saniyelik anlar. Dokunun, oynatın.</p>
+      </div>
+      <div class="rail-btns">
+        <button type="button" id="clips-prev" aria-label="Önceki videolar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="clips-next" aria-label="Sonraki videolar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="clips" tabindex="0" aria-label="Ders videoları, sağa kaydırın">
+      <figure class="clip"><video src="img/v-arac.mp4" poster="img/v-arac.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="Römorklu araç yolda"></video><figcaption><b>Römorklu araç yolda</b><span>LEGO SPIKE ile kuruldu, kodla yürüyor</span></figcaption></figure>
+      <figure class="clip"><video src="img/v-oyun.mp4" poster="img/v-oyun.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="Folyo toplarla oyun"></video><figcaption><b>Folyo toplarla oyun</b><span>Dokun, robot hareket etsin</span></figcaption></figure>
+      <figure class="clip"><video src="img/v-3dkalem.mp4" poster="img/v-3dkalem.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="3D kalemle çalışma"></video><figcaption><b>3D kalemle çalışma</b><span>Çocuğun ilgisine özel görseller</span></figcaption></figure>
+      <figure class="clip"><video src="img/v-kule.mp4" poster="img/v-kule.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="Motorlu kule"></video><figcaption><b>Motorlu kule</b><span>Düğmeye bas, kule dönsün</span></figcaption></figure>
+      <figure class="clip"><video src="img/v-kurulum.mp4" poster="img/v-kurulum.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="Kurulum anı"></video><figcaption><b>Kurulum anı</b><span>Parçalar bir araya geliyor</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="veliler">
+<section class="sec tint-sky">
+  <div class="wrap">
+    <div class="rail-head">
+      <div>
+        <h2>Veliler için yazdıklarımız, çektiklerimiz</h2>
+        <p class="lead">Instagram'da paylaştıklarımızdan seçtiklerimiz. Dokunun, videoyu izleyin.</p>
+      </div>
+      <div class="rail-btns">
+        <button type="button" id="rail-prev" aria-label="Önceki videolar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="rail-next" aria-label="Sonraki videolar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Instagram videoları, sağa kaydırın">
+      <a class="reel" href="https://www.instagram.com/reel/DfcnU9lB9j3/"><div class="ph"><img src="img/ig07.webp" alt="Online ders: Arduino ve buzzer kapağı" width="360" height="640" loading="lazy"><i class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8Z"/></svg></i></div><b>Online derste mesafe sensörü ve buzzer</b><span>Algılayan, ses çıkaran kendi sistemimiz</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DdWxjlzsf77/"><div class="ph"><img src="img/ig02.webp" alt="Çocuğunuz çok fazla ekran başında mı? kapağı" width="360" height="640" loading="lazy"><i class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8Z"/></svg></i></div><b>Sarıyer STEM Academy'de ne yapıyoruz?</b><span>Bee-Bot'tan Arduino'ya, adım adım</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/Dfh329yh-FU/"><div class="ph"><img src="img/ig06.webp" alt="Yapay zekâ meslekleri değiştiriyor kapağı" width="360" height="640" loading="lazy"><i class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8Z"/></svg></i></div><b>Yapay zekâ meslekleri değiştiriyor</b><span>Çocukları bilmediğimiz bir geleceğe hazırlamak</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DfP5rIGMtlg/"><div class="ph"><img src="img/ig09.webp" alt="Büyüyünce ne olacaksın? kapağı" width="360" height="640" loading="lazy"><i class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8Z"/></svg></i></div><b>Büyüyünce ne olacaksın?</b><span>Meslek değil, problem çözme becerisi</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DfC-jcbshWT/"><div class="ph"><img src="img/ig10.webp" alt="29 Ekim STEM etkinliği kapağı" width="360" height="640" loading="lazy"><i class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8Z"/></svg></i></div><b>29 Ekim'e özel STEM etkinliği</b><span>Minik ellerle Cumhuriyet'in 103. yılı</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DdRn1j1tiTU/"><div class="ph"><img src="img/ig01.webp" alt="Ben kimim? Ceren kapağı" width="360" height="640" loading="lazy"><i class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4l14 8-14 8Z"/></svg></i></div><b>Ben kimim?</b><span>Mühendis, STEM ve Arduino eğitmeni Ceren</span></a>
+    </div>
+
+    <div class="guides">
+      <a class="guide" href="https://www.instagram.com/p/DfnA3h3DCRV/"><img src="img/igt05.webp" alt="İlk ders: öğrenciyi tanımak ve potansiyelini keşfetmek" width="512" height="640" loading="lazy"><div><h3>İlk derste bir çocuğu nasıl tanırız?</h3><p>Neye kendiliğinden yöneliyor, zorlanınca vazgeçiyor mu?</p></div></a>
+      <a class="guide" href="https://www.instagram.com/p/DfU_4vhjJrZ/"><img src="img/igt08.webp" alt="Çocuğuma tablet sınırı uygulamak zor olmadı" width="512" height="640" loading="lazy"><div><h3>Tablet sınırı koymak zor olmadı</h3><p>Bir annenin fark ettiği şey her şeyi değiştirdi.</p></div></a>
+      <a class="guide" href="https://www.instagram.com/p/DfIH1_wjCPq/"><img src="img/igt11.webp" alt="Çocuğunuz yapay zekâ nasıl bu kadar akıllı diye sorarsa ne dersiniz?" width="512" height="640" loading="lazy"><div><h3>"Yapay zekâ nasıl bu kadar akıllı?"</h3><p>Çocuğunuz sorarsa verebileceğiniz sade cevap.</p></div></a>
+    </div>
+    <div class="more">
+      <a class="btn btn-navy" href="https://www.instagram.com/sariyerstemacademy/">Instagram'da takip et</a>
+      <a class="btn btn-line" href="https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/">LinkedIn sayfamız</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint-butter">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <div class="faq">
+      <details open><summary>4 yaşındaki çocuk kodlama öğrenebilir mi?</summary><p>Evet, ama ekran başında değil. Bu yaşta çocuklar yerde hareket eden bir robota yön komutları verir. Öğrendikleri şey sıralama, yön ve "önce şunu, sonra bunu yap" mantığıdır. Kodlamanın temeli de budur.</p></details>
+      <details><summary>Online ders nasıl işliyor?</summary><p>Zoom üzerinden canlı ve birebir, 60 dakika. Proje ekipmanlarını size ulaştırıyoruz; çocuğunuz izlemez, kendi projesini adım adım kurar.</p></details>
+      <details><summary>İlk derste ne oluyor?</summary><p>İlk ders tanışma dersidir. Çocuğunuzun neye ilgi duyduğuna, nasıl öğrendiğine bakarız ve sonraki dersleri ona göre planlarız.</p></details>
+      <details><summary>Sarıyer dışında ders veriyor musunuz?</summary><p>Yüz yüze birebir dersler Sarıyer'de evinizde yapılıyor. Online dersler Türkiye'nin her yerinden alınabiliyor.</p></details>
+      <details><summary>Okulumuzda program yapabilir misiniz?</summary><p>Evet. Altı anaokuluyla çalışıyoruz. Teklif için WhatsApp'tan ya da e-postayla yazabilirsiniz.</p></details>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="egitmen">
+<section class="sec tint-peach">
+  <div class="wrap me">
+    <div class="me-pics"><div class="me-photo"><img src="img/ceren.webp" alt="Ceren Koçyiğit, masasında dizüstü bilgisayarı ve STEM kitaplarıyla" width="720" height="900" loading="lazy"></div><img class="me-inset" src="img/ceren2.webp" alt="Ceren Koçyiğit bir anaokulu sınıfında, pencerenin önünde gülümsüyor" width="600" height="800" loading="lazy"></div>
+    <div>
+      <h2>Ben Ceren Koçyiğit</h2>
+      <p class="role">Makine mühendisi, kurucu eğitmen</p>
+      <p class="bio">Çocukların teknolojiyi sadece kullanmasını değil; kodlamasını, üretmesini, denemesini ve kendi projelerini geliştirmesini istiyorum. Mühendislik bilgimi, çocukların anlayabileceği ve kendi elleriyle yapabileceği projelere dönüştürüyorum.</p>
+      <ul class="ticks">
+        <li>Mühendis gözüyle: yapılan her şey gerçekten çalışmalı</li>
+        <li>Altı anaokuluyla çalışıyor</li>
+        <li>2027'de FIRST LEGO League turnuvalarında hakem: Challenge (Founders Edition) ve yeni Future Edition</li>
+        <li>Ocak 2027'de Londra'da Bett UK eğitim teknolojileri fuarında</li>
+      </ul>
+      <div class="cred">
+        <img src="img/onur.webp" alt="Ceren Koçyiğit, Meslekte Onur Yılı töreninde belgesiyle" width="596" height="700" loading="lazy">
+        <div><b>Makine mühendisliğinde 10. yıl</b><span>TMMOB Makina Mühendisleri Odası İstanbul Şubesi'nden 10. Onur Yılı belgesi</span></div>
+      </div>
+      <div class="more">
+        <a class="btn btn-navy" href="https://www.linkedin.com/in/ceren-ko%C3%A7yi%C4%9Fit-81486971">LinkedIn profilim</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint-butter">
+  <div class="wrap">
+    <h2>Nasıl öğretiyoruz?</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#14224A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.500-4.500"/></svg></div>
+        <h3>Önce çocuğu tanırız</h3>
+        <p>İlk derste neye kendiliğinden yöneldiğine, zorlanınca ne yaptığına bakarız. Program ona göre şekillenir.</p>
+      </div>
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#14224A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 6-6 6-12M11 7l-3 3M11 7l3 3M19 19v-6a4 4 0 0 0-4-4"/></svg></div>
+        <h3>Hata, yeni bir rota demek</h3>
+        <p>Navigasyon yanlış yola girince "yanlış yaptın" demez, yeni rota çizer. Derste de böyle: bir yol olmadıysa başkasını deneriz.</p>
+      </div>
+      <div class="step">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#14224A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.600 5.600 6 .700-4.500 4.100 1.300 6L12 16.400 6.600 19.400l1.300-6L3.400 9.300l6-.700Z"/></svg></div>
+        <h3>Proje çocuğun elinden çıkar</h3>
+        <p>Ben anlatmam, o yapar. Kurar, kodlar, test eder. Sonunda çalışan şey gerçekten onundur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="view" id="okullar">
+<section class="sec tint-sky">
+  <div class="wrap school-grid">
+    <div>
+      <h2>Anaokulları ve okullar için</h2>
+      <p class="lead">Programı sınıfınızın yaşına ve mevcuduna göre birlikte kuruyoruz.</p>
+      <ul class="schools" aria-label="Birlikte çalıştığımız anaokulları">
+        <li>Çiçekli Bahçe Anaokulu, Maden</li>
+        <li>Sarıyer Mini Mini Anaokulu</li>
+        <li>Çilek Anaokulu, Zekeriyaköy</li>
+        <li>Çilek Anaokulu, Tarabya</li>
+        <li>Özel Mini Koza Anaokulu, Zekeriyaköy</li>
+        <li>Mutlu Ağaç Anaokulu, Zekeriyaköy</li>
+      </ul>
+      <div class="more">
+        <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, okulumuz için STEM programı hakkında teklif almak istiyorum.">Okulunuz için teklif isteyin</a>
+      </div>
+    </div>
+    <div>
+      <img class="school-photo" src="img/school.webp" alt="Ceren Koçyiğit bir anaokulu salonunda, yere dizilmiş robotların yanında oturuyor" width="825" height="1100" loading="lazy">
+      <div class="note"><h3>Kalabalık sınıfta nasıl oluyor?</h3><p>Bir ders saatini üç gruba bölüyoruz. Her grup 20 dakika robotla çalışıyor, kimse sadece izlemiyor.</p></div>
+      <div class="note"><h3>Kafe ve etkinlik mekânları</h3><p>Kafe ve çocuk mekânlarında tek seferlik atölyeler, kurumlara özel STEM etkinlikleri hazırlıyoruz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="haber">
+  <div class="wrap">
+    <div class="rail-head">
+      <div>
+        <span class="kicker">Okul sitesinde haber oldu</span>
+        <h2>Sarıyer Atatürk İlkokulu'nda robotik kodlama yolculuğu</h2>
+        <p class="lead">Sosyal sorumluluk projemiz kapsamında Atatürk İlkokulu'nun minik kâşifleriyle robotik kodlama ve STEM atölyesi yaptık. Okul, etkinliği resmi sitesinde haber olarak yayımladı; öğrenciler haberdeki ifadeyle "Ben de yapabilirim!" duygusunu yaşadı.</p>
+      </div>
+      <div class="rail-btns">
+        <button type="button" id="event-prev" aria-label="Önceki fotoğraflar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="event-next" aria-label="Sonraki fotoğraflar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="event" tabindex="0" aria-label="Etkinlik fotoğrafları, sağa kaydırın">
+      <figure class="slide"><img src="img/e1.webp" alt="Atatürk İlkokulunda Robotik Kodlama Yolculuğu kapağı, sınıfta daire olmuş öğrenciler" width="900" height="1125" loading="lazy"></figure>
+      <figure class="slide"><img src="img/e2.webp" alt="Öğrenciler masada robot ve parça kutularıyla çalışıyor" width="900" height="1125" loading="lazy"></figure>
+      <figure class="slide"><img src="img/e3.webp" alt="Sınıfta dizüstü bilgisayar ve LEGO parçalarıyla grup çalışması" width="900" height="1125" loading="lazy"></figure>
+      <figure class="slide"><img src="img/e4.webp" alt="Öğrenciler arı robotu renkli matın üzerinde yönlendiriyor" width="900" height="1125" loading="lazy"></figure>
+      <figure class="slide"><img src="img/e5.webp" alt="İki öğrenci parça kutusundan model kuruyor" width="900" height="1125" loading="lazy"></figure>
+      <figure class="slide"><img src="img/e6.webp" alt="Ceren Koçyiğit bir öğrenciyle muzlardan piyano devresini deniyor" width="900" height="1125" loading="lazy"></figure>
+    </div>
+    <p class="fine">Temmuz 2026. Öğrencilerin yüzleri gizlilik için bulanıklaştırılmıştır.</p>
+    <div class="more">
+      <a class="btn btn-navy" href="https://ataturksariyer.meb.k12.tr/icerikler/minik-ka%C5%9Fiflerimizle-robotik-kodlama-yolculu%C4%9Fu_17618680.html">Haberi okulun MEB sitesinde oku</a>
+      <a class="btn btn-line" href="https://www.instagram.com/p/DaSaL8sjEXx/">Instagram'da gör</a>
+    </div>
+  </div>
+</section>
+</div>
+
+<section class="sec" id="iletisim">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>İki dokunuşla yazın</h2>
+        <p class="lead">Seçin, mesajınız hazır olsun. Yazmanıza gerek kalmaz.</p>
+        <form id="quick" onsubmit="return false">
+          <fieldset>
+            <legend>Çocuğunuz kaç yaşında?</legend>
+            <div class="opts">
+              <input type="radio" name="age" id="age-1" value="4–6" checked><label for="age-1">4–6</label>
+              <input type="radio" name="age" id="age-2" value="6–8"><label for="age-2">6–8</label>
+              <input type="radio" name="age" id="age-3" value="8–12"><label for="age-3">8–12</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Hangi ders?</legend>
+            <div class="opts">
+              <input type="radio" name="mode" id="mode-1" value="evde birebir dersler" checked><label for="mode-1">Evde birebir</label>
+              <input type="radio" name="mode" id="mode-2" value="online birebir dersler"><label for="mode-2">Online</label>
+              <input type="radio" name="mode" id="mode-3" value="grup atölyeleri"><label for="mode-3">Grup atölyesi</label>
+              <input type="radio" name="mode" id="mode-4" value="okul programı"><label for="mode-4">Okul programı</label>
+            </div>
+          </fieldset>
+          <p class="preview" id="preview" aria-live="polite">Merhaba, çocuğum 4–6 yaş grubunda. Evde birebir dersler hakkında bilgi almak istiyorum.</p>
+          <a class="btn btn-wa" id="send" href="https://wa.me/905421320904"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg>WhatsApp'ta gönder</a>
+        </form>
+      </div>
+      <div class="direct">
+        <a href="tel:+905421320904"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg></span><div><b>Telefon</b><span>0542 132 09 04</span></div></a>
+        <a href="mailto:sariyerstemacademy@gmail.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 7l8.500 6 8.500-6"/></svg></span><div><b>E-posta</b><span>sariyerstemacademy@gmail.com</span></div></a>
+        <a href="https://www.instagram.com/sariyerstemacademy/"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.600"/><circle cx="16.800" cy="7.200" r=".9" fill="currentColor"/></svg></span><div><b>Instagram</b><span>@sariyerstemacademy</span></div></a>
+        <a href="https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg></span><div><b>LinkedIn</b><span>Sarıyer STEM Academy</span></div></a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
- <div class="wrap">
-  <div class="cols">
-   <div><a class="logo" href="#" style="color:#fff"><img src="img/logo.png" width="54" height="54" alt=""><span>Sarıyer<small style="color:#9A9A9A">STEM ACADEMY</small></span></a><p style="margin:14px 0 0;max-width:22em">4–12 yaş için proje tabanlı robotik, kodlama ve mühendislik eğitimi.</p></div>
-   <div><h4>Programlar</h4><a href="#p-4">4–6 yaş</a><a href="#p-6">6–8 yaş</a><a href="#p-8">8–12 yaş</a></div>
-   <div><h4>Dersler</h4><a href="#dersler">Online birebir</a><a href="#dersler">Yüz yüze birebir</a><a href="#dersler">Okullar için</a></div>
-   <div><h4>Bizi takip edin</h4><a href="https://www.instagram.com/sariyerstemacademy/">Instagram</a><a href="https://www.facebook.com/share/19pdQq8f33/">Facebook</a><a href="https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/">LinkedIn</a></div>
+  <div class="wrap">
+    <span>© 2026 Sarıyer STEM Academy, Sarıyer / İstanbul</span>
+    <span>Merak et, keşfet, kodla, üret.</span>
   </div>
-  <div class="copy">© <span id="yil">2026</span> Sarıyer STEM Academy · Sarıyer, İstanbul</div>
- </div>
 </footer>
 
-<button class="top" id="top" aria-label="Sayfanın başına dön"><svg viewBox="0 0 20 20" fill="none" stroke="#1B1B1B" stroke-width="2.4"><path d="M10 16V4M4 10l6-6 6 6"/></svg></button>
+<nav class="tabbar" aria-label="Hızlı erişim">
+  <a href="#ana"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Ana sayfa</a>
+  <a href="#dersler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Dersler</a>
+  <a class="tab-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum."><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg></i>WhatsApp</a>
+  <a href="#projeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.500" cy="10" r="1.500"/><path d="M4 17l5-4 3 2.500 3.500-3.500L20 16"/></svg>Projeler</a>
+  <a href="#iletisim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg>İletişim</a>
+</nav>
 
 <script>
-{
- const WA='https://wa.me/905421320904?text='+encodeURIComponent('Merhaba, çocuğum için ders hakkında bilgi almak istiyorum.');
- document.querySelectorAll('.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
+(function(){
+  var BASE='https://wa.me/905421320904';
+  function wa(t){return BASE+'?text='+encodeURIComponent(t)}
+  document.querySelectorAll('a[data-wa]').forEach(function(a){a.href=wa(a.getAttribute('data-wa'))});
 
- const ages=[
-  {n:'4+',l:'4–6 yaş · Oyunla ilk algoritma',c:'#FFCF00',t:'#1B1B1B',id:'p-4'},
-  {n:'6+',l:'6–8 yaş · Robotunu kur, kodla',c:'#006CB7',id:'p-6'},
-  {n:'8+',l:'8–12 yaş · Elektronik projeler',c:'#00A850',id:'p-8'}
- ];
- document.getElementById('ages').innerHTML=ages.map(a=>`<a class="age" href="#${a.id}" style="--c:${a.c};${a.t?'--t:'+a.t:''}"><strong>${a.n}</strong><span>${a.l} →</span><i></i></a>`).join('');
+  /* Hazır mesaj */
+  var form=document.getElementById('quick'),prev=document.getElementById('preview'),send=document.getElementById('send');
+  function build(){
+    var age=form.querySelector('input[name=age]:checked').value,mode=form.querySelector('input[name=mode]:checked').value;
+    var m=mode.charAt(0).toLocaleUpperCase('tr')+mode.slice(1);
+    var t='Merhaba, çocuğum '+age+' yaş grubunda. '+m+' hakkında bilgi almak istiyorum.';
+    prev.textContent=t;send.href=wa(t);
+  }
+  form.addEventListener('change',build);build();
 
- const progs=[
-  {id:'p-4',age:'4–6 yaş',c:'#FFCF00',img:'img/beebot.jpg',alt:'Bee-Bot ile yön ve sıralama çalışması',t:'Oyunla ilk algoritma',d:'Yerde ilerleyen robotlarla yön ve sıralama, hikâyeli görevler, kâğıt devreler. Okuma yazma gerekmez.',g:['Sıralama','Problem çözme','Dikkat'],tools:'Bee-Bot, ScratchJr, kâğıt devre'},
-  {id:'p-6',age:'6–8 yaş',c:'#006CB7',img:'img/spike.jpg',alt:'LEGO SPIKE Essential ile kurulmuş model',t:'Kendi robotunu kur, kodla',d:'Model kurar, blok kodla hareket ettirir, test edip geliştirir.',g:['Tasarım','Temel kodlama','Takım çalışması'],tools:'LEGO® SPIKE™ Essential, Scratch'},
-  {id:'p-8',age:'8–12 yaş',c:'#00A850',img:'img/arduino-cop.jpg',alt:'Arduino ve mesafe sensörüyle akıllı çöp kutusu projesi',t:'Gerçek elektronik projeler',d:'Sensörlerle mesafe alarmı gibi çalışan projeler yapar; kodunu kendisi yazar.',g:['Elektronik','Mantıksal düşünme','Hata ayıklama'],tools:'Arduino, Makey Makey, mBlock, Scratch'}
- ];
- document.getElementById('progs').innerHTML=progs.map(p=>`<article class="prog" id="${p.id}"><div class="img" style="--c:${p.c}"><em>${p.age}</em><img src="${p.img}" alt="${p.alt}" loading="lazy"></div><div class="body"><h3>${p.t}</h3><p>${p.d}</p><div class="gain">Kazandığı: ${p.g.map(x=>`<i>${x}</i>`).join('')}</div><div class="tools">${p.tools}</div></div></article>`).join('');
+  /* Kaydırmalı şeritler */
+  function bindRail(id){
+    var rail=document.getElementById(id);if(!rail)return;
+    function move(d){rail.scrollBy({left:d*Math.max(220,rail.clientWidth*.7),behavior:'smooth'})}
+    document.getElementById(id+'-prev').onclick=function(){move(-1)};
+    document.getElementById(id+'-next').onclick=function(){move(1)};
+    rail.addEventListener('keydown',function(e){if(e.target!==rail)return;if(e.key==='ArrowRight'){move(1);e.preventDefault()}if(e.key==='ArrowLeft'){move(-1);e.preventDefault()}});
+  }
+  bindRail('rail');bindRail('clips');bindRail('event');
 
- const ic={
-  screen:'<rect x="10" y="16" width="64" height="42" rx="4"/><path d="M30 70h24M42 58v12"/>',
-  home:'<path d="M12 40 42 14l30 26v32H12z"/><path d="M34 72V52h16v20"/>',
-  group:'<circle cx="28" cy="30" r="10"/><circle cx="56" cy="30" r="10"/><path d="M8 70c2-12 10-18 20-18s18 6 20 18M36 70c2-12 10-18 20-18s18 6 20 18"/>',
-  school:'<path d="M6 32 42 14l36 18-36 18z"/><path d="M20 40v16c8 8 36 8 44 0V40"/>'
- };
- const tiles=[
-  {c:'#006CB7',i:'screen',t:'Online birebir dersler',d:"Zoom'da canlı ders. Türkiye'nin her yerinden, çocuğunuzun hızında.",b:'Bilgi al'},
-  {c:'#FFCF00',tc:'#1B1B1B',i:'home',t:'Yüz yüze birebir',d:'Sarıyer ve İstanbul\'da, evinizde. Setleri eğitmen getirir.',b:'Bilgi al'},
-  {c:'#D01012',i:'group',t:'Küçük grup dersleri',d:'Robotik kodlama ve Arduino grupları, ayda 4 ders.',b:'Grupları sor'},
-  {c:'#1B1B1B',i:'school',t:'Okul ve anaokulları için',d:'Sınıf içi STEM dersleri, atölyeler ve tanıtım dersleri.',b:'Teklif iste'}
- ];
- document.getElementById('tiles').innerHTML=tiles.map(x=>`<div class="tile" style="--c:${x.c};${x.tc?'--t:'+x.tc:''}"><h3>${x.t}</h3><p>${x.d}</p><a class="btn ${x.tc?'btn-k':'btn-w'} wa" href="${WA}" target="_blank" rel="noopener">${x.b}</a><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">${ic[x.i]}</svg></div>`).join('');
+  /* Aynı anda tek video oynasın */
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v)o.pause()})})});
 
- const gal=[
-  ['g-spike-masa.jpg','Bilye parkuru tasarımı','LEGO® SPIKE™ Essential'],
-  ['g-yaprak-piyano.jpg','Yapraklardan piyano','Makey Makey + Scratch'],
-  ['g-beebot-harita.jpg','Harita üzerinde Bee-Bot görevi','Bee-Bot'],
-  ['g-su-piyano.jpg','Su bardaklarından piyano','Makey Makey + Scratch'],
-  ['hero-lego-ev.jpg','Güneş panelli akıllı ev','LEGO + Arduino'],
-  ['g-spike-yapim.jpg','Modelini parça parça kuruyor','LEGO® SPIKE™ Essential'],
-  ['g-trafik.jpg','Trafik ışığı ve mesafe sensörü','Arduino'],
-  ['g-spike-araba.jpg','Motorlu araç','LEGO® SPIKE™ Essential'],
-  ['g-makey-oyun.jpg','Oyun hamurundan kumanda','Makey Makey'],
-  ['g-vinc.jpg','Vinç ve şehir tasarımı','LEGO® SPIKE™ Essential'],
-  ['g-spike-dogada.jpg','Bahçede robotik','LEGO® SPIKE™ Essential'],
-  ['g-direksiyon.jpg','Folyodan direksiyon','Makey Makey + Scratch'],
-  ['g-spike-tahterevalli.jpg','Motorlu tahterevalli','LEGO® SPIKE™ Essential'],
-  ['g-spike-arac2.jpg','Kendi tasarladığı araç','LEGO® SPIKE™ Essential'],
-  ['g-tasarimlar.jpg','Çocukların kendi tasarımları','Serbest tasarım'],
-  ['g-spike-eller.jpg','Motor ve sensörle ilk model','LEGO® SPIKE™ Essential']
- ];
- const g=document.getElementById('gal');
- g.innerHTML=gal.map(([f,t,s])=>`<figure><img src="img/${f}" alt="${t}" loading="lazy"><figcaption>${t}<span>${s}</span></figcaption></figure>`).join('');
- const step=d=>g.scrollBy({left:d*(g.querySelector('figure').offsetWidth+16)});
- document.getElementById('prev').addEventListener('click',()=>step(-1));
- document.getElementById('next').addEventListener('click',()=>step(1));
- g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+  /* Telefonda galerinin tamamını aç */
+  var all=document.getElementById('show-all');
+  if(all)all.onclick=function(){document.getElementById('gal').classList.add('open')};
 
- const refs=['Çiçekli Bahçe Anaokulu','Sarıyer Mini Mini Anaokulu','Çilek Anaokulu Zekeriyaköy','Çilek Anaokulu Tarabya','Özel Mini Koza Anaokulu'];
- document.getElementById('refs').innerHTML=refs.map(r=>`<span>${r}</span>`).join('');
+  /* Menü çekmecesi */
+  var drawer=document.getElementById('drawer'),burger=document.getElementById('burger');
+  function setDrawer(open){drawer.hidden=!open;burger.setAttribute('aria-expanded',open);document.documentElement.classList.toggle('menu-open',open)}
+  burger.onclick=function(){setDrawer(true)};
+  document.getElementById('drawer-close').onclick=function(){setDrawer(false)};
+  drawer.addEventListener('click',function(e){if(e.target.closest('a'))setDrawer(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
 
- const faq=[
-  ['Hangi yaşta başlanabilir?','4 yaşından itibaren. 4–6 yaş dersleri oyun ve hikâyeyle ilerler, okuma yazma gerekmez.'],
-  ['Robot ve setleri biz mi almalıyız?','Hayır. Yüz yüze derslerde setleri eğitmen getirir. Online derslerde gereken bir malzeme varsa ders öncesinde bildirilir.'],
-  ['Dersler nerede yapılıyor?','Birebir dersler evinizde ya da online. Grup dersleri ve atölyeler Sarıyer ve İstanbul\'daki anlaşmalı mekânlarda.'],
-  ['Online ders için ne gerekli?','Bilgisayar ve internet bağlantısı yeterli. Dersler Zoom üzerinden canlı yapılır.'],
-  ['Fiyatlar ne kadar?','Paket ve fiyat bilgisini çocuğunuzun yaşına ve hedefine göre WhatsApp\'tan paylaşıyoruz.']
- ];
- document.getElementById('faq').innerHTML=faq.map(([q,a],n)=>`<details${n?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
-
- const menu=document.getElementById('menu'),nav=document.getElementById('nav');
- menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
- nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
- const top=document.getElementById('top');
- addEventListener('scroll',()=>top.classList.toggle('on',scrollY>600),{passive:true});
- top.addEventListener('click',()=>scrollTo({top:0}));
- document.getElementById('yil').textContent=new Date().getFullYear();
-}
+  /* Sayfalar: adres çubuğundaki #ad hangi sayfayı gösterir */
+  var TITLES={ana:'Sarıyer STEM Academy',dersler:'Dersler',projeler:'Projeler',veliler:'Veliler için',egitmen:'Eğitmen',okullar:'Okullar için'};
+  var views=[].slice.call(document.querySelectorAll('.view')),current=null,baseTitle=document.title;
+  var links=[].slice.call(document.querySelectorAll('.mainnav a,.drawer nav a,.tabbar a[href^="#"]'));
+  document.documentElement.classList.add('js');
+  function show(v){
+    if(current===v)return false;current=v;
+    views.forEach(function(x){x.hidden=x!==v});
+    vids.forEach(function(x){x.pause()});
+    links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+v.id)});
+    document.title=v.id==='ana'?baseTitle:TITLES[v.id]+' | Sarıyer STEM Academy';
+    return true;
+  }
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1))||'ana',el=document.getElementById(h);
+    if(!el){el=document.getElementById('ana')}
+    var v=el.classList.contains('view')?el:el.closest('.view');
+    if(v)show(v);else if(!current)show(document.getElementById('ana'));
+    if(el.classList.contains('view'))window.scrollTo(0,0);
+    else el.scrollIntoView({block:'start'});
+  }
+  window.addEventListener('hashchange',route);route();
+})();
 </script>
 </body>
 </html>
