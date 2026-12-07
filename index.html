@@ -20,11 +20,13 @@
 <meta name="theme-color" content="#FFFCF7">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":["EducationalOrganization","LocalBusiness"],"@id":"https://www.sariyerstemacademy.com/#org","name":"Sarıyer STEM Academy","url":"https://www.sariyerstemacademy.com/","logo":"https://www.sariyerstemacademy.com/apple-touch-icon.png","image":"https://www.sariyerstemacademy.com/og.jpg","telephone":"+905421320904","email":"sariyerstemacademy@gmail.com","description":"4–12 yaş için proje tabanlı robotik kodlama, Arduino ve STEM eğitimi. Sarıyer'de evde birebir, Türkiye genelinde online dersler; anaokulu ve okul programları.","address":{"@type":"PostalAddress","addressLocality":"Sarıyer","addressRegion":"İstanbul","addressCountry":"TR"},"areaServed":[{"@type":"AdministrativeArea","name":"Sarıyer"},{"@type":"Place","name":"Zekeriyaköy, Sarıyer"},{"@type":"Place","name":"Uskumruköy, Sarıyer"},{"@type":"Place","name":"Bahçeköy, Sarıyer"},{"@type":"Place","name":"Tarabya, Sarıyer"},{"@type":"Place","name":"Ferahevler, Sarıyer"},{"@type":"Place","name":"Maden, Sarıyer"},{"@type":"City","name":"İstanbul"},{"@type":"Country","name":"Türkiye"}],"foundingDate":"2026-05","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:30","closes":"22:00"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Dersler","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Online robotik kodlama dersi","url":"https://www.sariyerstemacademy.com/online-robotik-kodlama-dersi/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Çocuklar için Arduino dersi","url":"https://www.sariyerstemacademy.com/arduino-dersi/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Çocuklar için Scratch dersi","url":"https://www.sariyerstemacademy.com/scratch-dersi/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"LEGO SPIKE robotik dersi","url":"https://www.sariyerstemacademy.com/lego-spike-dersi/"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Okul öncesi kodlama (4–6 yaş)","url":"https://www.sariyerstemacademy.com/okul-oncesi-kodlama/"}}]},"founder":{"@type":"Person","@id":"https://www.sariyerstemacademy.com/egitmen/#ceren","name":"Ceren Koçyiğit","jobTitle":"Makine Mühendisi, STEM ve Robotik Kodlama Eğitmeni"},"knowsAbout":["robotik kodlama","STEM eğitimi","Arduino","Scratch","LEGO Education SPIKE","Bee-Bot","Makey Makey","çocuklar için kodlama"],"sameAs":["https://www.instagram.com/sariyerstemacademy/","https://www.linkedin.com/company/sar%C4%B1yer-stem-academy/","https://g.page/r/CQga6Pf85TzlEBM"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.sariyerstemacademy.com/#site","url":"https://www.sariyerstemacademy.com/","name":"Sarıyer STEM Academy","inLanguage":"tr","publisher":{"@id":"https://www.sariyerstemacademy.com/#org"}}</script>
-<link rel="preload" as="image" href="/img/hero2.webp" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/img/hero2.webp" imagesrcset="/img/hero2-s.webp 640w, /img/hero2.webp 919w" imagesizes="(min-width:860px) 42vw, 92vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin-ext.woff2" crossorigin>
 <style>
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-display:swap;font-weight:200 800;src:url(/fonts/pjs-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-display:swap;font-weight:200 800;src:url(/fonts/pjs-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 :root{
   /* Düzen: önce telefon. Sıcak beyaz zemin, yumuşak renkli bloklar, büyük yuvarlak köşeli gerçek fotoğraflar, altta uygulama gibi sekme çubuğu. */
   --bg:#FFFCF7; --ink:#14224A; --navy:#1B3478; --muted:#56628A;
@@ -345,6 +347,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
 .prose h2{font-size:clamp(1.35rem,4.6vw,1.8rem);margin-top:40px}
 .prose h2:first-child{margin-top:0}
 .prose p{margin-top:14px;line-height:1.65}
+.mini h3 a,.way h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--yellow)}
 .byline{margin-top:14px;font-size:.92rem;color:var(--muted)}
 .byline a{color:var(--navy);font-weight:700}
 .linklist{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
@@ -402,7 +405,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="hello"><img src="/img/ceren.webp" alt="" width="36" height="36">Merhaba, ben Ceren</span>
+      <span class="hello"><img src="/img/ceren-s.webp" alt="" width="36" height="36">Merhaba, ben Ceren</span>
       <h1>Mühendis gözüyle, çocuk elleriyle.</h1>
       <p class="hero-sub">Çocuğunuz kendi elleriyle yeni bir dünya kuruyor: robotlar, devreler, oyunlar.</p>
       <p class="lead">Sarıyer'de evinizde birebir, Türkiye'nin her yerine online. Anaokulu sınıflarından birebir derslere, 4–12 yaş arası birçok çocukla robotik, kodlama ve STEM projeleri üretiyoruz.</p>
@@ -417,7 +420,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
       </ul>
     </div>
     <div class="hero-photo">
-      <img src="/img/hero2.webp" alt="İki çocuk, LEGO SPIKE ile kurdukları renkli modeli birlikte tutuyor" width="919" height="1100">
+      <img src="/img/hero2.webp" srcset="/img/hero2-s.webp 640w, /img/hero2.webp 919w" sizes="(min-width:860px) 42vw, 92vw" fetchpriority="high" alt="İki çocuk, LEGO SPIKE ile kurdukları renkli modeli birlikte tutuyor" width="919" height="1100">
       <div class="sticker">"Ben yaptım!"<small>her dersin hedefi</small></div>
     </div>
   </div>
@@ -452,7 +455,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
         <div class="mini-img"><img src="/img/prog46.webp" alt="Küçük bir çocuk arı robotun tuşuna basıyor" width="675" height="900" loading="lazy"></div>
         <div class="mini-body">
           <span class="age">4–6 yaş</span>
-          <h3>İlk kodlama, ekransız</h3>
+          <h3><a href="/okul-oncesi-kodlama/">İlk kodlama, ekransız</a></h3>
           <p>Yerde robotla yön ve sıralama oyunları. Tablet yok.</p>
           <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 4–6 yaş programı hakkında bilgi almak istiyorum.">4–6 yaş için bilgi al</a>
         </div>
@@ -461,7 +464,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
         <div class="mini-img"><img src="/img/prog68.webp" alt="Bir çocuğun elleri LEGO SPIKE parçalarını birleştiriyor" width="675" height="900" loading="lazy"></div>
         <div class="mini-body">
           <span class="age">6–8 yaş</span>
-          <h3>Kendi robotunu tasarlar</h3>
+          <h3><a href="/lego-spike-dersi/">Kendi robotunu tasarlar</a></h3>
           <p>Kurar, bloklarla kodlar, çalıştırır.</p>
           <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 6–8 yaş programı hakkında bilgi almak istiyorum.">6–8 yaş için bilgi al</a>
         </div>
@@ -470,7 +473,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
         <div class="mini-img"><img src="/img/prog812.webp" alt="Arduino ile kurulmuş trafik ışığı devresi" width="675" height="900" loading="lazy"></div>
         <div class="mini-body">
           <span class="age">8–12 yaş</span>
-          <h3>Gerçek devreler kurar</h3>
+          <h3><a href="/arduino-dersi/">Gerçek devreler kurar</a></h3>
           <p>Arduino ile sensörlü, ışıklı, çalışan projeler.</p>
           <a class="btn btn-line" href="https://wa.me/905421320904" data-wa="Merhaba, 8–12 yaş programı hakkında bilgi almak istiyorum.">8–12 yaş için bilgi al</a>
         </div>
@@ -489,7 +492,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
         <img src="/img/evde.webp" alt="Çocuğun LEGO SPIKE ile kurduğu gözlü model, ahşap masanın üzerinde avuçta duruyor" width="800" height="800" loading="lazy" style="object-position:50% 12%">
         <div class="way-body">
           <span class="age">Sarıyer</span>
-          <h3>Evde birebir</h3>
+          <h3><a href="/sariyer-robotik-kodlama/">Evde birebir</a></h3>
           <ul class="ticks"><li>Evinize geliyorum, yol derdi yok</li><li>Ders çocuğunuzun hızında ilerler</li><li>60 dakika, tek çocuğa tam ilgi</li></ul>
           <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, evde birebir dersler hakkında bilgi almak istiyorum.">Evde ders için yaz</a>
         </div>
@@ -498,7 +501,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
         <img src="/img/online-pc.webp" alt="Dizüstü bilgisayarda Arduino kodu, önünde mesafe sensörlü devre" width="800" height="800" loading="lazy" style="object-position:50% 45%">
         <div class="way-body">
           <span class="age">Türkiye geneli</span>
-          <h3>Online birebir</h3>
+          <h3><a href="/online-robotik-kodlama-dersi/">Online birebir</a></h3>
           <ul class="ticks"><li>Zoom'da canlı, eğitmenle göz göze</li><li>Proje ekipmanları adresinize gelir</li><li>Scratch ve Arduino ile gerçek projeler</li></ul>
           <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, online birebir dersler hakkında bilgi almak istiyorum.">Online ders için yaz</a>
         </div>
@@ -631,7 +634,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
     <div class="foot-links">
       <div><b>Dersler</b><a href="/okul-oncesi-kodlama/">4–6 yaş ekransız kodlama</a><a href="/lego-spike-dersi/">LEGO SPIKE dersi</a><a href="/scratch-dersi/">Scratch dersi</a><a href="/arduino-dersi/">Arduino dersi</a></div>
       <div><b>Nerede?</b><a href="/sariyer-robotik-kodlama/">Sarıyer'de evde birebir</a><a href="/zekeriyakoy-robotik-kodlama/">Zekeriyaköy</a><a href="/online-robotik-kodlama-dersi/">Türkiye geneli online</a><a href="/okullar/">Okullar ve anaokulları</a></div>
-      <div><b>Rehber</b><a href="/rehber/cocuklar-kac-yasinda-kodlamaya-baslamali/">Kaç yaşında kodlamaya başlanır?</a><a href="/rehber/scratch-mi-arduino-mu/">Scratch mi, Arduino mu?</a><a href="/rehber/robotik-kodlama-nedir/">Robotik kodlama nedir?</a></div>
+      <div><b>Rehber</b><a href="/rehber/cocuklar-kac-yasinda-kodlamaya-baslamali/">Kaç yaşında kodlamaya başlanır?</a><a href="/rehber/scratch-mi-arduino-mu/">Scratch mi, Arduino mu?</a><a href="/rehber/robotik-kodlama-nedir/">Robotik kodlama nedir?</a><a href="/rehber/">Tüm rehber yazıları</a></div>
     </div>
     <span>© 2026 Sarıyer STEM Academy, Sarıyer / İstanbul</span>
     <span>Merak et, keşfet, kodla, üret.</span>
