@@ -24,7 +24,8 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#FFFCF7">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://www.sariyerstemacademy.com/"},{"@type":"ListItem","position":2,"name":"Rehber","item":"https://www.sariyerstemacademy.com/rehber/"},{"@type":"ListItem","position":3,"name":"Arduino nedir?","item":"https://www.sariyerstemacademy.com/rehber/arduino-nedir/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino nedir? Çocuklar için sade anlatım","description":"Arduino, üzerine sensör ve ışık bağlanıp kodla yönetilen küçük bir elektronik karttır. Ne işe yarar, çocuklar kaç yaşında başlar, ilk projeler nelerdir?","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@type":"Person","@id":"https://www.sariyerstemacademy.com/egitmen/#ceren","name":"Ceren Koçyiğit","url":"https://www.sariyerstemacademy.com/egitmen/"},"publisher":{"@id":"https://www.sariyerstemacademy.com/#org"},"image":"https://www.sariyerstemacademy.com/og/rehber-arduino-nedir.jpg","mainEntityOfPage":"https://www.sariyerstemacademy.com/rehber/arduino-nedir/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino nedir? Çocuklar için sade anlatım","description":"Arduino, üzerine sensör ve ışık bağlanıp kodla yönetilen küçük bir elektronik karttır. Ne işe yarar, çocuklar kaç yaşında başlar, ilk projeler nelerdir?","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-08","author":{"@type":"Person","@id":"https://www.sariyerstemacademy.com/egitmen/#ceren","name":"Ceren Koçyiğit","url":"https://www.sariyerstemacademy.com/egitmen/"},"publisher":{"@id":"https://www.sariyerstemacademy.com/#org"},"image":"https://www.sariyerstemacademy.com/og/rehber-arduino-nedir.jpg","mainEntityOfPage":"https://www.sariyerstemacademy.com/rehber/arduino-nedir/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Arduino hangi yaştan itibaren uygun?","acceptedAnswer":{"@type":"Answer","text":"8 yaş ve sonrası. Küçük parçalar ve yazılı kod bu yaşta keyifli hale gelir; daha küçükler için LEGO SPIKE ve Scratch daha doğru."}},{"@type":"Question","name":"Arduino için hangi dil kullanılıyor?","acceptedAnswer":{"@type":"Answer","text":"C++ tabanlı basit bir dil. Çocuklar dili değil, birkaç komutu öğrenir: pini aç, bekle, oku. Kalanı projeyle gelir."}},{"@type":"Question","name":"Online Arduino dersi olur mu?","acceptedAnswer":{"@type":"Answer","text":"Olur. Ekipmanı adresinize gönderiyoruz; çocuğunuz Zoom'da canlı derste devresini kendi masasında kuruyor."}}]}</script>
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin-ext.woff2" crossorigin>
@@ -457,11 +458,45 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
       <h2>Başlamak için ne gerekir?</h2>
       <p>Bir Arduino kartı, bir breadboard (parçaları lehimsiz takmaya yarayan delikli plaka), birkaç LED, direnç, kablo ve bir bilgisayar. Hepsi küçük bir başlangıç setinde bulunur.</p>
       <p>Asıl gereken şey sabır ve yol gösteren biri. İlk devre çoğu zaman ilk denemede çalışmaz; kablonun yanlış deliğe girdiğini bulmak, öğrenmenin kendisidir.</p>
+      <h2>Arduino ile yapılan ilk beş proje</h2>
+      <p>Birinci proje yanıp sönen LED: devre kurmayı ve kod yüklemeyi öğretir. İkincisi trafik ışığı: üç LED sırayla yanar, çocuk zamanlamayı kodla değiştirir. Üçüncüsü buzzer ile alarm: düğmeye basınca ses çıkar. Dördüncüsü mesafe sensörü: bir şey yaklaşınca LED yanar ya da buzzer öter; öğrencilerimizin "akıllı kutu" projesi buradan çıktı. Beşincisi su sensörü: suyu algılayınca uyarı verir; "güneş panelli ev" projemizde bu sensör kullanıldı.</p>
+      <p>Bu beş proje bittiğinde çocuk artık devre, kod ve sensör üçlüsünü tanıyor demektir. Sonrası tamamen hayal gücüne kalıyor.</p>
+      <h2>Breadboard, direnç, sensör: terimler ne demek?</h2>
+      <p>Breadboard, parçaları lehimsiz takmaya yarayan delikli plakadır; çocuklar için en güvenli başlangıç noktası. Direnç, akımı kısan küçük parça; LED'in yanmaması için şarttır. Sensör, dünyadan bilgi alan parça: mesafe, ışık, ses, nem. Buzzer ses çıkarır, LED ışık verir. Pin, kartın üzerindeki bağlantı noktası; kodda "13 numaralı pini aç" dediğinizde o noktadan elektrik verir.</p>
+      <p>Çocuklar bu kelimeleri ezberleyerek değil, kullana kullana öğrenir. Üçüncü dersten sonra çoğu "direnci unuttum" diyebilir hale gelir.</p>
+      <h2>Güvenlik: Arduino çocuk için tehlikeli mi?</h2>
+      <p>Hayır. Arduino 5 volt ile çalışır; bu, bir telefon şarjından daha düşüktür. Lehim kullanmıyoruz, parçalar tak-çıkar. Küçük parça yutma riski nedeniyle 8 yaş altını önermiyoruz, ama bu bir elektrik riski değil, yaş uygunluğu meselesidir. <a href="/arduino-dersi/">Arduino dersi</a> sayfasında ders akışını, <a href="/online-robotik-kodlama-dersi/">online birebir ders</a> sayfasında evinize gelen ekipmanla nasıl çalıştığımızı anlattık.</p>
+      <h2>Arduino mu, micro:bit mi?</h2>
+      <p>İkisi de çocuklar için iyi. micro:bit daha küçük, pil ve sensörleri üzerinde hazır; devre kurmadan başlamak isteyenler için kolay. Arduino ise devreyi kendiniz kurmanızı ister; daha fazla iş, ama elektroniği gerçekten öğretir. Biz 8 yaş üstünde Arduino'yu tercih ediyoruz, çünkü "kabloyu nereye takacağım" sorusu öğrenmenin tam kendisi.</p>
+      <h2>Arduino projesi evde nasıl devam eder?</h2>
+      <p>Dersten sonra çocuk devreyi bozmadan bırakmak ister; izin verin. Ertesi gün kodda tek bir sayıyı değiştirmesini önerin: bekleme süresi, ışık sırası. Küçük değişiklik, büyük projeden daha öğreticidir. Projeyi çalışır halde videoya alın; öğrencilerimizden biri çakar ışık projesini bu şekilde kendi başına bitirip gönderdi. Sonraki derste bu video üzerinden konuşmak, yeni konu anlatmaktan daha verimli.</p>
     </div>
     <div class="more"><a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, çocuğum için hangi programın uygun olduğunu sormak istiyorum.">Çocuğunuz için soralım</a></div>
   </div>
 </section>
 
+<section class="sec tint-peach">
+  <div class="wrap">
+    <h2>Derslerimizden kareler</h2>
+    <div class="gallery teaser">
+      <figure><img src="/img/g06.webp" srcset="/img/g06-s.webp 400w, /img/g06.webp 800w" sizes="(min-width:760px) 30vw, 92vw" alt="Güneş panelli ev" width="800" height="800" loading="lazy"><figcaption><b>Güneş panelli ev</b><span>Arduino su sensörü suyu algılıyor</span></figcaption></figure>
+      <figure><img src="/img/g07.webp" srcset="/img/g07-s.webp 400w, /img/g07.webp 800w" sizes="(min-width:760px) 30vw, 92vw" alt="Mesafe sensörlü akıllı kutu" width="800" height="800" loading="lazy"><figcaption><b>Mesafe sensörlü akıllı kutu</b><span>Arduino ile yaklaşınca tepki veriyor</span></figcaption></figure>
+      <figure><img src="/img/g12.webp" srcset="/img/g12-s.webp 400w, /img/g12.webp 800w" sizes="(min-width:760px) 30vw, 92vw" alt="Parça parça kurulum" width="800" height="800" loading="lazy"><figcaption><b>Parça parça kurulum</b><span>Motor, kablo, bağlantı</span></figcaption></figure>
+    </div>
+    <div class="more"><a class="btn btn-navy" href="/projeler/">Tüm projeler ve videolar</a></div>
+  </div>
+</section>
+
+<section class="sec tint-butter">
+  <div class="wrap">
+    <h2>Sık sorulanlar</h2>
+    <div class="faq">
+      <details open><summary>Arduino hangi yaştan itibaren uygun?</summary><p>8 yaş ve sonrası. Küçük parçalar ve yazılı kod bu yaşta keyifli hale gelir; daha küçükler için LEGO SPIKE ve Scratch daha doğru.</p></details>
+      <details><summary>Arduino için hangi dil kullanılıyor?</summary><p>C++ tabanlı basit bir dil. Çocuklar dili değil, birkaç komutu öğrenir: pini aç, bekle, oku. Kalanı projeyle gelir.</p></details>
+      <details><summary>Online Arduino dersi olur mu?</summary><p>Olur. Ekipmanı adresinize gönderiyoruz; çocuğunuz Zoom'da canlı derste devresini kendi masasında kuruyor.</p></details>
+    </div>
+  </div>
+</section>
 <section class="sec">
   <div class="wrap">
     <h2>Devamı için</h2>
