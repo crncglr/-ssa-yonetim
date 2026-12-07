@@ -28,6 +28,14 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin-ext.woff2" crossorigin>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WT8BYJCLHP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WT8BYJCLHP',{anonymize_ip:true});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.getAttribute('href')||'';var n=null,p={};
+if(h.indexOf('wa.me')>-1){n='whatsapp_click';p.mesaj=(a.getAttribute('data-wa')||'').slice(0,60)}
+else if(h.indexOf('tel:')===0)n='telefon_click';else if(h.indexOf('mailto:')===0)n='eposta_click';
+else if(h.indexOf('instagram.com')>-1)n='instagram_click';else if(h.indexOf('g.page')>-1)n='google_yorum_click';
+else if(a.hasAttribute('data-age-tab')){n='yas_secimi';p.yas=a.getAttribute('data-age-tab')}
+if(n){p.sayfa=location.pathname;p.metin=(a.textContent||'').trim().slice(0,40);gtag('event',n,p)}},true);</script>
 <script>if(/\/index\.html$/.test(location.pathname))location.replace(location.pathname.slice(0,-10)+location.search+location.hash)</script>
 <style>
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-display:swap;font-weight:200 800;src:url(/fonts/pjs-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
