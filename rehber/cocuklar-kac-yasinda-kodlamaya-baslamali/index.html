@@ -249,6 +249,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
   .rail{margin-inline:0;padding-inline:0}
 }
+.count{display:flex;align-items:center;gap:18px;margin-top:22px}
+.count-num{font-size:clamp(6.5rem,34vw,12rem);line-height:.82;font-weight:800;letter-spacing:-.06em;color:var(--orange);font-variant-numeric:tabular-nums;min-width:.62em;text-align:center}
+.count p{margin:0}
+.count strong{display:block;font-size:clamp(1.5rem,6.4vw,2.3rem);line-height:1.05;font-weight:800;color:var(--ink)}
+.count span{display:block;margin-top:8px;color:var(--muted);line-height:1.45;max-width:24ch}
+.count-num.tick{animation:countpop .22s ease-out}
+@keyframes countpop{from{transform:scale(1.18)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.count-num.tick{animation:none}}
 .greviews{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
 .gr-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
 .gr-score{margin:0;font-size:1.05rem}
@@ -506,6 +514,17 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
     document.getElementById(id+'-next').onclick=function(){move(1)};
     rail.addEventListener('keydown',function(e){if(e.target!==rail)return;if(e.key==='ArrowRight'){move(1);e.preventDefault()}if(e.key==='ArrowLeft'){move(-1);e.preventDefault()}});
   }
+  /* Okul sayacı: bölüm görününce 1'den başlayıp sayar */
+  (function(){
+    var els=document.querySelectorAll('.count-num[data-count]');
+    if(!els.length||!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return; var el=e.target,n=+el.getAttribute('data-count'),i=1; io.unobserve(el);
+      el.textContent=i;
+      var t=setInterval(function(){i++;el.textContent=i;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick');if(i>=n)clearInterval(t)},260);
+    })},{threshold:.6});
+    els.forEach(function(el){io.observe(el)});
+  })();
   bindRail('rail');bindRail('clips');bindRail('event');
 
   /* Aynı anda tek video oynasın */

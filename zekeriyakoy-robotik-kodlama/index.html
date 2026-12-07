@@ -7,9 +7,9 @@
 <link rel="canonical" href="https://www.sariyerstemacademy.com/zekeriyakoy-robotik-kodlama/">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Zekeriyaköy'de 4–12 yaş için evde birebir robotik kodlama dersi. Bölgede üç anaokuluyla çalışıyoruz: Çilek, Özel Mini Koza ve Mutlu Ağaç.">
+<meta name="description" content="Zekeriyaköy'de 4–12 yaş için evde birebir robotik kodlama dersi. Bölgede üç anaokulunda sınıf programımız var.">
 <meta property="og:title" content="Zekeriyaköy'de Robotik Kodlama ve STEM Dersi | Sarıyer STEM Academy">
-<meta property="og:description" content="Zekeriyaköy'de 4–12 yaş için evde birebir robotik kodlama dersi. Bölgede üç anaokuluyla çalışıyoruz: Çilek, Özel Mini Koza ve Mutlu Ağaç.">
+<meta property="og:description" content="Zekeriyaköy'de 4–12 yaş için evde birebir robotik kodlama dersi. Bölgede üç anaokulunda sınıf programımız var.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.sariyerstemacademy.com/zekeriyakoy-robotik-kodlama/">
 <meta property="og:image" content="https://www.sariyerstemacademy.com/og.jpg">
@@ -19,7 +19,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#FFFCF7">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://www.sariyerstemacademy.com/"},{"@type":"ListItem","position":2,"name":"Zekeriyaköy'de robotik kodlama","item":"https://www.sariyerstemacademy.com/zekeriyakoy-robotik-kodlama/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Zekeriyaköy'de robotik kodlama","serviceType":"Robotik kodlama ve STEM eğitimi","description":"Zekeriyaköy'de 4–12 yaş için evde birebir robotik kodlama dersi. Bölgede üç anaokuluyla çalışıyoruz: Çilek, Özel Mini Koza ve Mutlu Ağaç.","url":"https://www.sariyerstemacademy.com/zekeriyakoy-robotik-kodlama/","provider":{"@id":"https://www.sariyerstemacademy.com/#org"},"areaServed":{"@type":"AdministrativeArea","name":"Sarıyer, İstanbul"},"audience":{"@type":"PeopleAudience","suggestedMinAge":4,"suggestedMaxAge":12},"image":"https://www.sariyerstemacademy.com/img/evde.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Zekeriyaköy'de robotik kodlama","serviceType":"Robotik kodlama ve STEM eğitimi","description":"Zekeriyaköy'de 4–12 yaş için evde birebir robotik kodlama dersi. Bölgede üç anaokulunda sınıf programımız var.","url":"https://www.sariyerstemacademy.com/zekeriyakoy-robotik-kodlama/","provider":{"@id":"https://www.sariyerstemacademy.com/#org"},"areaServed":{"@type":"AdministrativeArea","name":"Sarıyer, İstanbul"},"audience":{"@type":"PeopleAudience","suggestedMinAge":4,"suggestedMaxAge":12},"image":"https://www.sariyerstemacademy.com/img/evde.webp"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"İlk derste ne oluyor?","acceptedAnswer":{"@type":"Answer","text":"İlk ders tanışma dersidir. Çocuğunuzun ilgisine ve nasıl öğrendiğine bakar, sonraki dersleri ona göre planlarız."}},{"@type":"Question","name":"Online ders de alabilir miyiz?","acceptedAnswer":{"@type":"Answer","text":"Evet. Scratch ve Arduino derslerini Zoom'da canlı ve birebir de veriyoruz."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -250,6 +250,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
   .rail{margin-inline:0;padding-inline:0}
 }
+.count{display:flex;align-items:center;gap:18px;margin-top:22px}
+.count-num{font-size:clamp(6.5rem,34vw,12rem);line-height:.82;font-weight:800;letter-spacing:-.06em;color:var(--orange);font-variant-numeric:tabular-nums;min-width:.62em;text-align:center}
+.count p{margin:0}
+.count strong{display:block;font-size:clamp(1.5rem,6.4vw,2.3rem);line-height:1.05;font-weight:800;color:var(--ink)}
+.count span{display:block;margin-top:8px;color:var(--muted);line-height:1.45;max-width:24ch}
+.count-num.tick{animation:countpop .22s ease-out}
+@keyframes countpop{from{transform:scale(1.18)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.count-num.tick{animation:none}}
 .greviews{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
 .gr-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
 .gr-score{margin:0;font-size:1.05rem}
@@ -409,7 +417,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
     <div class="prose">
       <h2>Zekeriyaköy'de nerede ders veriyoruz?</h2>
       <p>Birebir dersler evinizde yapılıyor; Zekeriyaköy'ün yanı sıra Uskumruköy ve Bahçeköy'e de geliyoruz. Çocuğunuz kendi masasında, kendi hızında çalışıyor.</p>
-      <p>Çilek Anaokulu, Özel Mini Koza Anaokulu ve Mutlu Ağaç Anaokulu'nda sınıf programı yürütüyoruz. Çocuğunuz bu okullardan birindeyse bizi belki tanıyordur.</p>
+      <p>Zekeriyaköy'de üç anaokulunda sınıf programı yürütüyoruz. Çocuğunuz bu okullardan birindeyse bizi belki tanıyordur.</p>
       <h2>Hangi yaşta ne yapıyoruz?</h2>
       <p>4–6 yaşta ekransız, arı robot Bee-Bot ile yön ve sıralama oyunları. 6–8 yaşta LEGO SPIKE ile kendi robotunu kurup kodlama. 8–12 yaşta Arduino ile sensörlü, ışıklı devreler.</p>
       <p>Anaokulunda robotla tanışan çocuklar için evde birebir ders, kaldıkları yerden daha derine inmenin iyi bir yolu.</p>
@@ -530,6 +538,17 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
     document.getElementById(id+'-next').onclick=function(){move(1)};
     rail.addEventListener('keydown',function(e){if(e.target!==rail)return;if(e.key==='ArrowRight'){move(1);e.preventDefault()}if(e.key==='ArrowLeft'){move(-1);e.preventDefault()}});
   }
+  /* Okul sayacı: bölüm görününce 1'den başlayıp sayar */
+  (function(){
+    var els=document.querySelectorAll('.count-num[data-count]');
+    if(!els.length||!('IntersectionObserver' in window)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return; var el=e.target,n=+el.getAttribute('data-count'),i=1; io.unobserve(el);
+      el.textContent=i;
+      var t=setInterval(function(){i++;el.textContent=i;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick');if(i>=n)clearInterval(t)},260);
+    })},{threshold:.6});
+    els.forEach(function(el){io.observe(el)});
+  })();
   bindRail('rail');bindRail('clips');bindRail('event');
 
   /* Aynı anda tek video oynasın */
