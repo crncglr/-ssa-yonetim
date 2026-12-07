@@ -252,6 +252,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   .contact{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding:56px}
   .rail{margin-inline:0;padding-inline:0}
 }
+.agepick{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-top:20px}
+.age-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.age-tabs button{font:inherit;font-weight:800;font-size:1.15rem;padding:14px 8px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--navy);cursor:pointer}
+.age-tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.age-tabs button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.age-panel{padding-top:18px}
+.age-panel h3{font-size:1.25rem;margin:0}
+.age-panel p{margin-top:8px;line-height:1.55}
+.age-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.steps3{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px;counter-reset:s}
+.steps3 li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start}
+.steps3 span{grid-row:1/3;width:44px;height:44px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:800;font-size:1.2rem;display:grid;place-items:center}
+.steps3 h3{font-size:1.15rem;margin:0;align-self:center}
+.steps3 p{margin:0;grid-column:2;line-height:1.5}
+@media (min-width:760px){.age-tabs{max-width:460px}.steps3{grid-template-columns:repeat(3,minmax(0,1fr))}.steps3 li{grid-template-columns:1fr;gap:10px}.steps3 span{grid-row:auto}.steps3 p{grid-column:auto}}
 .count{display:flex;align-items:center;gap:18px;margin-top:22px}
 .count-num{font-size:clamp(6.5rem,34vw,12rem);line-height:.82;font-weight:800;letter-spacing:-.06em;color:var(--orange);font-variant-numeric:tabular-nums;min-width:.62em;text-align:center}
 .count p{margin:0}
@@ -554,6 +569,14 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
       var t=setInterval(function(){i++;el.textContent=i;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick');if(i>=n)clearInterval(t)},260);
     })},{threshold:.6});
     els.forEach(function(el){io.observe(el)});
+  })();
+  (function(){
+    var box=document.querySelector('[data-age]'); if(!box)return;
+    var tabs=box.querySelectorAll('[data-age-tab]'),panels=box.querySelectorAll('[data-age-panel]');
+    function pick(k,focus){tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-age-tab')===k?'true':'false')});panels.forEach(function(p){p.hidden=p.getAttribute('data-age-panel')!==k});try{localStorage.setItem('ssa-age',k)}catch(e){}}
+    tabs.forEach(function(t){t.addEventListener('click',function(){pick(t.getAttribute('data-age-tab'))})});
+    var saved=null; try{saved=localStorage.getItem('ssa-age')}catch(e){}
+    pick(saved&&box.querySelector('[data-age-tab="'+saved+'"]')?saved:'68');
   })();
   bindRail('rail');bindRail('clips');bindRail('event');
 
