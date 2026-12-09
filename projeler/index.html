@@ -585,7 +585,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
     var saved=null; try{saved=localStorage.getItem('ssa-age')}catch(e){}
     pick(saved&&box.querySelector('[data-age-tab="'+saved+'"]')?saved:'68');
   })();
-  bindRail('rail');bindRail('clips');bindRail('event');
+  bindRail('rail');bindRail('clips');bindRail('event');bindRail('gclips');
 
   /* Aynı anda tek video oynasın */
   var vids=[].slice.call(document.querySelectorAll('video'));

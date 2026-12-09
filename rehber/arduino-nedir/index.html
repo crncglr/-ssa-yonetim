@@ -24,7 +24,8 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#FFFCF7">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://www.sariyerstemacademy.com/"},{"@type":"ListItem","position":2,"name":"Rehber","item":"https://www.sariyerstemacademy.com/rehber/"},{"@type":"ListItem","position":3,"name":"Arduino nedir?","item":"https://www.sariyerstemacademy.com/rehber/arduino-nedir/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino nedir? Çocuklar için sade anlatım","description":"Arduino, üzerine sensör ve ışık bağlanıp kodla yönetilen küçük bir elektronik karttır. Ne işe yarar, çocuklar kaç yaşında başlar, ilk projeler nelerdir?","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-08","author":{"@type":"Person","@id":"https://www.sariyerstemacademy.com/egitmen/#ceren","name":"Ceren Koçyiğit","url":"https://www.sariyerstemacademy.com/egitmen/"},"publisher":{"@id":"https://www.sariyerstemacademy.com/#org"},"image":"https://www.sariyerstemacademy.com/og/rehber-arduino-nedir.jpg","mainEntityOfPage":"https://www.sariyerstemacademy.com/rehber/arduino-nedir/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Arduino ile LED devresi","description":"İlk projenin kısa videosu. Sarıyer STEM Academy öğrenci projesi.","thumbnailUrl":"https://www.sariyerstemacademy.com/img/arduino-led.webp","contentUrl":"https://www.sariyerstemacademy.com/img/arduino-led.mp4","uploadDate":"2026-11-30","inLanguage":"tr","publisher":{"@id":"https://www.sariyerstemacademy.com/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino nedir? Çocuklar için sade anlatım","description":"Arduino, üzerine sensör ve ışık bağlanıp kodla yönetilen küçük bir elektronik karttır. Ne işe yarar, çocuklar kaç yaşında başlar, ilk projeler nelerdir?","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-09","author":{"@type":"Person","@id":"https://www.sariyerstemacademy.com/egitmen/#ceren","name":"Ceren Koçyiğit","url":"https://www.sariyerstemacademy.com/egitmen/"},"publisher":{"@id":"https://www.sariyerstemacademy.com/#org"},"image":"https://www.sariyerstemacademy.com/og/rehber-arduino-nedir.jpg","mainEntityOfPage":"https://www.sariyerstemacademy.com/rehber/arduino-nedir/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Arduino hangi yaştan itibaren uygun?","acceptedAnswer":{"@type":"Answer","text":"8 yaş ve sonrası. Küçük parçalar ve yazılı kod bu yaşta keyifli hale gelir; daha küçükler için LEGO SPIKE ve Scratch daha doğru."}},{"@type":"Question","name":"Arduino için hangi dil kullanılıyor?","acceptedAnswer":{"@type":"Answer","text":"C++ tabanlı basit bir dil. Çocuklar dili değil, birkaç komutu öğrenir: pini aç, bekle, oku. Kalanı projeyle gelir."}},{"@type":"Question","name":"Online Arduino dersi olur mu?","acceptedAnswer":{"@type":"Answer","text":"Olur. Ekipmanı adresinize gönderiyoruz; çocuğunuz Zoom'da canlı derste devresini kendi masasında kuruyor."}}]}</script>
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/pjs-latin.woff2" crossorigin>
@@ -475,6 +476,20 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
   </div>
 </section>
 
+<section class="sec tint-sky">
+  <div class="wrap">
+    <div class="rail-head"><h2>Kısa videolar</h2>
+      <div class="rail-btns">
+        <button type="button" id="gclips-prev" aria-label="Önceki videolar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="gclips-next" aria-label="Sonraki videolar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="gclips" tabindex="0" aria-label="Ders videoları, sağa kaydırın">
+      <figure class="clip"><video src="/img/arduino-led.mp4" poster="/img/arduino-led.webp" controls muted playsinline preload="none" width="480" height="854" aria-label="Arduino ile LED devresi"></video><figcaption><b>Arduino ile LED devresi</b><span>İlk projenin kısa videosu</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="sec tint-peach">
   <div class="wrap">
     <h2>Derslerimizden kareler</h2>
@@ -607,7 +622,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
     var saved=null; try{saved=localStorage.getItem('ssa-age')}catch(e){}
     pick(saved&&box.querySelector('[data-age-tab="'+saved+'"]')?saved:'68');
   })();
-  bindRail('rail');bindRail('clips');bindRail('event');
+  bindRail('rail');bindRail('clips');bindRail('event');bindRail('gclips');
 
   /* Aynı anda tek video oynasın */
   var vids=[].slice.call(document.querySelectorAll('video'));
