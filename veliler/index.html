@@ -372,6 +372,10 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
 @media (min-width:900px){.burger{display:none}.top nav.mainnav{display:flex}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .pt{font-size:clamp(1.65rem,6vw,2.5rem);font-weight:800}
+a.lang-m{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sky);color:var(--navy);font-weight:800;font-size:.85rem;text-decoration:none}
+@media (min-width:900px){a.lang-m{display:none}}
+.mainnav a.lang,.drawer nav a.lang{font-weight:800;letter-spacing:.04em}
+.mainnav a.lang{border:1.5px solid currentColor;border-radius:999px;padding:.1rem .55rem;margin-left:.25rem}
 .lp-hero{display:grid;gap:26px;align-items:center}
 .lp-hero img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;display:block}
 .lp-hero .cta-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
@@ -406,8 +410,10 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
       <a href="/egitmen/">Eğitmen</a>
       <a href="/okullar/">Okullar</a>
       <a href="#iletisim">İletişim</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en">EN</a>
     </nav>
     <div class="top-actions">
+      <a class="lang-m" href="/en/" hreflang="en" lang="en" aria-label="English">EN</a>
       <a class="call" href="tel:+905421320904" aria-label="Ara: 0542 132 09 04"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h3l1.500 4-2 1.500a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2Z"/></svg></a>
       <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum.">WhatsApp'tan yaz</a>
       <button type="button" class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -428,6 +434,7 @@ h3.sub2{margin-top:28px;font-size:1.05rem}
       <a href="/egitmen/">Eğitmen</a>
       <a href="/okullar/">Okullar</a>
       <a href="#iletisim">İletişim</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en">EN</a>
   </nav>
   <div class="drawer-cta">
     <a class="btn btn-wa" href="https://wa.me/905421320904" data-wa="Merhaba, dersler hakkında bilgi almak istiyorum."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.400-4.200A8 8 0 1 1 8.300 19Z"/></svg>WhatsApp'tan yaz</a>
