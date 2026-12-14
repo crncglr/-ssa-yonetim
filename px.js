@@ -2,7 +2,7 @@
    Piksel yalnızca ziyaretçi "Kabul et" dedikten sonra yüklenir.
    Olaylar: PageView (her sayfa), Contact (WhatsApp bağlantısına tıklama). */
 (function(){
-  var PIXEL_ID='1659686815893056',KEY='ssa-cerez',loaded=false;
+  var PIXEL_ID='1534969655153626',KEY='ssa-cerez',loaded=false;
   var en=(document.documentElement.lang||'tr').toLowerCase().indexOf('en')===0;
 
   function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
