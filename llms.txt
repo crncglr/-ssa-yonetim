@@ -30,3 +30,20 @@
 - [SPIKE Essential mi, Prime mı?](https://www.sariyerstemacademy.com/rehber/lego-spike-essential-mi-prime-mi/): LEGO SPIKE'ın iki sürümü var: Essential 6–10 yaş, Prime 10 yaş ve üstü için. Farklar, parçalar, kodlama ortamı ve hangi çocuk için hangisi.
 - [Ekransız kodlama etkinlikleri](https://www.sariyerstemacademy.com/rehber/okul-oncesi-ekransiz-kodlama-etkinlikleri/): 4–6 yaş için evde ekransız kodlama etkinlikleri: insan robot, kart komutları, bardak kulesi, hazine haritası, desen tamamlama, Bee-Bot oyunları.
 - [Scratch ile ilk oyun](https://www.sariyerstemacademy.com/rehber/scratch-ile-ilk-oyun/): Çocuğunuzla Scratch'te 30 dakikada ilk oyun: karakteri ok tuşlarıyla yönet, elma topla, puan say, düşman ekle. Hangi bloklar, hangi sırayla?
+
+## Videolar
+
+- [Arduino ile LED devresi](https://www.sariyerstemacademy.com/videolar/arduino-led/): 8–12 yaş online Arduino dersinden: çocuk kendi masasında devreyi kurup kodu yazıyor, LED kodla yanıp sönüyor. Makine mühendisi eğitmenle canlı ders.
+- [Folyo toplarla oyun](https://www.sariyerstemacademy.com/videolar/v-oyun/): Çocuğun Scratch'te yazdığı oyun, Makey Makey ile folyo toplarına dokunarak oynanıyor. Kod ekranda, kumanda masada: çocuk ikisini de kendisi yapıyor.
+- [Römorklu araç yolda](https://www.sariyerstemacademy.com/videolar/v-arac/): 6–8 yaş LEGO SPIKE dersinden: çocuk römorklu aracı kendi kuruyor, motoru bağlıyor ve bloklarla kodlayarak yola çıkarıyor. Sarıyer'de evde birebir ders.
+- [Motorlu kule](https://www.sariyerstemacademy.com/videolar/v-kule/): Düğmeye basınca dönen motorlu kule: 6–8 yaş öğrencimizin LEGO SPIKE ile kurup kodladığı model. Tasarım, mekanizma ve kodlama bir arada.
+- [Kurulum anı](https://www.sariyerstemacademy.com/videolar/v-kurulum/): Robotik dersinde kurulum: motor, kablo ve parçalar çocuğun kendi elleriyle bir araya geliyor. Talimat kopyalamak değil, ne yaptığını anlayarak kurmak.
+- [3D kalemle çalışma](https://www.sariyerstemacademy.com/videolar/v-3dkalem/): 3D kalemle çocuğun ilgisine özel tasarımlar: eriyen plastikle çizerek üç boyutlu bir nesne üretmek. Sarıyer STEM Academy öğrenci çalışmasından.
+
+## English
+
+- [Sarıyer STEM Academy: Robotics and Coding for Kids 4–12](https://www.sariyerstemacademy.com/en/): Project-based robotics, coding and STEM lessons for children aged 4–12 in Sarıyer, Istanbul, and online. Led by a mechanical engineer. Lessons in English.
+- [Robotics and Coding Lessons for Kids 4–12 | STEM Academy](https://www.sariyerstemacademy.com/en/lessons/): Screen-free coding for ages 4–6, LEGO SPIKE robotics for 6–8, Arduino electronics for 8–12. Home lessons in Sarıyer, Istanbul, and live online lessons.
+- [Live One-to-One Online Coding Lessons | STEM Academy](https://www.sariyerstemacademy.com/en/online-lessons/): Live one-to-one online coding lessons for ages 6–12 with Scratch and Arduino. Project equipment is delivered to you; your child builds it by hand.
+- [STEM and Robotics Programmes for Schools | STEM Academy](https://www.sariyerstemacademy.com/en/schools/): Classroom robotics and coding programmes for kindergartens and primary schools. We work with six kindergartens in Sarıyer, Istanbul. Robots provided.
+- [Ceren Koçyiğit: Mechanical Engineer and STEM Educator](https://www.sariyerstemacademy.com/en/about/): Founder of Sarıyer STEM Academy. Mechanical engineer with 10 years' experience, FIRST LEGO League referee in 2027, visiting Bett UK 2027 in London.
